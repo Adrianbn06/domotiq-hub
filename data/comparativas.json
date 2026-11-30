@@ -885,6 +885,107 @@
           "r": "El ZBBridge-P, por su facilidad. Si más adelante quieres pasar a Home Assistant, el dongle te espera, aunque tendrás que volver a enlazar tus sensores."
         }
       ]
+    },
+    {
+      "slug": "enchufes-matter-vs-wifi-clasicos-p125m-eve-p115",
+      "titulo": "Enchufes con Matter vs enchufes WiFi clásicos: Tapo P125M, Eve Energy y Tapo P115",
+      "tituloCorto": "Enchufes Matter vs WiFi: P125M, Eve y P115",
+      "descripcion": "¿Vale la pena un enchufe Matter? Comparamos Tapo P125M, Eve Energy (Thread) y el WiFi clásico Tapo P115: voltaje, consumo, hub y qué país los usa.",
+      "actualizado": "2026-11-30",
+      "productos": [
+        "tapo-p125m",
+        "eve-energy-matter",
+        "tapo-p115"
+      ],
+      "intro": [
+        "Un enchufe con **Matter** promete lo que los WiFi clásicos no daban: añadirlo a Apple Home, Alexa, Google Home o SmartThings sin quedar atado a la app de una sola marca. Un enchufe WiFi clásico, en cambio, suele ser más barato y funciona perfecto si te quedas en su ecosistema.",
+        "Comparamos tres casos concretos del catálogo: el **Tapo P125M** (WiFi con Matter), el **Eve Energy** (Matter sobre Thread) y el **Tapo P115** (WiFi clásico con medición de consumo). Te contamos para quién sirve cada uno, el voltaje de cada versión y también los contras."
+      ],
+      "secciones": [
+        {
+          "titulo": "Qué cambia con Matter",
+          "parrafos": [
+            "Matter es un estándar de la Connectivity Standards Alliance (CSA). Según la CSA, tiene soporte multi-administrador entre ecosistemas, desplegado hoy en Apple Home, Google Home, Amazon Alexa, Samsung SmartThings y Home Assistant. En la práctica, un mismo enchufe se puede añadir a más de una app a la vez.",
+            "Un enchufe clásico como el Tapo P115 declara compatibilidad con Alexa, Google Assistant y SmartThings, pero no menciona Matter ni Apple Home en su ficha. Por eso, si usas iPhone con Apple Home, el P115 no es la opción."
+          ]
+        },
+        {
+          "titulo": "Tapo P125M: Matter por WiFi, sin hub",
+          "parrafos": [
+            "Según TP-Link, el P125M es un enchufe certificado Matter que funciona con Apple Home, Alexa, Google Home y SmartThings, usa solo WiFi de 2,4 GHz y Bluetooth únicamente para la configuración. Soporta 15 A / 1800 W a 100–125 V, 50/60 Hz.",
+            "TP-Link indica que sigue accesible desde la app Tapo o desde cualquier app Matter certificada aunque no haya internet. Su contra principal para quien quiere medir gasto: la ficha no habla de medición de consumo, así que lo tratamos como un enchufe de encendido y apagado."
+          ]
+        },
+        {
+          "titulo": "Eve Energy: Matter sobre Thread con medición",
+          "parrafos": [
+            "El Eve Energy no usa tu WiFi: se conecta por **Thread** y es un dispositivo Thread completo que puede retransmitir datos a otros dispositivos Thread. Eve dice que necesita un hub que sea a la vez controlador Matter y router de borde Thread; sin él no funciona. Mide el consumo y calcula el costo proyectado con tu tarifa en la app Eve.",
+            "Funciona con Apple Home, SmartThings, Alexa, Google Home, Home Assistant y Homey, y Eve aclara que no usa nube propia ni suscripción. Su entrada es de 100–240 V, 50/60 Hz, pero se vende por regiones con clavijas distintas, y es el más caro de los tres según nuestro catálogo."
+          ]
+        },
+        {
+          "titulo": "Tapo P115: el clásico con medición",
+          "parrafos": [
+            "El P115 es WiFi de 2,4 GHz, no necesita hub y mide el consumo, con la posibilidad de poner tu tarifa eléctrica para estimar el gasto. Trabaja a 100–125 V y también soporta 15 A / 1800 W. Es el equivalente con medición del P125M, que no mide.",
+            "Su contra: si mañana cambias de ecosistema, dependes de lo que su ficha anuncia (Alexa, Google y SmartThings)."
+          ]
+        },
+        {
+          "titulo": "Voltaje y clavija en Latinoamérica",
+          "parrafos": [
+            "El P125M y el P115 que describe TP-Link para Estados Unidos son de 100–125 V: sirven en países de 110–127 V como México, Centroamérica, Colombia, Ecuador y Venezuela. En Perú, Chile, Argentina, Bolivia, Uruguay y Paraguay (220 V) no los conectes en su versión de 120 V.",
+            "Eve Energy tiene entrada de 100–240 V, pero sus clavijas son A/B (EE.UU. y Canadá), C/E/F (Europa), G, J e I. No aparece la clavija L (Chile) ni la N (Brasil) en su lista, así que revisa que exista una versión con la clavija de tu país. Un adaptador no cambia el voltaje del aparato.",
+            "Brasil usa 127/220 V según la región: mira la etiqueta del vendedor antes de comprar."
+          ]
+        },
+        {
+          "titulo": "Seguridad eléctrica",
+          "parrafos": [
+            "Los tres indican hasta 15 A / 1800 W en las versiones de 120 V. No es buena idea conectar calefactores, planchas o aires acondicionados grandes de forma continua. Si tu instalación es antigua o dudas, consulta a un electricista."
+          ]
+        },
+        {
+          "titulo": "Cuándo conviene cada uno",
+          "parrafos": [
+            "Si quieres Matter sin comprar nada más, el P125M evita el router de borde. Si ya tienes un HomePod mini u otro router de borde Thread y quieres medir consumo, el Eve encaja. Si solo necesitas medir consumo con Alexa o Google y poco presupuesto, el P115 cumple. Compara los tres en el [comparador](/comparar#p=tapo-p125m,eve-energy-matter,tapo-p115) o mira el [catálogo](/productos/)."
+          ]
+        }
+      ],
+      "veredicto": [
+        {
+          "perfil": "Usas Apple Home y vives en un país de 110–127 V",
+          "producto": "tapo-p125m",
+          "motivo": "Es certificado Matter, no necesita hub y TP-Link lo lista con Apple Home."
+        },
+        {
+          "perfil": "Ya tienes un router de borde Thread y quieres medir consumo",
+          "producto": "eve-energy-matter",
+          "motivo": "Mide consumo, usa Thread en lugar de tu WiFi y sirve con 100–240 V, si encuentras la clavija de tu país."
+        },
+        {
+          "perfil": "Solo quieres medir gasto con Alexa o Google y poco presupuesto",
+          "producto": "tapo-p115",
+          "motivo": "Mide consumo, no necesita hub y funciona con Alexa, Google y SmartThings según TP-Link."
+        }
+      ],
+      "faq": [
+        {
+          "p": "¿Un enchufe Matter funciona sin hub?",
+          "r": "Depende: el Tapo P125M va por WiFi y no necesita hub; el Eve Energy usa Thread y exige un router de borde Thread con controlador Matter."
+        },
+        {
+          "p": "¿Todos los enchufes Matter miden el consumo?",
+          "r": "No. Según TP-Link, el P125M no anuncia medición; el Eve Energy sí mide consumo."
+        },
+        {
+          "p": "¿Sirven en 220 V?",
+          "r": "El P125M y el P115 de EE.UU. son de 100–125 V. El Eve acepta 100–240 V, pero revisa que exista la clavija de tu país."
+        },
+        {
+          "p": "¿Debo cambiar mis enchufes WiFi por Matter?",
+          "r": "No es obligatorio: si te funcionan en tu ecosistema, puedes esperar. Matter importa cuando mezclas apps o usas Apple Home."
+        }
+      ]
     }
   ]
 }

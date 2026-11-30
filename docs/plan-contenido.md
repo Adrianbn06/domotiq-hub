@@ -23,7 +23,6 @@ Cómo leer la lista:
 
 ### Bloque 1 — Lo básico para Latinoamérica (prioridad alta)
 
-- [ ] T028 Comparativa: enchufes con Matter vs enchufes WiFi clásicos (requiere T027)
 - [ ] T029 Guía: Thread y los Border Routers explicados
 - [ ] T030 Comparativa: sensores de temperatura y humedad Aqara vs Sonoff SNZB-02P (productos ya en el catálogo)
 
@@ -132,6 +131,7 @@ Cómo leer la lista:
 
 (La tarea programada mueve aquí los temas terminados.)
 
+- [x] (2026-11-30) T028 Comparativa: enchufes con Matter vs enchufes WiFi clásicos (Tapo P125M, Eve Energy y Tapo P115)
 - [x] (2026-11-27) SEO: 4 guías de compra por red eléctrica (`/mejores/`): mejores enchufes y focos inteligentes para 110 V y para 220 V, con selección por uso, tabla de todos los modelos que sirven en esa red, los que no sirven, preguntas frecuentes y enlaces desde la portada, las fichas y las páginas por país
 
 - [x] (2026-11-27) T027 Productos nuevos: 2 enchufes con Matter (Tapo P125M y Eve Energy). El tercero (Meross MSS315) quedó fuera porque no se pudo confirmar su voltaje y clavija en la web del fabricante
