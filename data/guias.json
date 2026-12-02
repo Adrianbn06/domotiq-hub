@@ -4093,6 +4093,244 @@
           "url": "https://help.sonoff.tech/docs/snzb-04p/"
         }
       ]
+    },
+    {
+      "slug": "thread-border-router-que-es-y-cual-necesitas",
+      "etiqueta": "Análisis técnico",
+      "titulo": "Thread y Border Router explicados: qué son, cuál necesitas y cómo evitar redes duplicadas",
+      "tituloCorto": "Thread y Border Router: qué son y cuál necesitas",
+      "descripcion": "Qué es Thread, qué hace un Border Router, qué equipos de Apple, Google y Amazon lo traen y qué revisar antes de comprar un aparato Matter sobre Thread.",
+      "publicado": "2026-12-02",
+      "actualizado": "2026-12-02",
+      "intro": [
+        "Compraste un sensor o un enchufe que dice «Matter sobre Thread» y la app te pide algo que no tienes: un **Border Router**. O quizá tu casa ya tiene tres, uno de cada marca, y nadie te explicó por qué eso puede ser un problema.",
+        "En esta guía analizamos qué es Thread, qué hace exactamente un Border Router, qué equipos de Apple, Google y Amazon ya lo incluyen y cómo decidir si necesitas uno nuevo. Revisamos cada dato en documentos del Thread Group, de los fabricantes y de Home Assistant, y también te contamos los contras."
+      ],
+      "secciones": [
+        {
+          "titulo": "Qué es Thread (y qué no es)",
+          "bloques": [
+            {
+              "p": "Según el Thread Group, Thread es un estándar abierto de comunicación inalámbrica **IPv6**, pensado para casas conectadas: de bajo consumo, seguro y sin depender de un solo aparato. Usa la radio **IEEE 802.15.4** a 250 kbps en la banda de **2,4 GHz**, la misma banda en la que ya trabajan tu WiFi y Zigbee."
+            },
+            {
+              "p": "Thread no es una marca ni un producto: es la «carretera» por donde viajan los mensajes. **Matter**, en cambio, es el «idioma» que hablan los aparatos. Un aparato Matter puede viajar por WiFi o por Thread; si viaja por Thread, necesita un Border Router (ver [la guía de Matter](/articulos-editoriales/matter-1-4-estandar-unifica-smart-home-2026))."
+            },
+            {
+              "h3": "Cómo se organiza la malla"
+            },
+            {
+              "lista": [
+                "**Routers:** aparatos conectados a la corriente que reenvían mensajes de otros. Según el Thread Group, una red admite hasta 32 routers activos.",
+                "**Líder:** un router que toma ciertas decisiones de la red. Si falla, otro router asume el cargo solo.",
+                "**Dispositivos finales «dormilones»:** sensores a pilas que apagan la radio mientras no hacen nada y hablan solo a través de su router «padre». Por eso duran más con la misma batería.",
+                "**Border Router:** el que conecta la malla Thread con otras redes, como WiFi o Ethernet."
+              ]
+            },
+            {
+              "p": "La malla se repara sola: si un router se apaga, los mensajes buscan otra ruta. Por eso, cuantos más aparatos enchufados tengas con Thread, más fuerte suele quedar la red, algo parecido a lo que explicamos de Zigbee en [Zigbee vs Z-Wave vs WiFi](/articulos-editoriales/zigbee-vs-zwave-vs-wifi-2026)."
+            }
+          ]
+        },
+        {
+          "titulo": "Qué hace un Border Router",
+          "bloques": [
+            {
+              "p": "Los aparatos Thread no hablan WiFi, así que tu celular no puede llegar a ellos directamente. El Border Router es el **puente** entre la malla Thread y tu red de casa. Apple indica que se necesita para automatizaciones, notificaciones y control remoto de los accesorios Thread, y que sin uno un accesorio que lo requiera no se empareja. Google dice lo mismo: su app Google Home exige uno para configurar un aparato Thread."
+            },
+            {
+              "p": "El Thread Group aclara un punto importante: **puede haber varios Border Routers en una misma red Thread**, y con uno solo, si pierde la corriente, no hay alternativa. Es el único punto donde la red deja de ser «sin punto único de falla»."
+            },
+            {
+              "aviso": "Un Border Router solo sirve para aparatos Thread. Los aparatos Matter sobre WiFi se conectan directo a tu router y no lo necesitan."
+            },
+            {
+              "h3": "Qué equipos ya lo traen"
+            },
+            {
+              "tabla": {
+                "columnas": [
+                  "Marca",
+                  "Equipos que actúan como Border Router",
+                  "Fuente"
+                ],
+                "filas": [
+                  [
+                    "Apple",
+                    "HomePod mini, HomePod (2.ª gen.), Apple TV 4K (2.ª gen.) y Apple TV 4K (3.ª gen., versión WiFi + Ethernet)",
+                    "Soporte de Apple"
+                  ],
+                  [
+                    "Google",
+                    "Nest Hub (2.ª gen.), Nest Hub Max, Nest Wifi Pro, Google TV Streamer (4K) y Google Home Speaker (2026)",
+                    "Ayuda de Google Nest"
+                  ],
+                  [
+                    "Amazon",
+                    "Algunos Echo y eero con Thread integrado (Amazon no publica la lista en la página consultada)",
+                    "Alexa Developer"
+                  ],
+                  [
+                    "Aqara",
+                    "Hub M3",
+                    "Connectivity Standards Alliance"
+                  ]
+                ]
+              }
+            },
+            {
+              "nota": "Antes de comprar un parlante o una pantalla para que haga de Border Router, revisa en la web del fabricante que el modelo exacto, y no solo la marca, lo traiga y que se venda con la clavija y el voltaje de tu país."
+            }
+          ]
+        },
+        {
+          "titulo": "El problema de las redes Thread duplicadas",
+          "bloques": [
+            {
+              "p": "Cada fabricante suele crear su propia red Thread. Home Assistant lo resume así: en una casa pueden convivir redes de Home Assistant, Apple y Google, y son «redes separadas con credenciales distintas», así que **un aparato no puede pasar de una a otra**. Una red más pequeña tiene menos routers y, por tanto, una malla más débil."
+            },
+            {
+              "p": "En teoría, unir todo en una sola red mejora la cobertura. Home Assistant explica que un Border Router nuevo suyo puede unirse a una red de otro fabricante importando sus credenciales desde la app del celular, pero advierte que la función de «red preferida» **todavía no está completa**. Si no tienes ganas de experimentar, la regla práctica es: **usa los Border Routers de una misma plataforma** y evita sumar más sin necesidad."
+            },
+            {
+              "h3": "Cuando la red de casa complica las cosas"
+            },
+            {
+              "p": "Matter depende de IPv6 y de mDNS (tráfico multicast) que circule libremente por tu red local. Home Assistant avisa que Matter puede funcionar mal con soluciones empresariales como VLAN y que una opción del router que «optimice» el multicast puede romper el descubrimiento. También indica que, con Border Routers de Apple, las actualizaciones de firmware de los aparatos Thread no funcionan desde Home Assistant porque esos equipos no reenvían los paquetes mDNS necesarios."
+            },
+            {
+              "lista": [
+                "Si usas un router del proveedor de internet, déjalo con su configuración simple antes de tocar opciones avanzadas.",
+                "Si separaste tus aparatos en una red de invitados o VLAN, prueba primero sin esa separación para saber si es la causa.",
+                "Si tienes un solo Border Router, ubícalo en un lugar central y evita desenchufarlo."
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "Qué comprar según tu caso",
+          "bloques": [
+            {
+              "p": "Antes de buscar un Border Router nuevo, comprueba si ya tienes uno en casa: un HomePod mini, una pantalla Nest Hub de 2.ª generación o un Echo con Thread integrado te lo dan sin gastar más. Si no tienes ninguno y quieres uno dedicado, esta es la opción del catálogo:"
+            },
+            {
+              "oferta": "aqara-hub-m3",
+              "motivo": "Según la Connectivity Standards Alliance es un Border Router Thread con Zigbee 3.0, y Aqara lo presenta como controlador Matter. Se alimenta por USB-C o PoE, así que no depende del voltaje de tu país. Es caro si solo quieres un Border Router."
+            },
+            {
+              "p": "Si quieres un aparato que use Thread de verdad, el enchufe Eve Energy es un buen ejemplo: mide el consumo y no carga tu WiFi, pero **no funciona sin un Border Router y un controlador Matter**, según el propio fabricante."
+            },
+            {
+              "oferta": "eve-energy-matter",
+              "motivo": "Enchufe Matter sobre Thread con medición de consumo. Eve lo ofrece de 100 a 240 V, pero por versiones de clavija (A/B, C/E/F, G, I y J): confirma que exista la de tu país, porque no lista las clavijas L ni N."
+            },
+            {
+              "p": "¿Y si no quieres depender de un Border Router? Un aparato Matter sobre WiFi funciona sin él, a cambio de usar tu WiFi de 2,4 GHz."
+            },
+            {
+              "oferta": "tapo-p125m",
+              "motivo": "Enchufe con Matter sobre WiFi: no necesita hub ni Border Router, pero no mide consumo y solo sirve en 100–125 V. Revisa la clavija de tu país."
+            },
+            {
+              "aviso": "Los enchufes conectados a la pared no requieren abrir nada, pero si algún día pasas a un relé o interruptor que va dentro de la pared, llama a un electricista si no tienes experiencia."
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**Malla que se repara sola:** si un router de Thread falla, el tráfico busca otra ruta.",
+        "**Bajo consumo:** los sensores a pilas pueden «dormir» y duran más.",
+        "**Sin recargar el WiFi:** los aparatos Thread no se conectan a tu router como un cliente más.",
+        "**Estándar abierto:** funciona con Apple, Google, Amazon, SmartThings y Home Assistant mediante Matter."
+      ],
+      "desventajas": [
+        "**Necesitas al menos un Border Router** y, con uno solo, si pierde la corriente los aparatos Thread quedan aislados.",
+        "**Cada marca crea su propia red Thread:** mezclar marcas puede dejar redes separadas.",
+        "**Exige que IPv6 y multicast funcionen bien** en tu red local; un router mal configurado o las VLAN pueden causar fallos.",
+        "**Algunos aparatos Thread no cubren todas las clavijas de Latinoamérica:** Eve, por ejemplo, no lista las clavijas L ni N."
+      ],
+      "faq": [
+        {
+          "p": "¿Qué es un Border Router en Thread?",
+          "r": "Es el equipo que conecta la malla Thread con tu WiFi o Ethernet. Sin él, tu celular no puede hablar con los aparatos Thread ni controlarlos desde fuera de casa."
+        },
+        {
+          "p": "¿Necesito un Border Router para Matter?",
+          "r": "Solo si el aparato Matter usa Thread. Los aparatos Matter sobre WiFi se conectan directo a tu router y no lo necesitan."
+        },
+        {
+          "p": "¿Mi HomePod mini o Nest Hub ya es un Border Router?",
+          "r": "Sí. Apple incluye al HomePod mini y Google al Nest Hub (2.ª gen.) entre sus equipos con Border Router. Amazon dice que algunos Echo y eero lo traen, pero conviene revisar tu modelo exacto."
+        },
+        {
+          "p": "¿Puedo tener varios Border Routers?",
+          "r": "Sí. El Thread Group indica que puede haber varios en una misma red, lo que da respaldo si uno falla. El problema aparece cuando cada marca crea su propia red separada."
+        },
+        {
+          "p": "¿Thread reemplaza a Zigbee?",
+          "r": "No. Son redes distintas que comparten radio 802.15.4 y banda de 2,4 GHz, pero no se hablan entre sí. Un hub como el Aqara M3 maneja ambas."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: qué hacer con Thread en tu casa",
+        "intro": "Primero revisa qué Border Router ya tienes y después elige:",
+        "perfiles": [
+          {
+            "perfil": "Ya tengo un HomePod mini, un Nest Hub (2.ª gen.) o un Echo con Thread",
+            "texto": "No compres otro Border Router: suma aparatos Thread directamente, como el Eve Energy.",
+            "producto": "eve-energy-matter"
+          },
+          {
+            "perfil": "No tengo ningún Border Router y quiero Zigbee, Thread y Matter en uno",
+            "texto": "Un hub que haga las tres cosas y se alimente por USB-C o PoE.",
+            "producto": "aqara-hub-m3"
+          },
+          {
+            "perfil": "No quiero comprar un Border Router (110–125 V)",
+            "texto": "Un enchufe Matter sobre WiFi, sin hub.",
+            "producto": "tapo-p125m"
+          }
+        ],
+        "alternativa": "si ya usas Home Assistant, también puedes convertirlo en Border Router con una radio compatible, a cambio de más tiempo de configuración. Compara en [mejores enchufes inteligentes para 110 V](/mejores/enchufes-inteligentes-110v) si tu prioridad es el voltaje."
+      },
+      "fuentes": [
+        {
+          "texto": "Thread Group: fundamentos de la red Thread (mayo de 2020)",
+          "url": "https://www.threadgroup.org/Portals/0/documents/support/Thread%20Network%20Fundamentals_v3.pdf"
+        },
+        {
+          "texto": "Apple: Thread y Border Routers para la app Casa",
+          "url": "https://support.apple.com/en-us/102078"
+        },
+        {
+          "texto": "Google Nest: qué es un Thread Border Router y qué equipos lo tienen",
+          "url": "https://support.google.com/googlenest/answer/9249088"
+        },
+        {
+          "texto": "Amazon: Thread en dispositivos Echo y eero",
+          "url": "https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html"
+        },
+        {
+          "texto": "Home Assistant: integración Thread (redes separadas y red preferida)",
+          "url": "https://www.home-assistant.io/integrations/thread/"
+        },
+        {
+          "texto": "Home Assistant: integración Matter (Border Routers, IPv6 y mDNS)",
+          "url": "https://www.home-assistant.io/integrations/matter/"
+        },
+        {
+          "texto": "Connectivity Standards Alliance: ficha del Aqara Hub M3",
+          "url": "https://csa-iot.org/csa_product/hub-m3/"
+        },
+        {
+          "texto": "Aqara: Hub M3",
+          "url": "https://www.aqara.com/en/product/hub-m3/"
+        },
+        {
+          "texto": "Eve: Eve Energy (requisitos, voltaje y clavijas)",
+          "url": "https://www.evehome.com/en/eve-energy"
+        }
+      ]
     }
   ]
 }
