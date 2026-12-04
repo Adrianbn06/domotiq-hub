@@ -23,7 +23,6 @@ Cómo leer la lista:
 
 ### Bloque 1 — Lo básico para Latinoamérica (prioridad alta)
 
-- [ ] T030 Comparativa: sensores de temperatura y humedad Aqara vs Sonoff SNZB-02P (productos ya en el catálogo)
 
 ### Bloque 2 — Clima, agua, energía y asistentes
 
@@ -174,3 +173,4 @@ Cómo leer la lista:
 - [x] (2026-11-18) T022 Productos nuevos: 3 interruptores — Sonoff MINIR4M (Matter), MOES ZS-EUB (Zigbee) y Sonoff DUALR3 Lite (2 canales)
 - [x] (2026-11-20) T023 Guía: domótica en departamentos alquilados: instalaciones sin obras
 - [x] (2026-11-25) T026 Guía: crea tu primera rutina en Alexa desde cero
+- [x] (2026-12-04) T030 Comparativa: sensores de temperatura y humedad Aqara vs Sonoff SNZB-02P
