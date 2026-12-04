@@ -986,6 +986,102 @@
           "r": "No es obligatorio: si te funcionan en tu ecosistema, puedes esperar. Matter importa cuando mezclas apps o usas Apple Home."
         }
       ]
+    },
+    {
+      "slug": "aqara-vs-sonoff-snzb-02p-sensor-temperatura-humedad",
+      "titulo": "Aqara vs Sonoff SNZB-02P: ¿qué sensor de temperatura y humedad comprar?",
+      "tituloCorto": "Aqara vs Sonoff SNZB-02P: temperatura y humedad",
+      "descripcion": "Comparamos el sensor de temperatura y humedad de Aqara con el Sonoff SNZB-02P: precisión, pilas, hubs, Apple Home y Home Assistant.",
+      "actualizado": "2026-12-04",
+      "productos": [
+        "aqara-sensor-temperatura-humedad",
+        "sonoff-snzb-02p"
+      ],
+      "intro": [
+        "Saber si un cuarto está muy húmedo o muy caliente sirve para más que curiosidad: puedes encender un deshumidificador antes de que salga moho, prender el aire acondicionado solo cuando hace falta o vigilar el cuarto de un bebé. Un sensor de temperatura y humedad es pequeño, funciona con pilas y no requiere obras.",
+        "Comparamos dos opciones Zigbee muy buscadas: el **Aqara Temperature and Humidity Sensor** (modelo WSDCGQ11LM) y el **Sonoff SNZB-02P**. Revisamos las fichas de los fabricantes y una reseña independiente. Aquí van las diferencias reales, con los contras de cada uno."
+      ],
+      "secciones": [
+        {
+          "titulo": "Voltaje y clavija: no importan aquí",
+          "parrafos": [
+            "Los dos sensores van a pilas, así que no dependen del voltaje de tu casa. Sirven igual en países de 110–127 V (México, Centroamérica, Colombia) que en los de 220 V (Perú, Chile, Argentina), y no hay versiones por país que buscar.",
+            "Lo que sí necesitas es un hub o coordinador Zigbee, porque ninguno se conecta directo al WiFi. No hay instalación eléctrica, así que no hace falta electricista."
+          ]
+        },
+        {
+          "titulo": "Precisión: el Sonoff declara más",
+          "parrafos": [
+            "Aqara publica para su sensor un rango de -20 a 50 °C con precisión de **±0,3 °C**, y humedad de 0 a 100 % HR con **±3 %**. Aclara que la humedad debe ser sin condensación.",
+            "Para el SNZB-02P, una reseña de CNX Software cita **±0,2 °C y ±2 % HR**, y dice que usa un sensor SHT40; trabaja de -10 a 60 °C según la página de Sonoff. Son cifras de los fabricantes: en la práctica los sensores baratos se desvían, y lo normal es corregirlo con un ajuste (calibración) cuando tu hub lo permite. Zigbee2MQTT, por ejemplo, ofrece calibración de temperatura y humedad para el Sonoff.",
+            "Una reseña independiente del modelo Aqara (de 2022, en ctrl.blog) midió la humedad entre 9 y 16 % por encima de dos higrómetros de referencia y la temperatura unos 0,7 °C más alta. Es la experiencia de una persona con tres unidades, no una prueba nuestra, pero conviene tenerla en cuenta si te importa la humedad exacta."
+          ]
+        },
+        {
+          "titulo": "Pilas y duración",
+          "parrafos": [
+            "El Aqara usa una **CR2032**, la pila de botón más fácil de conseguir en casi cualquier ciudad. Las tiendas citan unos 2 años de duración, y Aqara no publica una cifra en su página de especificaciones.",
+            "El Sonoff usa una **CR2477**, más grande (1000 mAh según CNX Software) y menos común. Sonoff y las reseñas hablan de hasta 4 años, dato del fabricante. Más duración, pero repuesto más difícil de encontrar: compra una de reserva."
+          ]
+        },
+        {
+          "titulo": "Hubs y apps: lo que más cambia",
+          "parrafos": [
+            "El Aqara se integra con la app Aqara Home y, según Aqara, también con Apple Home. Lo normal es usarlo con un hub Aqara. La reseña independiente lo usó con un coordinador de terceros y Home Assistant, y funcionó hasta que dejó de reportar, así que no es una garantía.",
+            "El Sonoff es Zigbee 3.0 estándar. Se usa con el ZBBridge-P, con el [ZBDongle-E y Home Assistant](/comparativas/zbdongle-e-home-assistant-vs-sonoff-zbbridge-p), SmartThings o un Echo con Zigbee. En el catálogo no figura compatibilidad con Apple Home para este modelo.",
+            "Con Home Assistant (ZHA o Zigbee2MQTT) los dos funcionan sin nube. Si aún no decides el hub, lee [qué es un hub doméstico y cuándo lo necesitas](/articulos-editoriales/que-es-un-hub-domotico-cuando-lo-necesitas)."
+          ]
+        },
+        {
+          "titulo": "Tamaño y uso",
+          "parrafos": [
+            "El Aqara es muy compacto: **36 × 36 × 9 mm** según su ficha. Cabe casi en cualquier lado, pero no tiene pantalla. No encontramos las medidas del SNZB-02P en una fuente oficial, así que no las damos.",
+            "Ambos son para interiores. Según la reseña de ctrl.blog, el manual de Aqara indica que no funciona bien en ambientes muy húmedos, como baños, sótanos o refrigeradores; si quieres medir un baño, comprueba antes el manual de tu modelo."
+          ]
+        },
+        {
+          "titulo": "Precio y qué hacer con cada uno",
+          "parrafos": [
+            "En el catálogo, el Sonoff está en el rango más económico (menos de 15 USD) y el Aqara en el medio (15–40 USD), de forma orientativa. Los precios cambian por país, tienda e impuestos de importación.",
+            "Si piensas usar el sensor para encender el aire acondicionado, mira nuestra [comparativa de hubs Zigbee](/comparativas/hub-zigbee-aqara-m2-vs-m3-vs-sonoff-zbbridge-p): con el Hub M3, Aqara permite controlar aires por infrarrojo según la temperatura, según la ficha del catálogo. Compara ambos en el [comparador](/comparar#p=aqara-sensor-temperatura-humedad,sonoff-snzb-02p)."
+          ]
+        }
+      ],
+      "veredicto": [
+        {
+          "perfil": "Ya tienes un hub Aqara o usas iPhone y Apple Home",
+          "producto": "aqara-sensor-temperatura-humedad",
+          "motivo": "Se integra con Aqara Home y Apple Home, pila CR2032 fácil de conseguir y muy compacto."
+        },
+        {
+          "perfil": "Quieres varios sensores baratos para toda la casa",
+          "producto": "sonoff-snzb-02p",
+          "motivo": "Es más económico, declara más precisión y funciona con muchos coordinadores Zigbee 3.0."
+        },
+        {
+          "perfil": "Usas Home Assistant con un coordinador USB",
+          "producto": "sonoff-snzb-02p",
+          "motivo": "Funciona sin nube con ZHA o Zigbee2MQTT, permite calibrar y dura hasta 4 años con la pila."
+        }
+      ],
+      "faq": [
+        {
+          "p": "¿Necesito un hub para estos sensores?",
+          "r": "Sí. Los dos son Zigbee y necesitan un hub o coordinador compatible."
+        },
+        {
+          "p": "¿Sirven en 110 V y en 220 V?",
+          "r": "Sí, van a pilas y no dependen del voltaje de tu país."
+        },
+        {
+          "p": "¿Puedo usarlos en el baño?",
+          "r": "Con precaución. Según una reseña independiente, el manual de Aqara dice que su sensor no funciona bien con mucha humedad; revisa el manual de tu modelo antes de ponerlo en un baño."
+        },
+        {
+          "p": "¿Se pueden mezclar en la misma casa?",
+          "r": "Sí, con un coordinador abierto como Home Assistant. Con un hub de marca, lo más seguro es quedarte en esa marca."
+        }
+      ]
     }
   ]
 }
