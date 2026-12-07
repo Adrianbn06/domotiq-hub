@@ -129,6 +129,8 @@ Cómo leer la lista:
 
 (La tarea programada mueve aquí los temas terminados.)
 
+- [x] (2026-12-07) SEO: títulos y descripciones nuevos en 6 páginas que salían en el top 10–15 de Google sin clics (voltaje, medir consumo, Alexa vs Google Home, hub, Sonoff vs Tuya, relés sin neutro), y dos preguntas frecuentes que responden búsquedas reales ("¿Alexa es de Apple o de Google?", "¿El MINIR4 funciona sin neutro?")
+
 - [x] (2026-12-02) T029 Guía: Thread y los Border Routers explicados
 - [x] (2026-11-30) T028 Comparativa: enchufes con Matter vs enchufes WiFi clásicos (Tapo P125M, Eve Energy y Tapo P115)
 - [x] (2026-11-27) SEO: 4 guías de compra por red eléctrica (`/mejores/`): mejores enchufes y focos inteligentes para 110 V y para 220 V, con selección por uso, tabla de todos los modelos que sirven en esa red, los que no sirven, preguntas frecuentes y enlaces desde la portada, las fichas y las páginas por país

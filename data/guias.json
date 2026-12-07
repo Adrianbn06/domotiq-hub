@@ -1469,8 +1469,8 @@
       "slug": "voltaje-clavija-rosca-antes-de-comprar-domotica-latinoamerica",
       "etiqueta": "⚡ Guía de compra",
       "titulo": "110–127 V o 220 V: qué revisar antes de comprar domótica en Latinoamérica (2026)",
-      "tituloCorto": "110–127 V o 220 V: qué revisar antes de comprar domótica",
-      "descripcion": "Voltaje, clavija y rosca E26/E27: la lista de revisión para no comprar un enchufe o foco inteligente que no funciona en tu país de Latinoamérica.",
+      "tituloCorto": "¿110 V o 220 V? Qué revisar antes de comprar domótica",
+      "descripcion": "¿Tu país usa 110–127 V o 220 V? Voltaje, clavija y rosca E26/E27 por país, y cómo leer la ficha para no comprar un enchufe o foco que no te sirve.",
       "publicado": "2026-10-12",
       "actualizado": "2026-10-12",
       "intro": [
@@ -1770,7 +1770,7 @@
       "etiqueta": "🧭 Guía de compra",
       "titulo": "¿Qué es un hub domótico y cuándo lo necesitas? (y cuándo no) 2026",
       "tituloCorto": "Qué es un hub domótico y cuándo lo necesitas",
-      "descripcion": "Qué hace un hub o puente Zigbee, cuándo sí vale la pena y cuándo basta con dispositivos WiFi. Opciones del catálogo para Latinoamérica.",
+      "descripcion": "Un hub domótico conecta tus sensores Zigbee o Thread con el WiFi y con Alexa, Google o Apple Home. Cuándo lo necesitas, cuándo no y cuál elegir.",
       "publicado": "2026-10-16",
       "actualizado": "2026-10-16",
       "intro": [
@@ -2636,9 +2636,9 @@
       "etiqueta": "🎙️ Comparativa de ecosistemas",
       "titulo": "Alexa vs Google Home vs Apple Home: cuál elegir para tu casa inteligente en Latinoamérica",
       "tituloCorto": "Alexa vs Google Home vs Apple Home: cuál elegir",
-      "descripcion": "Cómo funcionan Alexa, Google Home y Apple Home por dentro, qué necesita cada uno (hub, Thread, Matter) y cuál conviene según tu país y tu celular.",
+      "descripcion": "Alexa es de Amazon, Google Home de Google y Apple Home de Apple: qué necesita cada uno (hub, Thread, Matter) y cuál conviene según tu país y tu celular.",
       "publicado": "2026-03-15",
-      "actualizado": "2026-10-30",
+      "actualizado": "2026-12-07",
       "intro": [
         "Quieres controlar focos y enchufes con la voz o desde el celular, pero te topas con tres nombres: **Alexa**, **Google Home** y **Apple Home** (antes conocido como HomeKit). Cada uno funciona distinto y no todos llegan igual a cada país de Latinoamérica.",
         "En esta guía analizamos cómo trabaja cada ecosistema por debajo (nube, equipo central, Matter y Thread), qué piden para funcionar fuera de casa y qué cambia según tu país. Revisamos cada dato en las páginas de Apple, Amazon y Google, y lo que no pudimos confirmar lo marcamos como tal."
@@ -2785,6 +2785,10 @@
       ],
       "faq": [
         {
+          "p": "¿Alexa es de Apple o de Google?",
+          "r": "De ninguna de las dos: Alexa es el asistente de **Amazon** y funciona en sus parlantes Echo. Google Home es de Google, y Apple Home (antes llamado HomeKit) es de Apple."
+        },
+        {
           "p": "¿Puedo usar Alexa y Google Home a la vez?",
           "r": "Sí, la mayoría de focos y enchufes WiFi funcionan con ambos, y con Matter un mismo aparato puede estar en varios ecosistemas a la vez."
         },
@@ -2858,8 +2862,8 @@
       "slug": "medir-consumo-electrodomesticos-enchufe-inteligente",
       "etiqueta": "🧭 Guía práctica",
       "titulo": "Cómo medir el consumo eléctrico de tus electrodomésticos con un enchufe inteligente (2026)",
-      "tituloCorto": "Medir el consumo de tus aparatos con un enchufe inteligente",
-      "descripcion": "Aprende a medir cuántos vatios y kWh gasta cada aparato con un enchufe inteligente, qué modelo elegir según tu voltaje y qué límites tiene.",
+      "tituloCorto": "Cómo medir el consumo eléctrico con un enchufe inteligente",
+      "descripcion": "Cuántos vatios y kWh gasta cada aparato, cómo pasarlo a dinero y qué enchufe con medición de consumo sirve en tu país (110 V o 220 V).",
       "publicado": "2026-11-02",
       "actualizado": "2026-11-02",
       "intro": [
