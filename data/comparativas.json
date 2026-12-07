@@ -3,8 +3,8 @@
     {
       "slug": "sonoff-vs-tuya-enchufe-inteligente",
       "titulo": "Sonoff vs Tuya (Smart Life): ¿qué enchufe inteligente comprar en Latinoamérica?",
-      "tituloCorto": "Sonoff vs Tuya: ¿qué enchufe comprar?",
-      "descripcion": "Enchufes Sonoff S26R2 y S31 frente a los genéricos Tuya / Smart Life: voltaje y clavija por país, uso sin internet, medición de consumo y Home Assistant.",
+      "tituloCorto": "Sonoff vs Tuya: ¿qué enchufe inteligente comprar?",
+      "descripcion": "Sonoff S26R2 y S31 o un enchufe Tuya / Smart Life genérico: cuál funciona sin internet, cuál mide el consumo y qué versión comprar para tu clavija.",
       "actualizado": "2026-10-02",
       "productos": ["sonoff-s26r2", "sonoff-s31", "enchufe-tuya-wifi"],
       "intro": [
@@ -63,8 +63,8 @@
       "slug": "interruptor-inteligente-sin-neutro-zbmini-l2-vs-minir4-vs-shelly",
       "titulo": "Interruptor inteligente con o sin neutro: Sonoff ZBMINI-L2 vs MINIR4 vs Shelly 1 Gen4",
       "tituloCorto": "Relés con o sin neutro: ZBMINI-L2 vs MINIR4 vs Shelly",
-      "descripcion": "¿Tu caja de interruptor no tiene neutro? Comparamos Sonoff ZBMINI-L2 (sin neutro), Sonoff MINIR4 y Shelly 1 Gen4: carga, voltaje, hub y control local.",
-      "actualizado": "2026-10-02",
+      "descripcion": "¿Tu caja no tiene neutro? El Sonoff MINIR4 lo necesita y el ZBMINI-L2 no. Los comparamos con el Shelly 1 Gen4: carga, voltaje, hub y control local.",
+      "actualizado": "2026-12-07",
       "productos": ["sonoff-zbmini-l2", "sonoff-minir4", "shelly-1-gen4"],
       "intro": [
         "Automatizar las luces sin cambiar los interruptores de pared es una de las mejoras más prácticas de la domótica. Se hace con un relé pequeño que se esconde dentro de la caja del interruptor. Pero antes de comprar hay una pregunta que decide todo: ¿tu caja tiene cable neutro?",
@@ -107,6 +107,7 @@
         { "perfil": "Quieres control 100 % local, Matter o automatizar un portón", "producto": "shelly-1-gen4", "motivo": "Funciona sin nube, es compatible con Matter y su contacto seco de 16 A sirve para mucho más que luces." }
       ],
       "faq": [
+        { "p": "¿El Sonoff MINIR4 funciona sin neutro?", "r": "No: según su ficha, el MINIR4 necesita el cable neutro en la caja del interruptor. Si tu caja no lo tiene, de esta comparativa el que sirve es el **Sonoff ZBMINI-L2**, que no necesita neutro; es Zigbee, así que requiere un coordinador o hub Zigbee. Si no tienes experiencia con instalaciones eléctricas, contrata a un electricista." },
         { "p": "¿Puedo seguir usando mi interruptor de pared?", "r": "Sí. Estos relés se conectan al interruptor que ya tienes, que sigue funcionando normalmente; el relé añade el control desde el celular, por voz o por automatizaciones." },
         { "p": "¿El ZBMINI-L2 funciona sin hub?", "r": "No. Es un dispositivo Zigbee y necesita un hub o coordinador: Sonoff ZBBridge-P, un Echo con hub Zigbee, SmartThings o un coordinador USB con Home Assistant." },
         { "p": "¿Lo puedo instalar yo?", "r": "Solo si tienes experiencia con instalaciones eléctricas. Siempre con el disyuntor apagado, y ante la duda, contrata a un electricista." }
