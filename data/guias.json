@@ -4335,6 +4335,185 @@
           "url": "https://www.evehome.com/en/eve-energy"
         }
       ]
+    },
+    {
+      "slug": "wifi-se-cae-dispositivos-inteligentes-canales-2-4-ghz",
+      "etiqueta": "🔧 Solución de problemas",
+      "titulo": "Por qué se cae el WiFi con tus dispositivos inteligentes y cómo solucionarlo (canales, 2,4 GHz y saturación)",
+      "tituloCorto": "Por qué se cae el WiFi con dispositivos inteligentes",
+      "descripcion": "Enchufes y focos que se desconectan: revisa el canal de 2,4 GHz, el ancho de banda, los repetidores y cuándo pasar a Zigbee para aliviar tu router.",
+      "publicado": "2026-12-09",
+      "actualizado": "2026-12-09",
+      "intro": [
+        "Tus enchufes y focos aparecen «sin conexión» por la noche, la app tarda en responder o el router se pone lento cuando suma el décimo aparato. En la mayoría de los casos no falla un dispositivo: falla **el WiFi de 2,4 GHz**, una banda compartida con muchos otros aparatos y con las redes de tus vecinos.",
+        "En esta guía analizamos por qué se satura esa banda, cómo elegir el canal correcto, qué ajustes del router conviene revisar y cuándo es mejor sacar los dispositivos del WiFi y pasarlos a Zigbee. Revisamos cada dato en documentación de fabricantes y de Home Assistant, y también te contamos los límites de cada solución."
+      ],
+      "secciones": [
+        {
+          "titulo": "Por qué el WiFi de 2,4 GHz se satura",
+          "bloques": [
+            {
+              "p": "Los enchufes y focos WiFi económicos trabajan en 2,4 GHz. TP-Link lo indica para sus enchufes Tapo: son compatibles con cualquier router que admita esa frecuencia. Intel, por su parte, señala que la interferencia de otros aparatos electrónicos es **más frecuente en la banda de 2,4 GHz**. Es la misma banda donde también trabajan las redes de tus vecinos y las radios Zigbee y Thread."
+            },
+            {
+              "p": "Cada dispositivo WiFi es un cliente más de tu router: se conecta, mantiene su sesión y manda mensajes a la nube del fabricante. Cuantos más aparatos tengas en la misma banda, más compiten por el mismo canal. Por eso los problemas suelen aparecer **después** de comprar el décimo o el vigésimo aparato, no con el primero."
+            },
+            {
+              "h3": "Cómo se ve el problema en la práctica"
+            },
+            {
+              "lista": [
+                "Varios aparatos aparecen «sin conexión» al mismo tiempo y vuelven solos.",
+                "La app responde lento, pero el celular navega bien por 5 GHz.",
+                "El problema empeora en horas de mucho uso o si un vecino cambió de router.",
+                "Un solo aparato lejano del router falla siempre: eso apunta a cobertura, no a saturación."
+              ]
+            },
+            {
+              "nota": "Si el aparato ni siquiera se conecta durante la instalación, el problema suele ser otro (la red de 5 GHz o un nombre de red compartido). Lo resolvemos en [esta guía de conexión](/articulos-editoriales/enchufe-foco-inteligente-no-conecta-wifi)."
+            }
+          ]
+        },
+        {
+          "titulo": "Canales y ancho de banda: el ajuste que más ayuda",
+          "bloques": [
+            {
+              "p": "La banda de 2,4 GHz se divide en canales que se pisan entre sí. Según Intel, el canal 1 se superpone con los canales 1 a 5, el 6 con los 2 a 10 y el 11 con los 7 a 11. Por eso recomienda elegir siempre **el 1, el 6 o el 11**, y quedarse con el menos ocupado según una aplicación analizadora de WiFi."
+            },
+            {
+              "p": "Intel añade otro ajuste: en 2,4 GHz, prueba un **ancho de canal de 20 MHz**, porque el de 40 MHz rara vez es lo mejor. Si usas repetidores o puntos de acceso extra, Intel pide que trabajen en un canal distinto al del router principal."
+            },
+            {
+              "h3": "Paso a paso"
+            },
+            {
+              "lista": [
+                "Instala una app analizadora de WiFi en el celular y mira qué canales de 2,4 GHz están más ocupados.",
+                "Entra al panel de tu router (la dirección suele venir en la etiqueta) y busca «Canal» en los ajustes de la red de 2,4 GHz.",
+                "Cambia de «Automático» a un canal fijo: 1, 6 u 11, el menos ocupado.",
+                "Fija el ancho de canal en 20 MHz y guarda los cambios.",
+                "Observa durante unos días si los aparatos dejan de desconectarse. Si no mejora, prueba con otro de los tres."
+              ],
+              "ordenada": true
+            },
+            {
+              "aviso": "Los menús cambian según la marca y la operadora, y algunos routers entregados por el proveedor de internet no permiten cambiar el canal. Si tu panel no tiene esa opción, pide al proveedor que lo haga o usa tu propio router."
+            }
+          ]
+        },
+        {
+          "titulo": "Otros ajustes y trucos que vale la pena revisar",
+          "bloques": [
+            {
+              "lista": [
+                "**Mueve el router:** colócalo en un punto central y alto, lejos de metal y de otros aparatos electrónicos. Los aparatos que están lejos o detrás de varias paredes se desconectan primero.",
+                "**Evita repetidores en el mismo canal:** según Intel, los extensores y puntos de acceso deben usar un canal distinto al del router principal.",
+                "**Separa las bandas con cuidado:** muchos routers usan un solo nombre para 2,4 y 5 GHz. Si un aparato no se conecta bien, crea un nombre exclusivo para la banda de 2,4 GHz.",
+                "**Reinicia el router de vez en cuando** y actualiza su firmware si el fabricante lo ofrece.",
+                "**Cuenta tus aparatos:** no encontramos una cifra oficial única de clientes WiFi por router, porque cambia según el modelo. Revisa la ficha técnica de tu equipo y, si tienes decenas de aparatos, considera un router de mejor gama."
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "Cuándo pasar a Zigbee para descargar el WiFi",
+          "bloques": [
+            {
+              "p": "Una solución de fondo es sacar del WiFi los aparatos que no necesitan estar ahí. Los sensores a pilas (puerta, temperatura, movimiento) pueden trabajar en **Zigbee 3.0**: hablan con un hub o coordinador y no se conectan a tu router como clientes. El hub sí usa tu red, pero es un solo cliente en lugar de muchos. Si quieres entender las diferencias, lee [Zigbee vs Z-Wave vs WiFi](/articulos-editoriales/zigbee-vs-zwave-vs-wifi-2026) y [qué es un hub y cuándo lo necesitas](/articulos-editoriales/que-es-un-hub-domotico-cuando-lo-necesitas)."
+            },
+            {
+              "oferta": "sonoff-zbbridge-p",
+              "motivo": "Hub Zigbee 3.0 que se alimenta por USB de 5 V / 1 A, así que sirve con un cargador de celular en cualquier país. Sus contras: no tiene Apple Home ni Matter y depende de la nube de eWeLink."
+            },
+            {
+              "oferta": "sonoff-snzb-04p",
+              "motivo": "Sensor de puerta Zigbee a pilas: no depende del voltaje de tu país ni se conecta a tu router. Necesita un hub o coordinador Zigbee y no funciona con Apple Home."
+            },
+            {
+              "h3": "Zigbee también puede sufrir interferencia"
+            },
+            {
+              "p": "Zigbee comparte la banda de 2,4 GHz con el WiFi. Home Assistant indica que sus rangos pueden superponerse y recomienda, antes de cambiar el canal Zigbee, **fijar un canal WiFi estático** y mantener el coordinador lejos de los puntos de acceso. También menciona que los puertos y cables USB 3.x son fuente de ruido para las radios de 2,4 GHz: usa un puerto USB 2.0 o un cable de extensión blindado."
+            },
+            {
+              "oferta": "sonoff-zbdongle-e",
+              "motivo": "Coordinador Zigbee USB con antena externa para quien usa Home Assistant. Necesita un equipo con Home Assistant funcionando y no tiene app propia; no depende del voltaje de tu país."
+            },
+            {
+              "aviso": "Si el problema de tus aparatos de pared es la cobertura, no la saturación, ningún cambio de canal lo arregla: acerca el router o usa un punto de acceso adicional en otro canal. Y recuerda que en relés e interruptores la instalación eléctrica debe hacerla un electricista si no tienes experiencia."
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**Cambiar el canal es gratis** y suele tomar pocos minutos.",
+        "**Un canal fijo (1, 6 u 11)** evita que el router salte a un canal ocupado.",
+        "**Pasar sensores a Zigbee** libera clientes del router.",
+        "**Las mejoras se notan rápido:** unos días de observación bastan para saber si funcionó."
+      ],
+      "desventajas": [
+        "**Algunos routers de operadora no permiten cambiar el canal.**",
+        "**Un canal fijo puede empeorar** si un vecino se mueve al mismo canal.",
+        "**Zigbee exige un hub o coordinador** y no resuelve el WiFi de enchufes y focos que ya compraste.",
+        "**Zigbee también sufre interferencia** en 2,4 GHz si el WiFi no se ordena."
+      ],
+      "faq": [
+        {
+          "p": "¿Por qué mis enchufes WiFi se desconectan solos?",
+          "r": "Lo más común es saturación o interferencia en la banda de 2,4 GHz, o poca cobertura. Prueba un canal fijo (1, 6 u 11), un ancho de 20 MHz y acercar el router."
+        },
+        {
+          "p": "¿Qué canal de WiFi de 2,4 GHz es mejor?",
+          "r": "Intel recomienda elegir el 1, el 6 o el 11, el que esté menos ocupado según una app analizadora de WiFi."
+        },
+        {
+          "p": "¿Puedo usar solo 5 GHz para mis dispositivos inteligentes?",
+          "r": "Los enchufes y focos económicos suelen necesitar 2,4 GHz. Los Tapo, por ejemplo, funcionan con cualquier router que admita esa banda. Revisa el manual de cada modelo."
+        },
+        {
+          "p": "¿Un repetidor ayuda o empeora el problema?",
+          "r": "Ayuda si mejora la cobertura, pero debe trabajar en un canal distinto al del router principal, según Intel."
+        },
+        {
+          "p": "¿Zigbee sufre con el WiFi?",
+          "r": "Sí, comparten la banda de 2,4 GHz. Home Assistant recomienda primero fijar un canal WiFi estático y alejar el coordinador de los puntos de acceso."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: qué hacer según tu caso",
+        "intro": "Empieza por lo gratuito y solo después compra algo:",
+        "perfiles": [
+          {
+            "perfil": "Tengo menos de 10 aparatos y fallan algunos",
+            "texto": "Cambia el canal, el ancho y la posición del router antes de comprar nada."
+          },
+          {
+            "perfil": "Tengo muchos sensores a pilas en el WiFi",
+            "texto": "Pasa los sensores a Zigbee con un hub USB sencillo.",
+            "producto": "sonoff-zbbridge-p"
+          },
+          {
+            "perfil": "Uso Home Assistant y quiero control local",
+            "texto": "Un coordinador Zigbee USB, conectado a un puerto USB 2.0 o con cable de extensión.",
+            "producto": "sonoff-zbdongle-e"
+          }
+        ],
+        "alternativa": "si tu router de operadora no deja cambiar el canal, usa un router propio o pide al proveedor el ajuste. Consulta también [cortes de luz y dispositivos inteligentes](/articulos-editoriales/cortes-de-luz-enchufes-focos-reles-inteligentes), que explica cómo reaccionan los aparatos cuando vuelve la luz y el router se reinicia."
+      },
+      "fuentes": [
+        {
+          "texto": "Intel: cómo elegir canales de WiFi (1, 6 y 11, ancho de 20 MHz y extensores)",
+          "url": "https://www.intel.com/content/www/us/en/support/articles/000058989/wireless.html"
+        },
+        {
+          "texto": "Tapo: preguntas frecuentes del enchufe inteligente (compatible con 2,4 GHz)",
+          "url": "https://www.tapo.com/us/faqs/tapo-smart-plug-faq-common-questions-about-features-setup-and-compatibility"
+        },
+        {
+          "texto": "Home Assistant: integración ZHA (interferencia WiFi, canal estático y USB 3)",
+          "url": "https://www.home-assistant.io/integrations/zha/"
+        }
+      ]
     }
   ]
 }
