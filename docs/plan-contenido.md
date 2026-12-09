@@ -26,7 +26,6 @@ Cómo leer la lista:
 
 ### Bloque 2 — Clima, agua, energía y asistentes
 
-- [ ] T031 Guía: por qué tu WiFi se cae y cómo solucionarlo (canales, 2,4 GHz, demasiados dispositivos)
 - [ ] T032 Productos nuevos: 3 controles infrarrojos WiFi — Broadlink RM4 (Mini o Pro), SwitchBot Hub Mini y un control IR Tuya / Smart Life (categoría nueva)
 - [ ] T033 Comparativa: controlar aire acondicionado y TV por infrarrojo — Broadlink RM4 vs SwitchBot Hub vs control IR Tuya (requiere T032)
 - [ ] T034 Guía: controlar el aire acondicionado split desde el celular para ahorrar energía
@@ -129,6 +128,7 @@ Cómo leer la lista:
 
 (La tarea programada mueve aquí los temas terminados.)
 
+- [x] (2026-12-09) T031 Guía: por qué tu WiFi se cae y cómo solucionarlo (canales, 2,4 GHz, demasiados dispositivos)
 - [x] (2026-12-07) SEO: títulos y descripciones nuevos en 6 páginas que salían en el top 10–15 de Google sin clics (voltaje, medir consumo, Alexa vs Google Home, hub, Sonoff vs Tuya, relés sin neutro), y dos preguntas frecuentes que responden búsquedas reales ("¿Alexa es de Apple o de Google?", "¿El MINIR4 funciona sin neutro?")
 
 - [x] (2026-12-02) T029 Guía: Thread y los Border Routers explicados
