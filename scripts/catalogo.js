@@ -47,6 +47,7 @@ const ICONOS = {
   ayuda: '<circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/>',
   prohibido: '<circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/>',
   enchufe: '<path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/>',
+  infrarrojo: '<path d="M12 20h.01"/><path d="M2 8.82a15 15 0 0 1 20 0"/><path d="M5 12.859a10 10 0 0 1 14 0"/><path d="M8.5 16.429a5 5 0 0 1 7 0"/>',
   bombilla: '<path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/>',
   sensor: '<path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/>',
   hub: '<rect width="20" height="8" x="2" y="14" rx="2"/><path d="M6.01 18H6"/><path d="M10.01 18H10"/><path d="M15 10v4"/><path d="M17.84 7.17a4 4 0 0 0-5.66 0"/><path d="M20.66 4.34a8 8 0 0 0-11.31 0"/>',
@@ -133,6 +134,7 @@ const ILUSTRACIONES = {
   enchufe: '<rect x="38" y="22" width="124" height="180" rx="40" fill="url(#g-plastico)" stroke="#D3D7DE" stroke-width="1.5"/><rect x="56" y="62" width="88" height="104" rx="28" fill="#F4F5F8" stroke="#E0E3E8" stroke-width="1.5"/><rect x="79" y="88" width="9" height="30" rx="3" fill="#2E3138"/><rect x="112" y="88" width="9" height="30" rx="3" fill="#2E3138"/><path d="M92 146a8 8 0 0 1 16 0v8h-16z" fill="#2E3138"/><circle cx="100" cy="42" r="4.5" fill="#34D399"/><rect x="160" y="96" width="6" height="32" rx="3" fill="#C9CDD4"/>',
   sensor: '<rect x="52" y="28" width="64" height="172" rx="15" fill="url(#g-plastico)" stroke="#D3D7DE" stroke-width="1.5"/><circle cx="84" cy="54" r="4.5" fill="#5C95FF"/><rect x="66" y="178" width="36" height="4" rx="2" fill="#DDE0E6"/><rect x="128" y="64" width="30" height="102" rx="11" fill="url(#g-plastico)" stroke="#D3D7DE" stroke-width="1.5"/>',
   hub: '<rect x="32" y="48" width="136" height="136" rx="42" fill="url(#g-plastico)" stroke="#D3D7DE" stroke-width="1.5"/><circle cx="100" cy="116" r="40" fill="none" stroke="#B9D4FF" stroke-width="18" opacity=".45"/><circle cx="100" cy="116" r="40" fill="none" stroke="#5C95FF" stroke-width="6"/><circle cx="100" cy="116" r="27" fill="#F2F3F6"/><circle cx="100" cy="116" r="5" fill="#C5CAD2"/>',
+  infrarrojo: '<rect x="34" y="92" width="132" height="84" rx="38" fill="url(#g-plastico)" stroke="#D3D7DE" stroke-width="1.5"/><ellipse cx="100" cy="112" rx="34" ry="11" fill="#2E3138"/><circle cx="100" cy="150" r="4.5" fill="#5C95FF"/><path d="M72 74a40 40 0 0 1 56 0M56 56a64 64 0 0 1 88 0M40 38a88 88 0 0 1 120 0" fill="none" stroke="#5C95FF" stroke-width="5" stroke-linecap="round" opacity=".7"/>',
   interruptor: '<rect x="46" y="40" width="108" height="128" rx="18" fill="url(#g-plastico)" stroke="#D3D7DE" stroke-width="1.5"/><rect x="46" y="152" width="108" height="36" rx="9" fill="#2E3138"/><circle cx="70" cy="170" r="7.5" fill="#9AA0A9"/><circle cx="100" cy="170" r="7.5" fill="#9AA0A9"/><circle cx="130" cy="170" r="7.5" fill="#9AA0A9"/><path d="M66 170h8M96 170h8M126 170h8" stroke="#2E3138" stroke-width="2.2"/><circle cx="70" cy="66" r="4.5" fill="#34D399"/><rect x="110" y="60" width="26" height="12" rx="6" fill="#D8DBE1"/><path d="M66 100h68M66 116h46" stroke="#E0E3E8" stroke-width="5" stroke-linecap="round"/>',
 };
 
@@ -201,6 +203,7 @@ const FILAS_CATEGORIA = {
   bombilla: [['Voltaje', txt('voltaje')], ['Rosca', txt('rosca')], ['Luminosidad', txt('lumenes')], ['Color', txt('color')]],
   sensor: [['Tipo', txt('tipoSensor')], ['Batería', txt('bateria')], ['Precisión', txt('precision')], ['Alcance', txt('alcance')]],
   hub: [['Alimentación', txt('alimentacion')], ['Capacidad', txt('capacidad')]],
+  infrarrojo: [['Alimentación', txt('alimentacion')], ['Controla', txt('controla')]],
   interruptor: [['Voltaje', txt('voltaje')], ['Carga máxima', txt('cargaMax')], ['Cable neutro', txt('neutro')]],
 };
 

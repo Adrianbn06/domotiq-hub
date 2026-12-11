@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-27",
+  "actualizado": "2026-12-11",
   "categorias": {
     "enchufe": {
       "nombre": "Enchufes inteligentes",
@@ -30,6 +30,12 @@
       "singular": "Interruptor / relé",
       "icono": "🎛️",
       "intro": "Módulos que se instalan detrás del interruptor de pared para automatizar luces y ventiladores sin cambiar la decoración. Revisa si tu caja tiene cable neutro: define qué modelo puedes usar. Si no sabes hacer instalaciones eléctricas, contrata a un electricista."
+    },
+    "infrarrojo": {
+      "nombre": "Controles infrarrojos",
+      "singular": "Control infrarrojo",
+      "icono": "📺",
+      "intro": "Un control infrarrojo WiFi copia las señales del control remoto de tu aire acondicionado, televisor o ventilador y las envía desde el celular o por voz. Se alimenta por USB (un cargador de celular sirve en cualquier país) y no toca la instalación eléctrica, pero necesita ver el equipo: no atraviesa paredes."
     }
   },
   "productos": [
@@ -1375,6 +1381,118 @@
       "idealPara": "Quien ya tiene un router de borde Thread y quiere medir consumo con un enchufe estable.",
       "notaLatam": "El fabricante lo vende con clavija A/B (EE.UU. y Canadá), C/E/F, G, J e I; no lista las clavijas L (Chile e Italia) ni N (Brasil). En países con clavija A/B de 110–127 V sirve la versión de EE.UU.",
       "busqueda": "eve energy matter smart plug"
+    },
+    {
+      "slug": "broadlink-rm4-mini",
+      "nombre": "Broadlink RM4 mini",
+      "marca": "Broadlink",
+      "categoria": "infrarrojo",
+      "protocolos": [
+        "WiFi 2.4 GHz",
+        "Infrarrojo (IR)"
+      ],
+      "hub": "No necesita",
+      "app": "BroadLink",
+      "alimentacion": "USB (micro-USB); sin cargador en la caja",
+      "controla": "Solo infrarrojo (la versión RM4 pro añade radiofrecuencia)",
+      "compat": {
+        "alexa": "si",
+        "google": "si",
+        "homekit": "no",
+        "matter": "no",
+        "homeAssistant": "si"
+      },
+      "notaHA": "Integración oficial Broadlink de Home Assistant, con control local en la red.",
+      "precio": 2,
+      "resumen": "Control universal infrarrojo con WiFi 2,4 GHz que aprende las órdenes de tus controles remotos y las manda desde la app BroadLink, Alexa o Google. Es el que mejor se integra con Home Assistant de los tres.",
+      "pros": [
+        "Funciona con Alexa, Google y Home Assistant",
+        "Home Assistant lo controla de forma local en tu red",
+        "Va por USB: sirve en cualquier país con un cargador de celular"
+      ],
+      "contras": [
+        "Solo infrarrojo: para portones o cortinas de radiofrecuencia hace falta el RM4 pro",
+        "No funciona con Apple Home ni con Matter",
+        "Reseñas indican que el firmware nuevo bloquea algunas apps de terceros"
+      ],
+      "idealPara": "Quien quiere controlar un aire acondicionado split o un televisor y ya usa (o piensa usar) Home Assistant.",
+      "notaLatam": "No depende del voltaje de la pared: se alimenta por USB con cualquier cargador de celular, así que sirve igual en 110–127 V y en 220 V. Solo emite infrarrojo y necesita línea de vista con el equipo.",
+      "busqueda": "broadlink rm4 mini"
+    },
+    {
+      "slug": "switchbot-hub-mini",
+      "nombre": "SwitchBot Hub Mini",
+      "marca": "SwitchBot",
+      "categoria": "infrarrojo",
+      "protocolos": [
+        "WiFi 2.4 GHz",
+        "Bluetooth",
+        "Infrarrojo (IR)"
+      ],
+      "hub": "No necesita",
+      "app": "SwitchBot",
+      "alimentacion": "USB 5 V / 1 A; sin cargador en la caja",
+      "controla": "Infrarrojo; también hace de puente para otros dispositivos SwitchBot",
+      "compat": {
+        "alexa": "si",
+        "google": "si",
+        "homekit": "no",
+        "matter": "no",
+        "homeAssistant": "parcial"
+      },
+      "notaHA": "Se integra por la nube de SwitchBot (sin control local). La versión Matter Enabled es otro modelo.",
+      "precio": 2,
+      "resumen": "Hub infrarrojo de SwitchBot que aprende un control remoto en unos 5 segundos y deja manejar el aire acondicionado y el televisor desde la app, Alexa o Google. Es el mejor camino si ya tienes o quieres otros dispositivos SwitchBot.",
+      "pros": [
+        "Aprende un control remoto en unos 5 segundos",
+        "Funciona con Alexa, Google, Siri Shortcuts, IFTTT y SmartThings",
+        "Pequeño (65 × 65 × 20 mm) y se alimenta por USB"
+      ],
+      "contras": [
+        "Sin Apple Home ni Matter (la versión con Matter es otro modelo)",
+        "En Home Assistant solo funciona por la nube",
+        "El control infrarrojo necesita línea de vista, normalmente en la misma habitación"
+      ],
+      "idealPara": "Quien quiere empezar fácil con el aire acondicionado y el televisor, y quizá sumar luego más productos SwitchBot.",
+      "notaLatam": "Se alimenta por USB (5 V): sirve en 110–127 V y en 220 V con un cargador de celular. Solo funciona con WiFi de 2,4 GHz.",
+      "busqueda": "switchbot hub mini"
+    },
+    {
+      "slug": "control-ir-tuya-wifi",
+      "nombre": "Control IR WiFi Tuya / Smart Life (genérico)",
+      "marca": "Tuya (varias marcas)",
+      "categoria": "infrarrojo",
+      "protocolos": [
+        "WiFi 2.4 GHz",
+        "Infrarrojo (IR)"
+      ],
+      "hub": "No necesita",
+      "app": "Tuya Smart / Smart Life",
+      "alimentacion": "USB (micro-USB o USB-C, según el modelo)",
+      "controla": "Infrarrojo (algunos modelos añaden radiofrecuencia 433 MHz)",
+      "compat": {
+        "alexa": "si",
+        "google": "si",
+        "homekit": "no",
+        "matter": "no",
+        "homeAssistant": "sin-confirmar"
+      },
+      "notaHA": "La integración Tuya de Home Assistant funciona solo por la nube y su documentación no confirma el control infrarrojo.",
+      "precio": 1,
+      "resumen": "Controles infrarrojos genéricos que usan la plataforma Tuya: los venden muchas marcas con la app Tuya Smart o Smart Life. Guardan el código de los equipos en la nube y funcionan con Alexa y Google.",
+      "pros": [
+        "Suele ser la opción más económica",
+        "Funciona con Alexa y Google",
+        "Permite ajustar el aire acondicionado desde la app antes de llegar a casa"
+      ],
+      "contras": [
+        "Cada marca es distinta: alcance, alimentación y calidad cambian según el modelo",
+        "Depende de la nube de Tuya",
+        "Sin Apple Home ni Matter"
+      ],
+      "idealPara": "Quien busca lo más barato para controlar un aire acondicionado o televisor y acepta elegir bien al vendedor.",
+      "notaLatam": "Se alimenta por USB: sirve en 110–127 V y en 220 V con un cargador de celular. Revisa en la ficha de cada vendedor que el modelo sea para WiFi de 2,4 GHz y el alcance infrarrojo, porque varían entre marcas.",
+      "busqueda": "control remoto infrarrojo wifi tuya smart life"
     }
   ]
 }
