@@ -1083,6 +1083,112 @@
           "r": "Sí, con un coordinador abierto como Home Assistant. Con un hub de marca, lo más seguro es quedarte en esa marca."
         }
       ]
+    },
+    {
+      "slug": "broadlink-rm4-mini-vs-switchbot-hub-mini-vs-control-ir-tuya",
+      "titulo": "Broadlink RM4 mini vs SwitchBot Hub Mini vs control IR Tuya: aire y TV desde el celular",
+      "tituloCorto": "Broadlink RM4 vs SwitchBot vs IR Tuya: aire y TV",
+      "descripcion": "Comparamos tres controles infrarrojos WiFi para manejar el aire acondicionado y la TV: Broadlink RM4 mini, SwitchBot Hub Mini y control IR Tuya.",
+      "actualizado": "2026-12-14",
+      "productos": [
+        "broadlink-rm4-mini",
+        "switchbot-hub-mini",
+        "control-ir-tuya-wifi"
+      ],
+      "intro": [
+        "Tienes un aire acondicionado split o un televisor que solo se maneja con su control remoto. Un **control infrarrojo WiFi** copia las órdenes de ese control y las envía desde el celular, por voz con Alexa o Google, o dentro de una rutina. No toca la instalación eléctrica y no cambia tus equipos.",
+        "Comparamos tres opciones del catálogo: el **Broadlink RM4 mini**, el **SwitchBot Hub Mini** y los **controles IR genéricos de Tuya / Smart Life**. Revisamos las fichas de los fabricantes y la documentación de Home Assistant. Te contamos también los contras de cada uno."
+      ],
+      "secciones": [
+        {
+          "titulo": "Voltaje y clavija: se alimentan por USB",
+          "parrafos": [
+            "Los tres se alimentan por USB, así que sirven igual en países de 110–127 V (México, Centroamérica, Colombia) que en los de 220 V (Perú, Chile, Argentina). Basta con un cargador de celular. En el Broadlink y el SwitchBot el cargador no viene en la caja, según sus fichas del catálogo.",
+            "Conectan solo a WiFi de **2,4 GHz**. Si tu router mezcla 2,4 y 5 GHz con el mismo nombre, puede fallar la configuración inicial; mira nuestra guía de [por qué se cae el WiFi con dispositivos inteligentes](/articulos-editoriales/wifi-se-cae-dispositivos-inteligentes-canales-2-4-ghz). No hay instalación eléctrica, así que no hace falta electricista."
+          ]
+        },
+        {
+          "titulo": "Cómo funciona el infrarrojo y qué limita",
+          "parrafos": [
+            "El control remoto de un aire o una TV manda pulsos de luz infrarroja. Estos aparatos **aprenden** esos pulsos (apuntas tu control al aparato y pulsas un botón) y los repiten cuando se lo pides desde la app.",
+            "La limitación más importante: el infrarrojo **necesita línea de vista** y no atraviesa paredes. Pon el control en la misma habitación que el aire, con un sitio despejado hacia el equipo. Además, la comunicación es de ida: el aparato no sabe si el aire realmente se encendió, a menos que otro sensor lo confirme."
+          ]
+        },
+        {
+          "titulo": "Broadlink RM4 mini: el más flexible para Home Assistant",
+          "parrafos": [
+            "El RM4 mini es solo infrarrojo. Si necesitas radiofrecuencia (por ejemplo, para algunos portones o cortinas), hace falta el modelo RM4 pro. La documentación de Home Assistant confirma que la integración Broadlink soporta ambos modelos, que se comunica de forma **local** en tu red (sin pasar por internet) y que el RM4 mini permite aprender, enviar y borrar códigos infrarrojos.",
+            "Funciona con Alexa y Google según su ficha. No funciona con Apple Home ni con Matter. Como contra, reseñas indican que el firmware nuevo bloquea algunas apps de terceros: si piensas usar una app que no sea la oficial, investiga antes de comprar."
+          ]
+        },
+        {
+          "titulo": "SwitchBot Hub Mini: el más fácil para empezar",
+          "parrafos": [
+            "Según su ficha, aprende un control remoto en unos 5 segundos y funciona con Alexa, Google, Siri Shortcuts, IFTTT y SmartThings. Mide 65 × 65 × 20 mm y se alimenta por USB de 5 V.",
+            "Si ya tienes o piensas comprar otros productos SwitchBot, hace de puente para ellos. Como contra, en Home Assistant se integra solo por la nube de SwitchBot, y no tiene Apple Home ni Matter: existe una versión con Matter, pero es otro modelo y no la comparamos aquí."
+          ]
+        },
+        {
+          "titulo": "Control IR Tuya / Smart Life: el más barato, con asteriscos",
+          "parrafos": [
+            "Son aparatos genéricos que venden muchas marcas con la app Tuya Smart o Smart Life. Son la opción más económica del catálogo y funcionan con Alexa y Google. El problema es que cada marca es distinta: cambian el alcance, el conector USB (micro-USB o USB-C) y la calidad. Revisa en la ficha del vendedor que el modelo sea para WiFi de 2,4 GHz.",
+            "Depende de la nube de Tuya. En Home Assistant, su documentación indica que la integración Tuya es de tipo **nube** y que no soporta la plataforma de control remoto (`remote`), así que no podemos confirmar que el infrarrojo funcione allí; lo marcamos como `sin-confirmar`. Si quieres Home Assistant, elige el Broadlink."
+          ]
+        },
+        {
+          "titulo": "Aire acondicionado: ahorrar energía sin ilusiones",
+          "parrafos": [
+            "Con cualquiera de los tres puedes apagar el aire desde la cama o antes de salir de casa, y programar un horario. Esto ayuda a no dejarlo prendido sin necesidad. No prometemos un porcentaje de ahorro: depende de tu equipo, tu clima y tus hábitos.",
+            "Si quieres que el aire reaccione a la temperatura del cuarto, necesitarás un sensor aparte y una regla de automatización; te ayuda nuestra comparativa de [sensores de temperatura y humedad](/comparativas/aqara-vs-sonoff-snzb-02p-sensor-temperatura-humedad). Para ver los tres lado a lado, usa el [comparador](/comparar#p=broadlink-rm4-mini,switchbot-hub-mini,control-ir-tuya-wifi)."
+          ]
+        },
+        {
+          "titulo": "Precio y qué conviene",
+          "parrafos": [
+            "De forma orientativa, el control IR Tuya está en el rango más bajo (menos de 15 USD), y el Broadlink RM4 mini y el SwitchBot Hub Mini en el medio (15–40 USD). Los precios cambian según el país, la tienda y los impuestos de importación.",
+            "Antes de comprar, comprueba que tu aire o TV usa control remoto infrarrojo (la mayoría de los splits lo usan) y que el aparato soporta su marca en la app. Si tu control es de radiofrecuencia o Bluetooth, no servirá ninguno de estos."
+          ]
+        }
+      ],
+      "veredicto": [
+        {
+          "perfil": "Usas Home Assistant o quieres control local en tu red",
+          "producto": "broadlink-rm4-mini",
+          "motivo": "Home Assistant lo controla de forma local y funciona con Alexa y Google."
+        },
+        {
+          "perfil": "Quieres empezar fácil y quizá sumar más productos SwitchBot",
+          "producto": "switchbot-hub-mini",
+          "motivo": "Aprende un control en unos 5 segundos y funciona con Alexa, Google y SmartThings."
+        },
+        {
+          "perfil": "Buscas lo más económico y aceptas elegir bien al vendedor",
+          "producto": "control-ir-tuya-wifi",
+          "motivo": "Es el rango de precio más bajo y funciona con Alexa y Google, aunque depende de la nube de Tuya."
+        }
+      ],
+      "faq": [
+        {
+          "p": "¿Sirven en 110 V y en 220 V?",
+          "r": "Sí. Los tres se alimentan por USB, así que solo necesitas un cargador de celular de tu país."
+        },
+        {
+          "p": "¿Funcionan con Apple Home?",
+          "r": "No. Ninguno de los tres figura con Apple Home ni Matter en el catálogo."
+        },
+        {
+          "p": "¿Atraviesa paredes la señal?",
+          "r": "No. El infrarrojo necesita línea de vista con el aire o la TV, normalmente en la misma habitación."
+        },
+        {
+          "p": "¿Necesito un electricista?",
+          "r": "No. No se conectan a la instalación eléctrica; solo a un cargador USB."
+        },
+        {
+          "p": "¿Funcionan si se cae internet?",
+          "r": "Depende del modelo. El Broadlink se controla de forma local con Home Assistant; el SwitchBot en Home Assistant y el Tuya dependen de su nube."
+        }
+      ]
     }
   ]
 }
