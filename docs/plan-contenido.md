@@ -26,7 +26,6 @@ Cómo leer la lista:
 
 ### Bloque 2 — Clima, agua, energía y asistentes
 
-- [ ] T033 Comparativa: controlar aire acondicionado y TV por infrarrojo — Broadlink RM4 vs SwitchBot Hub vs control IR Tuya (requiere T032)
 - [ ] T034 Guía: controlar el aire acondicionado split desde el celular para ahorrar energía
 - [ ] T035 Reescribir el glosario de domótica con todos los términos que hay que conocer (mantener la URL)
 - [ ] T036 Guía: sensores de movimiento vs sensores de presencia (mmWave): diferencias y cuándo usar cada uno
@@ -176,3 +175,4 @@ Cómo leer la lista:
 - [x] (2026-11-20) T023 Guía: domótica en departamentos alquilados: instalaciones sin obras
 - [x] (2026-11-25) T026 Guía: crea tu primera rutina en Alexa desde cero
 - [x] (2026-12-04) T030 Comparativa: sensores de temperatura y humedad Aqara vs Sonoff SNZB-02P
+- [x] (2026-12-14) T033 Comparativa: controlar aire acondicionado y TV por infrarrojo — Broadlink RM4 vs SwitchBot Hub vs control IR Tuya
