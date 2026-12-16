@@ -4514,6 +4514,177 @@
           "url": "https://www.home-assistant.io/integrations/zha/"
         }
       ]
+    },
+    {
+      "slug": "controlar-aire-acondicionado-split-celular-ahorrar-energia",
+      "etiqueta": "❄️ Clima y energía",
+      "titulo": "Cómo controlar tu aire acondicionado split desde el celular y evitar dejarlo prendido de más",
+      "tituloCorto": "Controla tu aire acondicionado split desde el celular",
+      "descripcion": "Apaga o programa tu aire split desde el celular con un control infrarrojo WiFi: cómo funciona, qué necesitas, sus límites y qué modelo elegir.",
+      "publicado": "2026-12-16",
+      "actualizado": "2026-12-16",
+      "intro": [
+        "Sales de casa y no recuerdas si apagaste el aire, o llegas a un cuarto que parece horno y quieres enfriarlo antes de entrar. Un aire acondicionado split se maneja con un control remoto, y ese control habla en **infrarrojo**: un controlador universal con WiFi puede aprender esas órdenes y repetirlas desde tu celular, sin abrir la pared ni tocar la instalación eléctrica.",
+        "En esta guía analizamos cómo funciona ese truco por debajo, qué necesitas, cómo conviene programarlo para no dejar el equipo prendido sin necesidad y qué límites tiene. Revisamos los datos en la documentación de los fabricantes y de Home Assistant, y no prometemos porcentajes de ahorro que no podamos comprobar."
+      ],
+      "secciones": [
+        {
+          "titulo": "Cómo funciona el control por infrarrojo",
+          "bloques": [
+            {
+              "p": "El control remoto de tu split manda pulsos de luz infrarroja con la orden completa: encender, modo frío, temperatura, ventilador. Un controlador infrarrojo WiFi hace de **segundo control remoto**: apuntas tu control original hacia él, pulsas un botón y lo **aprende**; después repite esa señal cuando se lo pides desde la app. Home Assistant lo describe así para Broadlink: se lanza el aprendizaje, parpadea el LED, se apunta el control al aparato y se pulsa el botón. SwitchBot indica que su Hub Mini copia las señales de un control existente en unos 5 segundos."
+            },
+            {
+              "p": "El aparato no está conectado al aire por cable: solo le «habla» con luz. Por eso **no toca la instalación eléctrica** y no hace falta electricista. Eso sí, el infrarrojo necesita **línea de vista** y no atraviesa paredes: el controlador debe estar en la misma habitación, con un espacio despejado hacia la unidad interior."
+            },
+            {
+              "h3": "Qué ocurre entre el celular y el aire"
+            },
+            {
+              "lista": [
+                "Tu celular manda la orden por internet (o por tu red local, según el modelo) al controlador.",
+                "El controlador, conectado a tu WiFi de **2,4 GHz**, emite el pulso infrarrojo.",
+                "El split recibe la señal como si viniera de su control original.",
+                "La comunicación es de ida: el controlador no sabe si el aire realmente cambió de estado."
+              ]
+            },
+            {
+              "nota": "Si tu WiFi se desconecta con frecuencia, revisa nuestra guía sobre [por qué se cae el WiFi con dispositivos inteligentes](/articulos-editoriales/wifi-se-cae-dispositivos-inteligentes-canales-2-4-ghz)."
+            }
+          ]
+        },
+        {
+          "titulo": "Qué necesitas y cómo configurarlo",
+          "bloques": [
+            {
+              "p": "Necesitas un aire split con control remoto infrarrojo (la gran mayoría lo trae, pero confírmalo en el manual), un controlador infrarrojo WiFi, un cargador USB de celular y una red WiFi de 2,4 GHz. Los tres controladores del catálogo se alimentan por USB, así que **sirven igual en 110–127 V que en 220 V**; solo cambia el enchufe del cargador que uses."
+            },
+            {
+              "lista": [
+                "Conecta el controlador a un cargador USB, en un lugar con vista directa al aire.",
+                "Instala su app y conéctalo a tu WiFi de 2,4 GHz.",
+                "Agrega el aire como dispositivo: la app suele traer una lista de marcas o te deja copiar tu control original.",
+                "Prueba encender, apagar y cambiar la temperatura. Si no responde, acércalo y revisa que nada tape la señal.",
+                "Guarda tus escenas habituales: «Dormir», «Llegando a casa» y «Apagar todo»."
+              ],
+              "ordenada": true
+            },
+            {
+              "oferta": "control-ir-tuya-wifi",
+              "motivo": "La opción más económica del catálogo (rango de menos de 15 USD) y funciona con Alexa y Google. Contras: cada marca es distinta en alcance y conector USB, depende de la nube de Tuya y no tiene Apple Home ni Matter."
+            },
+            {
+              "aviso": "Estos aparatos solo emiten luz: no se conectan a los cables del aire. Si alguien te propone conectar un aire a un enchufe o relé inteligente para encenderlo, consulta antes a un electricista, porque un split consume mucha corriente y una instalación mal hecha puede ser peligrosa."
+            }
+          ]
+        },
+        {
+          "titulo": "Cómo usarlo para no dejar el aire prendido de más",
+          "bloques": [
+            {
+              "p": "El control desde el celular ayuda a **no olvidar el aire encendido**: puedes apagarlo desde la cama o desde la calle, y programar un horario. Cuánto ahorras depende de tu equipo, tu clima y tus hábitos. Por eso **no prometemos un porcentaje**: no encontramos una cifra fiable que sirva para todos los casos."
+            },
+            {
+              "h3": "Rutinas que sí tienen sentido"
+            },
+            {
+              "lista": [
+                "**Apagado de seguridad:** una escena que apague el aire a una hora fija, por si te quedas dormido o sales con prisa.",
+                "**Modo noche:** una orden con temperatura moderada y ventilador bajo antes de acostarte, y un apagado programado.",
+                "**Llegar a casa:** prenderlo unos minutos antes de entrar, sin dejarlo toda la tarde.",
+                "**Con un sensor de temperatura:** una regla que lo apague cuando el cuarto ya está fresco. Mira nuestra [comparativa de sensores de temperatura y humedad](/comparativas/aqara-vs-sonoff-snzb-02p-sensor-temperatura-humedad)."
+              ]
+            },
+            {
+              "oferta": "switchbot-hub-mini",
+              "motivo": "El camino más fácil para empezar: según su ficha aprende un control en unos 5 segundos y funciona con Alexa, Google y IFTTT. Sus contras: en Home Assistant solo va por la nube y no tiene Apple Home ni Matter."
+            },
+            {
+              "oferta": "broadlink-rm4-mini",
+              "motivo": "El que mejor se integra con Home Assistant: la documentación lo lista como compatible, con control local en tu red. Contras: solo infrarrojo, sin Apple Home ni Matter, y reseñas indican que el firmware nuevo bloquea algunas apps de terceros."
+            },
+            {
+              "p": "Para ver con calma las diferencias entre los tres, usa el [comparador](/comparar#p=broadlink-rm4-mini,switchbot-hub-mini,control-ir-tuya-wifi) o la [comparativa de controles infrarrojos](/comparativas/broadlink-rm4-mini-vs-switchbot-hub-mini-vs-control-ir-tuya)."
+            }
+          ]
+        },
+        {
+          "titulo": "Límites y problemas frecuentes",
+          "bloques": [
+            {
+              "lista": [
+                "**Sin confirmación de estado:** si alguien enciende el aire con el control original, la app puede mostrar algo distinto a la realidad. No pudimos confirmar en las fuentes que los modelos del catálogo lean el estado real del aire.",
+                "**Marcas y modelos:** cada split usa su propio código; antes de comprar revisa que la app soporte tu marca o que pueda copiar tu control.",
+                "**Sin internet:** si usas la nube del fabricante y se cae el internet, puede dejar de responder desde fuera de casa. Con Broadlink y Home Assistant el control es local en tu red.",
+                "**Cortes de luz:** al volver la luz el controlador se reinicia; revisa [cómo reaccionan los aparatos a un corte](/articulos-editoriales/cortes-de-luz-enchufes-focos-reles-inteligentes).",
+                "**Aire con WiFi integrado:** algunos equipos nuevos traen su propia app. Si el tuyo la tiene, esa opción puede darte más información que un control infrarrojo; revisa el manual."
+              ]
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**No requiere instalación eléctrica:** solo se conecta a un cargador USB.",
+        "**Sirve en 110–127 V y en 220 V**, porque se alimenta por USB.",
+        "**Evita olvidos:** apagas el aire desde el celular y programas horarios.",
+        "**Es barato frente a cambiar de aire:** el rango de precio va de menos de 15 USD a 15–40 USD, de forma orientativa."
+      ],
+      "desventajas": [
+        "**No sabe el estado real del aire**, porque la comunicación es de ida.",
+        "**Necesita línea de vista** y estar en la misma habitación.",
+        "**Algunos modelos dependen de la nube** del fabricante.",
+        "**No hay cifra fiable de ahorro:** depende de tu equipo, clima y hábitos."
+      ],
+      "faq": [
+        {
+          "p": "¿Funciona con cualquier aire acondicionado split?",
+          "r": "Con los que se manejan con control remoto infrarrojo, que son la mayoría. Revisa en el manual que el tuyo use infrarrojo y que la app soporte tu marca o pueda copiar tu control."
+        },
+        {
+          "p": "¿Necesito un electricista para instalarlo?",
+          "r": "No: el controlador solo emite infrarrojo y se alimenta por USB. Un electricista solo hace falta si piensas tocar la instalación eléctrica del aire."
+        },
+        {
+          "p": "¿Puedo controlar el aire con Alexa o Google?",
+          "r": "Sí: según sus fichas, los tres controladores del catálogo funcionan con Alexa y Google. Ninguno funciona con Apple Home ni con Matter."
+        },
+        {
+          "p": "¿Cuánto voy a ahorrar en la factura de luz?",
+          "r": "No hay un porcentaje fiable para todos. Ayuda a no dejar el aire prendido sin necesidad, pero el ahorro depende de tu equipo, tu clima y tus hábitos."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: qué controlador elegir según tu caso",
+        "intro": "Los tres cumplen la misma función; cambia la integración y el precio:",
+        "perfiles": [
+          {
+            "perfil": "Quiero empezar fácil y con mi celular",
+            "texto": "Un hub infrarrojo con app sencilla y aprendizaje rápido.",
+            "producto": "switchbot-hub-mini"
+          },
+          {
+            "perfil": "Uso Home Assistant y quiero control local",
+            "texto": "Integración oficial con control en tu red.",
+            "producto": "broadlink-rm4-mini"
+          },
+          {
+            "perfil": "Busco lo más barato y acepto elegir bien al vendedor",
+            "texto": "Genérico Tuya con la app Smart Life; revisa alcance, conector USB y WiFi de 2,4 GHz.",
+            "producto": "control-ir-tuya-wifi"
+          }
+        ],
+        "alternativa": "si tu aire ya trae WiFi y app propia, empieza por esa app antes de comprar nada. Y si quieres apoyarte en sensores, consulta nuestra [comparativa de sensores de temperatura y humedad](/comparativas/aqara-vs-sonoff-snzb-02p-sensor-temperatura-humedad)."
+      },
+      "fuentes": [
+        {
+          "texto": "Home Assistant: integración Broadlink (aprender códigos IR, control local y RM4 mini)",
+          "url": "https://www.home-assistant.io/integrations/broadlink/"
+        },
+        {
+          "texto": "SwitchBot: ficha del Hub Mini (aprendizaje en 5 s, alimentación 5 V / 1 A, escenas y horarios)",
+          "url": "https://us.switch-bot.com/pages/switchbot-hub-mini"
+        }
+      ]
     }
   ]
 }
