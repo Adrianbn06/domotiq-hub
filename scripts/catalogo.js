@@ -521,13 +521,19 @@ const VEREDICTO = {
 function seccionPais(p) {
   const tipo = tipoRed(p);
   if (tipo === 'independiente') {
-    return `<p>Funciona con pilas o por USB, así que <strong>no depende del voltaje</strong>: sirve igual en los ${PAISES.length} países de <a href="/paises/">nuestra lista</a>. ${esc(p.notaLatam)}</p>`;
+    return `<p>Funciona con pilas o por USB, así que <strong>no depende del voltaje</strong>: sirve igual en los ${PAISES.length} países de <a href="/paises/">nuestra lista</a>.</p>`;
   }
   const filas = PAISES.map(([nombre, , v, clavijas, grupo, slug]) => {
     const [cls, texto] = VEREDICTO[veredictoRed(p, grupo)];
     return `<tr><th scope="row"><a href="/paises/${esc(slug)}">${esc(nombre)}</a></th><td>${esc(v)} V · clavija ${esc(clavijas)}</td><td>${estado(cls, texto)}</td></tr>`;
   }).join('\n');
-  return `<p>${tipo === 'universal' ? `Acepta ${esc(p.voltaje)}: sirve en la red de todos estos países, pero ${p.clavija ? 'revisa que la clavija sea la de tu tomacorriente' : 'revisa la versión antes de comprar'}.` : esc(p.notaLatam)}</p>
+  // La nota para Latinoamérica ya sale arriba en la ficha: aquí solo la regla de la tabla
+  const intro = tipo === 'universal'
+    ? `Acepta ${esc(p.voltaje)}: sirve en la red de todos estos países${p.clavija ? ', pero revisa que la clavija sea la de tu tomacorriente' : ''}.`
+    : tipo === 'versiones'
+      ? 'Se vende en versiones por país: sirve si compras la que corresponde a tu red y a tu clavija.'
+      : `Está hecho para ${esc(p.voltaje)}: sirve en los países con esa red.`;
+  return `<p>${intro}</p>
 <div class="table-wrap"><table>
 <thead><tr><th scope="col">País</th><th scope="col">Red y clavija habituales</th><th scope="col">¿Sirve?</th></tr></thead>
 <tbody>
