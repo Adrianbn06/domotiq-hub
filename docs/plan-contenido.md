@@ -122,6 +122,8 @@ Cómo leer la lista:
 
 ## Hechos
 
+- [x] (2026-12-18) Fichas más completas: secciones "¿Funciona en tu país?" y "Qué necesitas para usarlo" en las 38 fichas, y 3–5 preguntas con fuente del fabricante en los 8 sensores. Corrección: el Sonoff SNZB-02P, SNZB-03P y SNZB-04P sí funcionan con Apple Home a través de un puente Matter (y sus 3 comparativas). El glosario ya tiene la marca `<main>`
+
 (La tarea programada mueve aquí los temas terminados.)
 
 - [x] (2026-12-11) T032 Productos nuevos: 3 controles infrarrojos WiFi — Broadlink RM4 mini, SwitchBot Hub Mini y control IR Tuya / Smart Life (categoría nueva)

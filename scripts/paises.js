@@ -14,7 +14,7 @@
 
 import fs from 'fs';
 import path from 'path';
-import { esc, pagina, tituloSeo, icono, fila, pila, tarjetaProducto, tipoRed, PAISES, AVISO_AFILIADOS } from './catalogo.js';
+import { esc, pagina, tituloSeo, icono, fila, pila, tarjetaProducto, veredictoRed, PAISES, AVISO_AFILIADOS } from './catalogo.js';
 import { leerMejores } from './mejores.js';
 
 const DIR = 'paises';
@@ -50,14 +50,8 @@ const pais = ([nombre, codigo, v, clavijas, grupo, slug, nominal, hz, zwave]) =>
 const redDe = (p) => (p.grupo === 'br' ? '127 V o 220 V, según la ciudad' : p.grupo === '110' ? `${p.nominal} V` : '220–240 V');
 const rosca = (p) => (p.grupo === '110' ? 'E26' : p.grupo === '220' ? 'E27' : null);
 
-// sirve | version (hay que elegir la del país) | ciudad (Brasil: depende del voltaje de la ciudad) | no
-function veredicto(prod, p) {
-  const tipo = tipoRed(prod);
-  if (tipo === 'independiente' || tipo === 'universal') return 'sirve';
-  if (tipo === 'versiones') return 'version';
-  if (p.grupo === 'br') return 'ciudad';
-  return prod.voltajes.includes(p.grupo) ? 'sirve' : 'no';
-}
+// Misma regla que la ficha de cada producto (veredictoRed en scripts/catalogo.js)
+const veredicto = (prod, p) => veredictoRed(prod, p.grupo);
 
 const datos = (filas) => `<dl class="group datos">
 ${filas.map(([dt, dd]) => `<div class="dato"><dt>${esc(dt)}</dt><dd>${esc(dd)}</dd></div>`).join('\n')}

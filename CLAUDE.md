@@ -51,6 +51,10 @@ técnico pero fácil de entender, pensado para ayudar al lector a decidir qué c
 ## Dónde va cada cosa
 
 - `data/productos.json` — catálogo. Copia la estructura de un producto de la misma categoría.
+  Campo opcional `preguntas`: lista de `{ "p", "r", "fuente": { "texto", "url" } }` con preguntas propias del producto
+  (3–5), sacadas de la web o el manual del fabricante; la ficha las muestra con sus fuentes y como datos para Google.
+  El build falla si una pregunta no tiene fuente `https://`. Lo que no se pueda confirmar no se escribe.
+  Las secciones "¿Funciona en tu país?" y "Qué necesitas para usarlo" de la ficha salen solas de los datos.
   Compatibilidad permitida: `si`, `no`, `via-hub`, `via-matter`, `parcial`, `algunos-modelos`, `sin-confirmar`.
   Categorías existentes: `enchufe`, `bombilla`, `sensor`, `hub`, `interruptor`. Para crear una categoría
   nueva también hay que añadir en `scripts/catalogo.js` sus filas (`FILAS_CATEGORIA`), su icono (`ICONOS`)

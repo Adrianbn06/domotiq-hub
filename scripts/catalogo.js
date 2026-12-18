@@ -500,7 +500,76 @@ export function descripcionProducto(p) {
   return `${frase}.${cola}`;
 }
 
+// ¿Sirve el producto en una red? sirve | version (elegir la del país) | ciudad (Brasil) | no
+// Única regla: la usan la ficha ("¿Funciona en tu país?") y las páginas por país (scripts/paises.js)
+export function veredictoRed(prod, grupo) {
+  const tipo = tipoRed(prod);
+  if (tipo === 'independiente' || tipo === 'universal') return 'sirve';
+  if (tipo === 'versiones') return 'version';
+  if (grupo === 'br') return 'ciudad';
+  return prod.voltajes.includes(grupo) ? 'sirve' : 'no';
+}
+
+const VEREDICTO = {
+  sirve: ['yes', 'Sí'],
+  version: ['partial', 'Con la versión de tu país'],
+  ciudad: ['partial', 'Según el voltaje de tu ciudad'],
+  no: ['no', 'No'],
+};
+
+// "¿Funciona en tu país?": una frase si no depende de la red; si depende, una fila por país
+function seccionPais(p) {
+  const tipo = tipoRed(p);
+  if (tipo === 'independiente') {
+    return `<p>Funciona con pilas o por USB, así que <strong>no depende del voltaje</strong>: sirve igual en los ${PAISES.length} países de <a href="/paises/">nuestra lista</a>.</p>`;
+  }
+  const filas = PAISES.map(([nombre, , v, clavijas, grupo, slug]) => {
+    const [cls, texto] = VEREDICTO[veredictoRed(p, grupo)];
+    return `<tr><th scope="row"><a href="/paises/${esc(slug)}">${esc(nombre)}</a></th><td>${esc(v)} V · clavija ${esc(clavijas)}</td><td>${estado(cls, texto)}</td></tr>`;
+  }).join('\n');
+  // La nota para Latinoamérica ya sale arriba en la ficha: aquí solo la regla de la tabla
+  const intro = tipo === 'universal'
+    ? `Acepta ${esc(p.voltaje)}: sirve en la red de todos estos países${p.clavija ? ', pero revisa que la clavija sea la de tu tomacorriente' : ''}.`
+    : tipo === 'versiones'
+      ? 'Se vende en versiones por país: sirve si compras la que corresponde a tu red y a tu clavija.'
+      : `Está hecho para ${esc(p.voltaje)}: sirve en los países con esa red.`;
+  return `<p>${intro}</p>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">País</th><th scope="col">Red y clavija habituales</th><th scope="col">¿Sirve?</th></tr></thead>
+<tbody>
+${filas}
+</tbody></table></div>`;
+}
+
+// "Qué necesitas para usarlo": lo que hay que tener en casa, a partir de los datos de la ficha
+function necesitas(p) {
+  const items = [];
+  const proto = p.protocolos.join(' ');
+  if (!p.hub || /^no necesita/i.test(p.hub)) items.push('<strong>Hub:</strong> no necesita; se conecta directo a tu red.');
+  else items.push(`<strong>Hub:</strong> ${esc(p.hub)}.`);
+  if (/2[.,]4 ?GHz/i.test(proto)) items.push('<strong>WiFi:</strong> una red de 2,4 GHz (no conecta a la de 5 GHz). Si tu router es de doble banda, mira <a href="/articulos-editoriales/enchufe-foco-inteligente-no-conecta-wifi">qué hacer si no conecta</a>.');
+  if (/zigbee/i.test(proto) && p.categoria !== 'hub') items.push('<strong>Zigbee:</strong> un coordinador o hub Zigbee cerca; los enchufes y relés Zigbee con corriente ayudan a extender la red. Más en <a href="/articulos-editoriales/que-es-un-hub-domotico-cuando-lo-necesitas">qué es un hub</a>.');
+  if (/thread/i.test(proto) && p.categoria !== 'hub') items.push('<strong>Thread:</strong> un router de borde Thread. Lo explicamos en <a href="/articulos-editoriales/thread-border-router-que-es-y-cual-necesitas">Thread y los Border Routers</a>.');
+  if (p.app) items.push(`<strong>App:</strong> ${esc(p.app)}, para configurarlo la primera vez.`);
+  if (p.bateria) items.push(`<strong>Energía:</strong> pila ${esc(p.bateria)}.`);
+  else if (p.voltaje) items.push(`<strong>Energía:</strong> ${esc(p.voltaje)}.`);
+  if (p.categoria === 'interruptor') items.push('<strong>Instalación:</strong> va conectado a la instalación eléctrica; si no tienes experiencia, contrata a un electricista.');
+  return `<ul>\n${items.map((t) => `<li>${t}</li>`).join('\n')}\n</ul>`;
+}
+
+// Preguntas propias del producto (campo "preguntas" de data/productos.json), cada una con su fuente
+function validarPreguntas(p) {
+  for (const q of p.preguntas || []) {
+    if (!q.p || !q.r) throw new Error(`Producto ${p.slug}: cada pregunta necesita "p" y "r"`);
+    if (!q.fuente?.url || !/^https:\/\//.test(q.fuente.url) || !q.fuente.texto) throw new Error(`Producto ${p.slug}: la pregunta "${q.p}" necesita una fuente con "texto" y "url" (https)`);
+    if (/\bprobamos\b|nuestras pruebas/i.test(q.r)) throw new Error(`Producto ${p.slug}: no digas "probamos"`);
+  }
+}
+
 function paginaProducto(p, data, tiendas, comparativas = [], guias = [], mejores = []) {
+  validarPreguntas(p);
+  const preguntasP = p.preguntas || [];
+  const fuentesP = [...new Map(preguntasP.map((q) => [q.fuente.url, q.fuente])).values()];
   const enComparativas = comparativas.filter((c) => c.productos.includes(p.slug));
   const enMejores = mejores.filter((m) => m.seleccion.some((s) => s.producto === p.slug));
   const enGuias = guias.filter((g) => productosDeGuia(g).includes(p.slug))
@@ -537,6 +606,10 @@ ${p.generico ? `<div class="callout warn">${icono('alerta')}<p><strong>Producto 
 ${datos(fichaTecnica(p))}
 <h2>Compatibilidad</h2>
 ${datos(compat)}
+<h2 id="tu-pais">¿Funciona en tu país?</h2>
+${seccionPais(p)}
+<h2 id="que-necesitas">Qué necesitas para usarlo</h2>
+${necesitas(p)}
 <h2>Ventajas y desventajas</h2>
 <div class="proscons">
   <div><h3>Ventajas</h3><div class="group">${p.pros.map((x) => `<div class="fila"><span class="ib ok">${icono('check')}</span><span class="fila-t"><strong>${esc(x)}</strong></span></div>`).join('')}</div></div>
@@ -553,6 +626,12 @@ ${enGuias.map((g) => fila({ href: `/articulos-editoriales/${g.slug}`, titulo: g.
 </div>` : ''}
 <h2>¿Para quién es?</h2>
 <p>${esc(p.idealPara)}</p>
+${preguntasP.length ? `<h2 id="preguntas-frecuentes">Preguntas frecuentes</h2>
+${preguntasP.map((q) => `<details class="faq"><summary>${fmt(q.p)}</summary><p>${fmt(q.r)}</p></details>`).join('\n')}
+<h3>Fuentes</h3>
+<ul class="small">
+${fuentesP.map((f) => `<li><a href="${esc(f.url)}" rel="noopener nofollow">${esc(f.texto)}</a></li>`).join('\n')}
+</ul>` : ''}
 ${otros.length ? `<h2>Compáralo con otros ${esc(cat.nombre.toLowerCase())}</h2>
 <div class="group">
 ${otros.map((o) => fila({ href: `/comparar#p=${p.slug},${o.slug}`, titulo: `vs ${o.nombre}`, inicio: pila([o.categoria]) })).join('\n')}
@@ -571,7 +650,10 @@ ${tiendasP.length ? `<div class="buybar" hidden><span class="num">${esc(PRECIO[p
     scripts: ['/assets/ficha.js'],
     breadcrumbs: [['Inicio', '/'], ['Productos', '/productos/'], [p.nombre, `/productos/${p.slug}`]],
     body,
-  });
+  }).replace('</head>', preguntasP.length ? `  <script type="application/ld+json">${JSON.stringify({
+    '@context': 'https://schema.org', '@type': 'FAQPage',
+    mainEntity: preguntasP.map((q) => ({ '@type': 'Question', name: plano(q.p), acceptedAnswer: { '@type': 'Answer', text: plano(q.r) } })),
+  }).replace(/</g, '\\u003c')}</script>\n</head>` : '</head>');
 }
 
 // ─── COMPARADOR ───────────────────────────────────────────────────────────────

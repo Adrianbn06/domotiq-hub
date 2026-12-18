@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11",
+  "actualizado": "2026-12-18",
   "categorias": {
     "enchufe": {
       "nombre": "Enchufes inteligentes",
@@ -608,7 +608,33 @@
       ],
       "idealPara": "Alarmas caseras y luces que se encienden al abrir una puerta.",
       "notaLatam": "Funciona a pilas: no depende del voltaje de tu país.",
-      "busqueda": "aqara door window sensor t1"
+      "busqueda": "aqara door window sensor t1",
+      "preguntas": [
+        {
+          "p": "¿A qué distancia tiene que quedar el imán?",
+          "r": "Aqara indica una distancia máxima de detección de **22 mm** entre el sensor y el imán.",
+          "fuente": {
+            "texto": "Aqara: especificaciones del Door and Window Sensor T1",
+            "url": "https://www.aqara.com/en/product/door-and-window-sensor-t1/door-and-window-sensor-t1-specs/"
+          }
+        },
+        {
+          "p": "¿Qué código de modelo busco en la tienda?",
+          "r": "**DW-S03D**. Comprueba que el anuncio diga ese modelo, para no confundirlo con otros sensores de puerta de Aqara.",
+          "fuente": {
+            "texto": "Aqara: especificaciones del Door and Window Sensor T1",
+            "url": "https://www.aqara.com/en/product/door-and-window-sensor-t1/door-and-window-sensor-t1-specs/"
+          }
+        },
+        {
+          "p": "¿En qué condiciones funciona?",
+          "r": "De -10 a 45 °C y con humedad de 0 a 95 % sin condensación. En la caja vienen el sensor (con su adhesivo), el imán y el manual.",
+          "fuente": {
+            "texto": "Aqara: especificaciones del Door and Window Sensor T1",
+            "url": "https://www.aqara.com/en/product/door-and-window-sensor-t1/door-and-window-sensor-t1-specs/"
+          }
+        }
+      ]
     },
     {
       "slug": "aqara-sensor-temperatura-humedad",
@@ -644,7 +670,41 @@
       ],
       "idealPara": "Automatizar el aire acondicionado o un deshumidificador.",
       "notaLatam": "Rango de -20 a 50 °C: sirve en cualquier clima de la región.",
-      "busqueda": "aqara temperature humidity sensor"
+      "busqueda": "aqara temperature humidity sensor",
+      "preguntas": [
+        {
+          "p": "¿También mide la presión atmosférica?",
+          "r": "Sí. Además de temperatura y humedad, mide la presión de 30 a 110 kPa con una precisión de ±0,12 kPa.",
+          "fuente": {
+            "texto": "Aqara: especificaciones del Temperature and Humidity Sensor",
+            "url": "https://www.aqara.com/en/product/temperature-humidity-sensor/specs/"
+          }
+        },
+        {
+          "p": "¿Qué rango y precisión tiene?",
+          "r": "Temperatura de -20 a 50 °C con ±0,3 °C, y humedad de 0 a 100 % sin condensación con ±3 %.",
+          "fuente": {
+            "texto": "Aqara: especificaciones del Temperature and Humidity Sensor",
+            "url": "https://www.aqara.com/en/product/temperature-humidity-sensor/specs/"
+          }
+        },
+        {
+          "p": "¿Qué código de modelo busco en la tienda?",
+          "r": "**WSDCGQ11LM**. En la caja vienen el sensor, un adhesivo y la guía rápida.",
+          "fuente": {
+            "texto": "Aqara: especificaciones del Temperature and Humidity Sensor",
+            "url": "https://www.aqara.com/en/product/temperature-humidity-sensor/specs/"
+          }
+        },
+        {
+          "p": "¿Funciona con Apple Home?",
+          "r": "Aqara lista la app Casa de Apple entre sus apps compatibles. Como es Zigbee, necesitas un hub Aqara para conectarlo.",
+          "fuente": {
+            "texto": "Aqara: especificaciones del Temperature and Humidity Sensor",
+            "url": "https://www.aqara.com/en/product/temperature-humidity-sensor/specs/"
+          }
+        }
+      ]
     },
     {
       "slug": "sonoff-snzb-04p",
@@ -661,8 +721,8 @@
       "compat": {
         "alexa": "via-hub",
         "google": "via-hub",
-        "homekit": "no",
-        "matter": "no",
+        "homekit": "via-matter",
+        "matter": "via-matter",
         "homeAssistant": "si"
       },
       "notaHA": "Con ZHA o Zigbee2MQTT, sin nube.",
@@ -675,11 +735,54 @@
       ],
       "contras": [
         "Más grande que el Aqara T1",
-        "No funciona con Apple Home"
+        "Apple Home solo a través de un puente Matter (ZBBridge-U o eWeLink CUBE)"
       ],
       "idealPara": "Sensores de puerta baratos en una red Zigbee abierta (Home Assistant, SmartThings).",
       "notaLatam": "Funciona a pilas: no depende del voltaje de tu país.",
-      "busqueda": "sonoff snzb-04p"
+      "busqueda": "sonoff snzb-04p",
+      "preguntas": [
+        {
+          "p": "¿A qué distancia tiene que quedar el imán?",
+          "r": "Con la puerta o ventana cerrada, el cuerpo del sensor y el imán deben quedar a **menos de 20 mm**. Se pegan con el adhesivo 3M que viene incluido, alineando las marcas de los dos.",
+          "fuente": {
+            "texto": "Sonoff: SNZB-04P, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-door-window-sensor-snzb-04p"
+          }
+        },
+        {
+          "p": "¿Para qué sirve el botón antisabotaje?",
+          "r": "Si alguien despega el sensor junto con el imán, el estado abierto o cerrado no cambia; el botón antisabotaje detecta que lo quitaron y puede lanzar una alerta: hacer sonar la sirena del gateway y enviar una notificación a la app.",
+          "fuente": {
+            "texto": "Sonoff: SNZB-04P, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-door-window-sensor-snzb-04p"
+          }
+        },
+        {
+          "p": "¿Sigue funcionando si se cae el internet?",
+          "r": "Las escenas locales Zigbee sí: según Sonoff, las automatizaciones entre el SNZB-04P y otros dispositivos Zigbee siguen funcionando sin red mientras estén encendidos. Las notificaciones al celular, en cambio, llegan por internet.",
+          "fuente": {
+            "texto": "Sonoff: SNZB-04P, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-door-window-sensor-snzb-04p"
+          }
+        },
+        {
+          "p": "¿De verdad dura 5 años la pila?",
+          "r": "Es un valor teórico de Sonoff, medido en su laboratorio a 25 °C, conectado a su gateway y con 50 activaciones al día. En uso real puede variar.",
+          "fuente": {
+            "texto": "Sonoff: SNZB-04P, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-door-window-sensor-snzb-04p"
+          }
+        },
+        {
+          "p": "¿Funciona con Apple Home?",
+          "r": "Sí, a través de un puente Matter: Sonoff indica que sus sensores Zigbee se integran en Apple Home con un puente Matter, como el ZBBridge-U o el eWeLink CUBE. Con Alexa y Google Home se integran desde la app eWeLink.",
+          "fuente": {
+            "texto": "Sonoff: SNZB-04P, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-door-window-sensor-snzb-04p"
+          }
+        }
+      ],
+      "notaMatter": "Con un puente Matter de Sonoff (ZBBridge-U o eWeLink CUBE), según el fabricante."
     },
     {
       "slug": "sonoff-snzb-02p",
@@ -696,8 +799,8 @@
       "compat": {
         "alexa": "via-hub",
         "google": "via-hub",
-        "homekit": "no",
-        "matter": "no",
+        "homekit": "via-matter",
+        "matter": "via-matter",
         "homeAssistant": "si"
       },
       "notaHA": "Con ZHA o Zigbee2MQTT, sin nube.",
@@ -709,12 +812,56 @@
         "Precio bajo"
       ],
       "contras": [
-        "No funciona con Apple Home",
+        "Apple Home solo a través de un puente Matter (ZBBridge-U o eWeLink CUBE)",
         "Necesita hub o coordinador Zigbee"
       ],
       "idealPara": "Medir el clima de varias habitaciones con poco presupuesto.",
       "notaLatam": "Funciona a pilas: no depende del voltaje de tu país.",
-      "busqueda": "sonoff snzb-02p"
+      "busqueda": "sonoff snzb-02p",
+      "preguntas": [
+        {
+          "p": "¿Qué tan preciso es?",
+          "r": "Según Sonoff, **±0,2 °C** en temperatura y **±2 % de humedad relativa**, con un sensor de humedad de fabricación suiza. La precisión es la desviación máxima entre lo que mide y el valor real.",
+          "fuente": {
+            "texto": "Sonoff: SNZB-02P, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-temperature-and-humidity-sensor-snzb-02p"
+          }
+        },
+        {
+          "p": "¿Cada cuánto actualiza los datos?",
+          "r": "Si el valor cambia, informa como mínimo cada 5 segundos. Si no cambia en una hora, informa al menos una vez cada 60 minutos.",
+          "fuente": {
+            "texto": "Sonoff: SNZB-02P, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-temperature-and-humidity-sensor-snzb-02p"
+          }
+        },
+        {
+          "p": "¿Guarda el historial?",
+          "r": "Sí: incluye hasta 6 meses de historial gratuito en la nube, por día, mes o medio año, y se puede exportar.",
+          "fuente": {
+            "texto": "Sonoff: SNZB-02P, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-temperature-and-humidity-sensor-snzb-02p"
+          }
+        },
+        {
+          "p": "¿Qué hubs sirven?",
+          "r": "Hubs Zigbee 3.0 como el SONOFF iHost, NSPanel Pro, ZB Bridge Pro o el ZBDongle-E, y también otros como un Echo de 4.ª generación o el SmartThings Hub V3.",
+          "fuente": {
+            "texto": "Sonoff: SNZB-02P, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-temperature-and-humidity-sensor-snzb-02p"
+          }
+        },
+        {
+          "p": "¿Funciona con Apple Home?",
+          "r": "Sí, a través de un puente Matter: Sonoff indica que sus sensores Zigbee se integran en Apple Home con un puente Matter, como el ZBBridge-U o el eWeLink CUBE. Con Alexa y Google Home se integran desde la app eWeLink.",
+          "fuente": {
+            "texto": "Sonoff: SNZB-02P, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-temperature-and-humidity-sensor-snzb-02p"
+          }
+        }
+      ],
+      "notaMatter": "Con un puente Matter de Sonoff (ZBBridge-U o eWeLink CUBE), según el fabricante.",
+      "precision": "±0,2 °C y ±2 % HR"
     },
     {
       "slug": "sonoff-snzb-03p",
@@ -732,8 +879,8 @@
       "compat": {
         "alexa": "via-hub",
         "google": "via-hub",
-        "homekit": "no",
-        "matter": "no",
+        "homekit": "via-matter",
+        "matter": "via-matter",
         "homeAssistant": "si"
       },
       "notaHA": "Con ZHA o Zigbee2MQTT, sin nube.",
@@ -746,11 +893,54 @@
       ],
       "contras": [
         "Un PIR no detecta personas quietas",
-        "No funciona con Apple Home"
+        "Apple Home solo a través de un puente Matter (ZBBridge-U o eWeLink CUBE)"
       ],
       "idealPara": "Encender luces de pasillos, baños o cocheras al pasar.",
       "notaLatam": "Funciona a pilas: no depende del voltaje de tu país.",
-      "busqueda": "sonoff snzb-03p"
+      "busqueda": "sonoff snzb-03p",
+      "preguntas": [
+        {
+          "p": "¿Qué alcance tiene?",
+          "r": "Detecta movimiento hasta **6 metros** con un campo de visión horizontal de **110°**, y responde en unos 5 segundos.",
+          "fuente": {
+            "texto": "Sonoff: SNZB-03P, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-motion-sensor-snzb-03p"
+          }
+        },
+        {
+          "p": "¿Lo activan las mascotas?",
+          "r": "Sí: detecta el calor del cuerpo, así que una mascota que entre en su campo puede activarlo. Sonoff sugiere inclinarlo un poco hacia arriba para no detectar a las mascotas, que se mueven más bajo.",
+          "fuente": {
+            "texto": "Sonoff: SNZB-03P, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-motion-sensor-snzb-03p"
+          }
+        },
+        {
+          "p": "¿Dónde conviene ponerlo?",
+          "r": "En pasillos, entradas, baños, clósets o escaleras. Evita el sol directo, las fuentes de calor y ponerlo detrás de vidrio o acrílico, que bloquean el infrarrojo. No es impermeable: es para interiores.",
+          "fuente": {
+            "texto": "Sonoff: SNZB-03P, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-motion-sensor-snzb-03p"
+          }
+        },
+        {
+          "p": "¿Cómo se instala?",
+          "r": "De cuatro formas: apoyado en una mesa, sobre una superficie metálica con su base magnética, pegado a la pared con adhesivo 3M o atornillando la base. Sirve en pared, techo o esquina.",
+          "fuente": {
+            "texto": "Sonoff: SNZB-03P, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-motion-sensor-snzb-03p"
+          }
+        },
+        {
+          "p": "¿Funciona con Apple Home?",
+          "r": "Sí, a través de un puente Matter: Sonoff indica que sus sensores Zigbee se integran en Apple Home con un puente Matter, como el ZBBridge-U o el eWeLink CUBE. Con Alexa y Google Home se integran desde la app eWeLink.",
+          "fuente": {
+            "texto": "Sonoff: SNZB-04P, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-door-window-sensor-snzb-04p"
+          }
+        }
+      ],
+      "notaMatter": "Con un puente Matter de Sonoff (ZBBridge-U o eWeLink CUBE), según el fabricante."
     },
     {
       "slug": "sonoff-zbbridge-p",
@@ -1097,7 +1287,33 @@
       ],
       "idealPara": "Luces de pasillo o baño que solo deben encenderse de noche.",
       "notaLatam": "Funciona a pilas: no depende del voltaje de tu país.",
-      "busqueda": "aqara motion sensor p1"
+      "busqueda": "aqara motion sensor p1",
+      "preguntas": [
+        {
+          "p": "¿Qué código de modelo busco en la tienda?",
+          "r": "**MS-S02**. Usa dos pilas CR2450 (1240 mAh en total, según Aqara).",
+          "fuente": {
+            "texto": "Aqara: especificaciones del Motion Sensor P1",
+            "url": "https://www.aqara.com/en/product/motion-sensor-p1/specs/"
+          }
+        },
+        {
+          "p": "¿Qué alcance tiene?",
+          "r": "Aqara indica un ángulo de detección de unos 170° y una distancia de unos 7 metros.",
+          "fuente": {
+            "texto": "Aqara: especificaciones del Motion Sensor P1",
+            "url": "https://www.aqara.com/en/product/motion-sensor-p1/specs/"
+          }
+        },
+        {
+          "p": "¿En qué condiciones funciona?",
+          "r": "De -10 a 55 °C y con humedad de 0 a 95 % sin condensación. En la caja vienen el sensor, su soporte, un adhesivo y el manual.",
+          "fuente": {
+            "texto": "Aqara: especificaciones del Motion Sensor P1",
+            "url": "https://www.aqara.com/en/product/motion-sensor-p1/specs/"
+          }
+        }
+      ]
     },
     {
       "slug": "sonoff-snzb-05p",
@@ -1133,7 +1349,49 @@
       ],
       "idealPara": "Debajo del lavadero, lavadora, calentador o tinaco para enterarte a tiempo de una fuga.",
       "notaLatam": "Funciona a pilas: no depende del voltaje de tu país.",
-      "busqueda": "sonoff snzb-05p"
+      "busqueda": "sonoff snzb-05p",
+      "preguntas": [
+        {
+          "p": "¿Con cuánta agua avisa?",
+          "r": "Su sonda elevada detecta desde **0,5 mm** de agua, y funciona también sobre superficies metálicas sin falsas alarmas.",
+          "fuente": {
+            "texto": "Sonoff: SNZB-05P, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-water-leak-sensor-snzb-05p"
+          }
+        },
+        {
+          "p": "¿Se puede mojar?",
+          "r": "Sí: tiene protección **IP67**, contra el polvo y la inmersión temporal en agua.",
+          "fuente": {
+            "texto": "Sonoff: SNZB-05P, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-water-leak-sensor-snzb-05p"
+          }
+        },
+        {
+          "p": "¿Puedo vigilar una zona más grande?",
+          "r": "Sí, con cables de detección de agua que se venden aparte o en kit. Se pueden conectar varios en serie, sin límite de longitud según Sonoff.",
+          "fuente": {
+            "texto": "Sonoff: SNZB-05P, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-water-leak-sensor-snzb-05p"
+          }
+        },
+        {
+          "p": "¿Qué pasa si la red está inestable?",
+          "r": "Con el firmware 1.0.2 o posterior, el sensor reenvía la alerta cada 10 minutos mientras siga detectando agua. Además, las escenas locales Zigbee pueden hacer sonar la alarma del gateway aunque se caiga el WiFi.",
+          "fuente": {
+            "texto": "Sonoff: SNZB-05P, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-water-leak-sensor-snzb-05p"
+          }
+        },
+        {
+          "p": "¿Dónde conviene ponerlo?",
+          "r": "Donde es más probable una fuga: junto al calentador o la lavadora, debajo del lavadero o en un sótano. Por su tamaño también entra bajo muebles o junto a tuberías; para zonas grandes, usa los cables de detección.",
+          "fuente": {
+            "texto": "Sonoff: SNZB-05P, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-water-leak-sensor-snzb-05p"
+          }
+        }
+      ]
     },
     {
       "slug": "sonoff-snzb-01p",
@@ -1169,7 +1427,41 @@
       ],
       "idealPara": "Un interruptor extra junto a la cama o la puerta para escenas como «buenas noches».",
       "notaLatam": "Funciona a pilas: no depende del voltaje de tu país.",
-      "busqueda": "sonoff snzb-01p"
+      "busqueda": "sonoff snzb-01p",
+      "preguntas": [
+        {
+          "p": "¿Cuántas pulsaciones aguanta?",
+          "r": "Unas **100.000**, según Sonoff. Es un botón mecánico: no tiene sensores dentro.",
+          "fuente": {
+            "texto": "Sonoff: SNZB-01P, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-wireless-switch-snzb-01p"
+          }
+        },
+        {
+          "p": "¿Funcionan las tres pulsaciones con Matter?",
+          "r": "Si lo añades a otra plataforma a través de un puente Matter, la pulsación simple, doble y larga funcionan en Apple Home; en las demás plataformas no.",
+          "fuente": {
+            "texto": "Sonoff: SNZB-01P, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-wireless-switch-snzb-01p"
+          }
+        },
+        {
+          "p": "¿Sirve como botón de emergencia?",
+          "r": "Sí: al pulsarlo puede enviar una notificación de alerta a los celulares de la familia. Sonoff lo propone, por ejemplo, para personas mayores.",
+          "fuente": {
+            "texto": "Sonoff: SNZB-01P, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-wireless-switch-snzb-01p"
+          }
+        },
+        {
+          "p": "¿Con qué hubs funciona?",
+          "r": "Con hubs Zigbee 3.0 como el SONOFF NSPanel Pro, el ZB Bridge Pro o el ZBDongle-E, y según Sonoff con la mayoría de los hubs que siguen el estándar Zigbee 3.0.",
+          "fuente": {
+            "texto": "Sonoff: SNZB-01P, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-wireless-switch-snzb-01p"
+          }
+        }
+      ]
     },
     {
       "slug": "sonoff-minir4m",
