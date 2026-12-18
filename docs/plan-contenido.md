@@ -26,7 +26,6 @@ Cómo leer la lista:
 
 ### Bloque 2 — Clima, agua, energía y asistentes
 
-- [ ] T035 Reescribir el glosario de domótica con todos los términos que hay que conocer (mantener la URL)
 - [ ] T036 Guía: sensores de movimiento vs sensores de presencia (mmWave): diferencias y cuándo usar cada uno
 - [ ] T037 Guía: cómo bajar la factura de luz con automatización (cuánto se ahorra de verdad, sin promesas exageradas)
 - [ ] T038 Guía: sensores de fuga de agua: el aparato que evita inundaciones (requiere T008)
@@ -176,3 +175,4 @@ Cómo leer la lista:
 - [x] (2026-12-04) T030 Comparativa: sensores de temperatura y humedad Aqara vs Sonoff SNZB-02P
 - [x] (2026-12-14) T033 Comparativa: controlar aire acondicionado y TV por infrarrojo — Broadlink RM4 vs SwitchBot Hub vs control IR Tuya
 - [x] (2026-12-16) T034 Guía: controlar el aire acondicionado split desde el celular para ahorrar energía
+- [x] (2026-12-18) T035 Reescribir el glosario de domótica con todos los términos que hay que conocer (mantener la URL)
