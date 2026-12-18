@@ -229,7 +229,7 @@
       "titulo": "Aqara T1 vs Sonoff SNZB-04P: ¿qué sensor de puerta y ventana comprar?",
       "tituloCorto": "Aqara T1 vs Sonoff SNZB-04P",
       "descripcion": "Comparamos los sensores de puerta y ventana Aqara Door and Window Sensor T1 y Sonoff SNZB-04P: tamaño, pila, hubs compatibles, Apple Home y Home Assistant.",
-      "actualizado": "2026-10-02",
+      "actualizado": "2026-12-18",
       "productos": [
         "aqara-sensor-puerta-t1",
         "sonoff-snzb-04p"
@@ -271,7 +271,7 @@
           "titulo": "Hubs y apps: la diferencia grande",
           "parrafos": [
             "El Aqara T1 está pensado para el ecosistema Aqara. Una vez vinculado a un hub Aqara, se puede compartir con Apple Home, Alexa y Google Home, y también con Matter a través del hub. Si usas iPhone y quieres ver la puerta dentro de la app Casa, el T1 es la opción clara de los dos.",
-            "El Sonoff SNZB-04P es un sensor Zigbee 3.0 que funciona con muchos coordinadores: Sonoff menciona el ZBBridge-P, el ZBDongle-E, Echo con Zigbee y otros hubs Zigbee 3.0. Su ventaja es que no te ata a una marca y es más barato. Su contra es que no tiene soporte para Apple Home en nuestro catálogo, así que si tu casa gira en torno a Siri, no es lo ideal.",
+            "El Sonoff SNZB-04P es un sensor Zigbee 3.0 que funciona con muchos coordinadores: Sonoff menciona el ZBBridge-P, el ZBDongle-E, Echo con Zigbee y otros hubs Zigbee 3.0. Su ventaja es que no te ata a una marca y es más barato. Con Apple Home solo funciona a través de un puente Matter de Sonoff (como el ZBBridge-U o el eWeLink CUBE), así que si tu casa gira en torno a Siri, el T1 con un hub Aqara es más directo.",
             "Si tienes Home Assistant con ZHA o Zigbee2MQTT, los dos sirven y funcionan sin nube. Es un buen punto de partida para quien quiere control total y no depender de ninguna aplicación de fabricante."
           ]
         },
@@ -531,7 +531,7 @@
       "titulo": "Aqara Motion P1 vs Sonoff SNZB-03P: ¿qué sensor de movimiento comprar?",
       "tituloCorto": "Aqara Motion P1 vs Sonoff SNZB-03P",
       "descripcion": "Comparamos los sensores de movimiento Aqara Motion Sensor P1 y Sonoff SNZB-03P: sensor de luz, alcance, pilas, hubs, Apple Home y Home Assistant.",
-      "actualizado": "2026-10-23",
+      "actualizado": "2026-12-18",
       "productos": [
         "aqara-motion-sensor-p1",
         "sonoff-snzb-03p"
@@ -573,7 +573,7 @@
           "titulo": "Hubs y apps: lo que más cambia",
           "parrafos": [
             "El Aqara P1 necesita un hub Aqara Zigbee 3.0 para configurar el tiempo de espera (de 1 a 200 segundos) y la función de luz. Una vez vinculado, Aqara lo lista como compatible con Apple HomeKit y Alexa. Matter aparece como futuro en su página, así que no lo damos por hecho, y Google Home no figura en su lista.",
-            "El Sonoff SNZB-03P es Zigbee 3.0 estándar y se usa con coordinadores como el ZBDongle-E o con Home Assistant; lo ven como compatible también hubs de Sonoff y Echo con Zigbee según las tiendas. Su contra: no tiene soporte para Apple Home en nuestro catálogo, y funciona con la app eWeLink.",
+            "El Sonoff SNZB-03P es Zigbee 3.0 estándar y se usa con coordinadores como el ZBDongle-E o con Home Assistant; lo ven como compatible también hubs de Sonoff y Echo con Zigbee según las tiendas. Su contra: con Apple Home solo funciona a través de un puente Matter de Sonoff (como el ZBBridge-U o el eWeLink CUBE), y se configura con la app eWeLink.",
             "Con Home Assistant (ZHA o Zigbee2MQTT) los dos funcionan sin nube. Es la ruta más flexible si quieres mezclar marcas."
           ]
         },
@@ -993,7 +993,7 @@
       "titulo": "Aqara vs Sonoff SNZB-02P: ¿qué sensor de temperatura y humedad comprar?",
       "tituloCorto": "Aqara vs Sonoff SNZB-02P: temperatura y humedad",
       "descripcion": "Comparamos el sensor de temperatura y humedad de Aqara con el Sonoff SNZB-02P: precisión, pilas, hubs, Apple Home y Home Assistant.",
-      "actualizado": "2026-12-04",
+      "actualizado": "2026-12-18",
       "productos": [
         "aqara-sensor-temperatura-humedad",
         "sonoff-snzb-02p"
@@ -1029,7 +1029,7 @@
           "titulo": "Hubs y apps: lo que más cambia",
           "parrafos": [
             "El Aqara se integra con la app Aqara Home y, según Aqara, también con Apple Home. Lo normal es usarlo con un hub Aqara. La reseña independiente lo usó con un coordinador de terceros y Home Assistant, y funcionó hasta que dejó de reportar, así que no es una garantía.",
-            "El Sonoff es Zigbee 3.0 estándar. Se usa con el ZBBridge-P, con el [ZBDongle-E y Home Assistant](/comparativas/zbdongle-e-home-assistant-vs-sonoff-zbbridge-p), SmartThings o un Echo con Zigbee. En el catálogo no figura compatibilidad con Apple Home para este modelo.",
+            "El Sonoff es Zigbee 3.0 estándar. Se usa con el ZBBridge-P, con el [ZBDongle-E y Home Assistant](/comparativas/zbdongle-e-home-assistant-vs-sonoff-zbbridge-p), SmartThings o un Echo con Zigbee. Con Apple Home funciona a través de un puente Matter de Sonoff (como el ZBBridge-U o el eWeLink CUBE), según el fabricante.",
             "Con Home Assistant (ZHA o Zigbee2MQTT) los dos funcionan sin nube. Si aún no decides el hub, lee [qué es un hub doméstico y cuándo lo necesitas](/articulos-editoriales/que-es-un-hub-domotico-cuando-lo-necesitas)."
           ]
         },
