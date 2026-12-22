@@ -111,7 +111,7 @@
           "titulo": "Qué mirar antes de comprar un foco inteligente para 110 V",
           "parrafos": [
             "**Voltaje y rosca.** Busca 120 V (o un rango que lo incluya) y rosca E26. Un foco de 220–240 V con rosca E27 no es para tu red, aunque la rosca parezca igual.",
-            "**La luz.** 800 lm equivalen más o menos a un foco de 60 W, y 1100 lm a uno de 75 W, según los fabricantes. Para una sala o una cocina conviene el más luminoso.",
+            "**La luz.** 800 lm equivalen más o menos a un foco de 60 W, y entre 1055 y 1100 lm a uno de 75 W, según los fabricantes. Para una sala o una cocina conviene el más luminoso.",
             "**WiFi o Zigbee.** Los WiFi (Tapo, WiZ) no necesitan hub, pero muchos focos WiFi pueden saturar un router básico. Hue usa Zigbee y con el Hue Bridge no recarga tu WiFi. Lo comparamos en [focos WiFi baratos vs Zigbee de marca](/comparativas/focos-wifi-baratos-vs-zigbee-hue).",
             "**Apple Home.** Los tres funcionan con Apple Home: Hue de forma directa, y el Tapo L535E y el WiZ A19 a través de Matter. Si dudas entre los tres, mira la [comparativa WiZ vs Tapo vs Philips Hue](/comparativas/focos-inteligentes-wiz-vs-tapo-vs-philips-hue)."
           ]
