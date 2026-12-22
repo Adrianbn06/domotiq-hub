@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-22",
   "categorias": {
     "enchufe": {
       "nombre": "Enchufes inteligentes",
@@ -77,7 +77,33 @@
       ],
       "idealPara": "Quien vive en un país de 110–120 V y quiere saber cuánto gasta cada aparato.",
       "notaLatam": "Pensado para 120 V: funciona en México, Centroamérica, Colombia, Ecuador y Venezuela. No lo uses en redes de 220 V (Perú, Chile, Argentina, Bolivia, Uruguay, Paraguay).",
-      "busqueda": "sonoff s31"
+      "busqueda": "sonoff s31",
+      "preguntas": [
+        {
+          "p": "¿Qué diferencia hay entre el S31 y el S31 Lite?",
+          "r": "Solo el **S31** mide el consumo eléctrico; el S31 Lite enciende y apaga, pero no mide. Se venden en la misma página, así que revisa el modelo exacto antes de comprar.",
+          "fuente": {
+            "texto": "Sonoff: S31 / S31 Lite, ficha y especificaciones",
+            "url": "https://sonoff.tech/products/sonoff-s31-s31-lite-compact-design-smart-plug-with-energy-monitoring-us-type"
+          }
+        },
+        {
+          "p": "¿Qué red WiFi necesita?",
+          "r": "WiFi de 2,4 GHz (802.11 b/g/n). Funciona a 120 V y 60 Hz, con una corriente máxima de 15 A.",
+          "fuente": {
+            "texto": "Sonoff: S31 / S31 Lite, ficha y especificaciones",
+            "url": "https://sonoff.tech/products/sonoff-s31-s31-lite-compact-design-smart-plug-with-energy-monitoring-us-type"
+          }
+        },
+        {
+          "p": "¿Puedo compartir el control con mi familia?",
+          "r": "Sí: desde la app eWeLink puedes compartir el enchufe para que otras personas también lo enciendan o apaguen a distancia, y programar horarios.",
+          "fuente": {
+            "texto": "Sonoff: S31 / S31 Lite, ficha y especificaciones",
+            "url": "https://sonoff.tech/products/sonoff-s31-s31-lite-compact-design-smart-plug-with-energy-monitoring-us-type"
+          }
+        }
+      ]
     },
     {
       "slug": "sonoff-s26r2",
@@ -158,7 +184,33 @@
       ],
       "idealPara": "Casas con iPhone que quieren controlar enchufes por Siri sin comprar un hub.",
       "notaLatam": "Solo para redes de 110–120 V con tomacorriente estilo EE.UU.",
-      "busqueda": "kasa ep25"
+      "busqueda": "kasa ep25",
+      "preguntas": [
+        {
+          "p": "¿Puedo poner dos en el mismo tomacorriente doble?",
+          "r": "Sí: Kasa indica que su tamaño permite poner dos enchufes en el mismo tomacorriente, uno encima del otro.",
+          "fuente": {
+            "texto": "Kasa (TP-Link): Kasa Smart Plug Slim EP25",
+            "url": "https://www.kasasmart.com/us/products/smart-plugs/kasa-smart-plug-slim-energy-monitoring-ep25"
+          }
+        },
+        {
+          "p": "¿Qué garantía tiene?",
+          "r": "Kasa anuncia 2 años de garantía en EE.UU., certificación UL y carcasa ignífuga V-0. La garantía en tu país depende de dónde lo compres.",
+          "fuente": {
+            "texto": "Kasa (TP-Link): Kasa Smart Plug Slim EP25",
+            "url": "https://www.kasasmart.com/us/products/smart-plugs/kasa-smart-plug-slim-energy-monitoring-ep25"
+          }
+        },
+        {
+          "p": "¿Puedo controlarlo junto con otros dispositivos?",
+          "r": "Sí: con el control por grupos de la app Kasa puedes encenderlo o apagarlo junto con otros dispositivos Kasa con un solo toque, y tiene modo ausente para simular que hay alguien en casa.",
+          "fuente": {
+            "texto": "Kasa (TP-Link): Kasa Smart Plug Slim EP25",
+            "url": "https://www.kasasmart.com/us/products/smart-plugs/kasa-smart-plug-slim-energy-monitoring-ep25"
+          }
+        }
+      ]
     },
     {
       "slug": "tapo-p115",
@@ -199,7 +251,41 @@
       ],
       "idealPara": "Medir el consumo de aparatos con un presupuesto ajustado.",
       "notaLatam": "Para países de 110–120 V. Acepta 50 y 60 Hz.",
-      "busqueda": "tapo p115"
+      "busqueda": "tapo p115",
+      "preguntas": [
+        {
+          "p": "¿Funciona si se cae el internet?",
+          "r": "Sí, dentro de casa: según TP-Link, los dispositivos de tu red local siguen accesibles desde la app Tapo aunque el hogar se quede sin internet.",
+          "fuente": {
+            "texto": "TP-Link: Tapo P115",
+            "url": "https://www.tp-link.com/us/home-networking/smart-plug/tapo-p115/"
+          }
+        },
+        {
+          "p": "¿Qué es la función Smart Charge Guard?",
+          "r": "Apaga el enchufe solo cuando el aparato conectado baja de un consumo mínimo que tú eliges durante un tiempo que también eliges. Sirve, por ejemplo, para cortar la carga cuando un aparato ya terminó.",
+          "fuente": {
+            "texto": "TP-Link: Tapo P115",
+            "url": "https://www.tp-link.com/us/home-networking/smart-plug/tapo-p115/"
+          }
+        },
+        {
+          "p": "¿Puede estimar lo que me cuesta la luz?",
+          "r": "Sí: registra el consumo con gráficos y permite escribir la tarifa eléctrica para estimar la factura. Cómo pasar esos números a dinero lo explicamos en la guía para [medir el consumo](/articulos-editoriales/medir-consumo-electrodomesticos-enchufe-inteligente).",
+          "fuente": {
+            "texto": "TP-Link: Tapo P115",
+            "url": "https://www.tp-link.com/us/home-networking/smart-plug/tapo-p115/"
+          }
+        },
+        {
+          "p": "¿Tiene modo ausente?",
+          "r": "Sí: enciende y apaga lo que tenga conectado (por ejemplo, una lámpara) a horas distintas para que parezca que hay alguien en casa.",
+          "fuente": {
+            "texto": "TP-Link: Tapo P115",
+            "url": "https://www.tp-link.com/us/home-networking/smart-plug/tapo-p115/"
+          }
+        }
+      ]
     },
     {
       "slug": "aqara-smart-plug",
@@ -239,7 +325,33 @@
       ],
       "idealPara": "Quien ya tiene (o va a tener) un hub Aqara o Home Assistant con Zigbee.",
       "notaLatam": "Versión de 120 V con clavija estilo EE.UU.",
-      "busqueda": "aqara smart plug zigbee"
+      "busqueda": "aqara smart plug zigbee",
+      "preguntas": [
+        {
+          "p": "¿Qué potencia aguanta?",
+          "r": "Hasta **1875 W** (15 A), de 100 a 125 V a 60 Hz.",
+          "fuente": {
+            "texto": "Aqara: especificaciones del Smart Plug (versión EE.UU.)",
+            "url": "https://www.aqara.com/en/product/smart-plug/specs/"
+          }
+        },
+        {
+          "p": "¿Qué código de modelo busco en la tienda?",
+          "r": "**ZNCZ12LM**, la versión para EE.UU. Comprueba que el anuncio diga ese modelo y la clavija de tu país.",
+          "fuente": {
+            "texto": "Aqara: especificaciones del Smart Plug (versión EE.UU.)",
+            "url": "https://www.aqara.com/en/product/smart-plug/specs/"
+          }
+        },
+        {
+          "p": "¿En qué condiciones funciona?",
+          "r": "De -10 a 40 °C y con humedad de 0 a 95 % sin condensación. Aqara lista la app Casa de Apple y la app Aqara Home.",
+          "fuente": {
+            "texto": "Aqara: especificaciones del Smart Plug (versión EE.UU.)",
+            "url": "https://www.aqara.com/en/product/smart-plug/specs/"
+          }
+        }
+      ]
     },
     {
       "slug": "enchufe-tuya-wifi",
@@ -381,7 +493,7 @@
         "110"
       ],
       "rosca": "E26",
-      "lumenes": "1100 lm (75 W equivalentes)",
+      "lumenes": "1055 lm (75 W equivalentes)",
       "color": "16 millones de colores + blancos 2500–6500 K",
       "compat": {
         "alexa": "si",
@@ -392,7 +504,7 @@
       },
       "notaHA": "Integración TP-Link o Matter.",
       "precio": 1,
-      "resumen": "Bombilla de color con certificación Matter, muy luminosa (1100 lm) y con buena reproducción de color (CRI ≥ 90).",
+      "resumen": "Bombilla de color con certificación Matter, muy luminosa (1055 lm) y con buena reproducción de color (CRI ≥ 90).",
       "pros": [
         "Muy luminosa para su precio",
         "Certificada Matter: funciona con Apple Home",
@@ -403,7 +515,49 @@
       ],
       "idealPara": "Países de 110–120 V que quieren una bombilla Matter económica.",
       "notaLatam": "Esta ficha es la versión de 120 V con rosca E26. TP-Link vende en otros mercados (por ejemplo, Reino Unido) una L535E de 220–240 V con rosca E27 y 1055 lm, también con Matter: es la que corresponde a redes de 220 V. La Tapo L530E también es de 220–240 V, pero no tiene Matter.",
-      "busqueda": "tapo l535e"
+      "busqueda": "tapo l535e",
+      "preguntas": [
+        {
+          "p": "¿Cuánta luz da?",
+          "r": "TP-Link indica **1055 lúmenes**, el equivalente a un foco de 75 W: más que los 800 lm de la mayoría de focos de color.",
+          "fuente": {
+            "texto": "TP-Link: Tapo L535E",
+            "url": "https://www.tp-link.com/us/home-networking/smart-bulb/tapo-l535e/"
+          }
+        },
+        {
+          "p": "¿Necesito un hub?",
+          "r": "No para usarlo con la app Tapo: se conecta directo a tu WiFi. Para añadirlo por Matter a Apple Home, Alexa o Google Home sí necesitas el hub o controlador Matter de esa plataforma.",
+          "fuente": {
+            "texto": "TP-Link: Tapo L535E",
+            "url": "https://www.tp-link.com/us/home-networking/smart-bulb/tapo-l535e/"
+          }
+        },
+        {
+          "p": "¿Se puede controlar desde varias apps a la vez?",
+          "r": "Sí: con Matter admite varios administradores, así que puedes tenerlo a la vez en distintas plataformas o compartirlo con tu familia desde cuentas diferentes.",
+          "fuente": {
+            "texto": "TP-Link: Tapo L535E",
+            "url": "https://www.tp-link.com/us/home-networking/smart-bulb/tapo-l535e/"
+          }
+        },
+        {
+          "p": "¿Mide lo que consume?",
+          "r": "Sí: la app Tapo muestra su consumo en tiempo real y el costo estimado.",
+          "fuente": {
+            "texto": "TP-Link: Tapo L535E",
+            "url": "https://www.tp-link.com/us/home-networking/smart-bulb/tapo-l535e/"
+          }
+        },
+        {
+          "p": "¿Puede cambiar la luz sola durante el día?",
+          "r": "Sí, con el modo Auto White ajusta la temperatura de color según la luz natural del amanecer al anochecer, y con los modos amanecer y atardecer se enciende según tu zona horaria.",
+          "fuente": {
+            "texto": "TP-Link: Tapo L535E",
+            "url": "https://www.tp-link.com/us/home-networking/smart-bulb/tapo-l535e/"
+          }
+        }
+      ]
     },
     {
       "slug": "tapo-l530e",
@@ -444,7 +598,41 @@
       ],
       "idealPara": "Perú, Chile, Argentina, Bolivia, Uruguay y Paraguay.",
       "notaLatam": "Usa rosca E27 y 220–240 V. No la instales en redes de 110–120 V.",
-      "busqueda": "tapo l530e"
+      "busqueda": "tapo l530e",
+      "preguntas": [
+        {
+          "p": "¿Cuánta luz da?",
+          "r": "Hasta **806 lúmenes** de luz blanca, el equivalente a un foco de 60 W, regulable del 1 % al 100 %.",
+          "fuente": {
+            "texto": "Tapo: L530E",
+            "url": "https://www.tapo.com/uk/product/smart-light-bulb/tapo-l530e/"
+          }
+        },
+        {
+          "p": "¿Qué hace cuando vuelve la luz tras un corte?",
+          "r": "Vuelve sola al estado en que estaba antes de que se cortara la electricidad. Más sobre esto en la guía de [cortes de luz](/articulos-editoriales/cortes-de-luz-enchufes-focos-reles-inteligentes).",
+          "fuente": {
+            "texto": "Tapo: L530E",
+            "url": "https://www.tapo.com/uk/product/smart-light-bulb/tapo-l530e/"
+          }
+        },
+        {
+          "p": "¿Puedo guardar mis escenas favoritas?",
+          "r": "Sí: puedes guardar ajustes de brillo y color para elegirlos después (por ejemplo, para ver películas), y programar horarios o los modos amanecer y atardecer.",
+          "fuente": {
+            "texto": "Tapo: L530E",
+            "url": "https://www.tapo.com/uk/product/smart-light-bulb/tapo-l530e/"
+          }
+        },
+        {
+          "p": "¿Sirve en cualquier lámpara?",
+          "r": "Tapo advierte que su peso puede restar estabilidad a algunas lámparas y portalámparas, y afectar el contacto o la sujeción del foco. Revisa que tu lámpara lo sostenga bien.",
+          "fuente": {
+            "texto": "Tapo: L530E",
+            "url": "https://www.tapo.com/uk/product/smart-light-bulb/tapo-l530e/"
+          }
+        }
+      ]
     },
     {
       "slug": "wiz-a60-color-e27",
@@ -1629,7 +1817,41 @@
       ],
       "idealPara": "Quien usa Apple Home u otro ecosistema Matter y quiere un enchufe sencillo sin hub.",
       "notaLatam": "Para países de 110–120 V. TP-Link lo ofrece en versiones por región: revisa que el modelo que compres tenga la clavija de tu país.",
-      "busqueda": "tapo p125m matter"
+      "busqueda": "tapo p125m matter",
+      "preguntas": [
+        {
+          "p": "¿Funciona con Siri?",
+          "r": "Sí: TP-Link indica control por voz con Alexa, Siri y el Asistente de Google, gracias a su certificación Matter.",
+          "fuente": {
+            "texto": "TP-Link: Tapo P125M",
+            "url": "https://www.tp-link.com/us/home-networking/smart-plug/tapo-p125m/"
+          }
+        },
+        {
+          "p": "¿Qué es el apagado automático?",
+          "r": "Apaga el aparato conectado cuando lleva encendido el tiempo que tú elijas, para no gastar energía de más.",
+          "fuente": {
+            "texto": "TP-Link: Tapo P125M",
+            "url": "https://www.tp-link.com/us/home-networking/smart-plug/tapo-p125m/"
+          }
+        },
+        {
+          "p": "¿Sirve para la cafetera o el hervidor?",
+          "r": "TP-Link lo presenta para aparatos de más potencia, como el hervidor, la cafetera o la tostadora, para programarlos por la mañana. Revisa que el aparato no pase de 1800 W.",
+          "fuente": {
+            "texto": "TP-Link: Tapo P125M",
+            "url": "https://www.tp-link.com/us/home-networking/smart-plug/tapo-p125m/"
+          }
+        },
+        {
+          "p": "¿Puedo compartirlo con mi familia?",
+          "r": "Sí: desde la app Tapo puedes dar permisos a tu familia, y con Matter cada persona puede usarlo desde su propio ecosistema (Apple Home, Alexa o Google Home).",
+          "fuente": {
+            "texto": "TP-Link: Tapo P125M",
+            "url": "https://www.tp-link.com/us/home-networking/smart-plug/tapo-p125m/"
+          }
+        }
+      ]
     },
     {
       "slug": "eve-energy-matter",
@@ -1672,7 +1894,41 @@
       ],
       "idealPara": "Quien ya tiene un router de borde Thread y quiere medir consumo con un enchufe estable.",
       "notaLatam": "El fabricante lo vende con clavija A/B (EE.UU. y Canadá), C/E/F, G, J e I; no lista las clavijas L (Chile e Italia) ni N (Brasil). En países con clavija A/B de 110–127 V sirve la versión de EE.UU.",
-      "busqueda": "eve energy matter smart plug"
+      "busqueda": "eve energy matter smart plug",
+      "preguntas": [
+        {
+          "p": "¿Necesita una cuenta o la nube?",
+          "r": "No: Eve indica que no hace falta suscripción ni registro, y que no usa una nube de Eve.",
+          "fuente": {
+            "texto": "Eve: Eve Energy",
+            "url": "https://www.evehome.com/en-us/eve-energy"
+          }
+        },
+        {
+          "p": "¿Los horarios funcionan sin internet?",
+          "r": "Sí: los horarios guardados con la app Eve se ejecutan en el propio enchufe, sin depender del celular ni de internet.",
+          "fuente": {
+            "texto": "Eve: Eve Energy",
+            "url": "https://www.evehome.com/en-us/eve-energy"
+          }
+        },
+        {
+          "p": "¿Mejora la red Thread de la casa?",
+          "r": "Sí: funciona como nodo router de Thread, así que reenvía los datos de otros dispositivos Thread y mejora el alcance y la estabilidad de la red.",
+          "fuente": {
+            "texto": "Eve: Eve Energy",
+            "url": "https://www.evehome.com/en-us/eve-energy"
+          }
+        },
+        {
+          "p": "¿Tiene botón físico?",
+          "r": "Sí, se puede encender y apagar con su botón. Desde la app Eve se puede bloquear (bloqueo para niños) y ajustar o apagar la luz de estado.",
+          "fuente": {
+            "texto": "Eve: Eve Energy",
+            "url": "https://www.evehome.com/en-us/eve-energy"
+          }
+        }
+      ]
     },
     {
       "slug": "broadlink-rm4-mini",

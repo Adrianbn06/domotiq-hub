@@ -431,7 +431,7 @@
       "titulo": "Interruptor inteligente vs foco inteligente: ¿cuál conviene en cada caso?",
       "tituloCorto": "Interruptor inteligente vs foco inteligente",
       "descripcion": "Relé detrás del interruptor o foco WiFi: comparamos Sonoff MINIR4 y ZBMINI-L2 con Tapo L535E y WiZ A19. Costo, instalación, voltaje y contras.",
-      "actualizado": "2026-10-14",
+      "actualizado": "2026-12-22",
       "productos": [
         "sonoff-minir4",
         "sonoff-zbmini-l2",
@@ -489,7 +489,7 @@
         {
           "perfil": "Quieres luz de color o tonos de blanco, no tocas cables y vives en un país de 110–127 V",
           "producto": "tapo-l535e",
-          "motivo": "Es una bombilla WiFi de color con Matter y 1100 lm, y se instala enroscándola; esta versión es de 120 V con rosca E26."
+          "motivo": "Es una bombilla WiFi de color con Matter y 1055 lm, y se instala enroscándola; esta versión es de 120 V con rosca E26."
         },
         {
           "perfil": "Quieres un foco de color con Matter en un departamento o casa de 110–127 V, sin hub y con una marca de Signify",
