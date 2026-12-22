@@ -102,7 +102,7 @@
         "Aquí ordenamos los focos de nuestro catálogo que sirven para 110–127 V según lo que buscas: más luz, Matter y Apple Home, o el ecosistema más completo. La selección sale de las especificaciones de cada fabricante, no de pruebas propias."
       ],
       "seleccion": [
-        { "perfil": "El más luminoso con Matter a precio bajo", "producto": "tapo-l535e", "motivo": "Da 1055 lm, tiene buena reproducción de color (CRI ≥ 90) y certificación Matter, así que funciona con Apple Home. Está en el rango de precio más bajo y no necesita hub." },
+        { "perfil": "Muy luminoso, con Matter y a precio bajo", "producto": "tapo-l535e", "motivo": "Da 1055 lm, tiene buena reproducción de color (CRI ≥ 90) y certificación Matter, así que funciona con Apple Home. Está en el rango de precio más bajo y no necesita hub." },
         { "perfil": "Barato, con Matter y de la empresa de Hue", "producto": "wiz-a19-color", "motivo": "800 lm, color y blancos regulables, compatible con Matter y sin hub. Lo fabrica Signify, la misma empresa de Philips Hue." },
         { "perfil": "El más completo, si no te importa pagar más", "producto": "philips-hue-white-color-a19", "motivo": "Hasta 1100 lm, funciona con todos los asistentes y con Matter, y usa Zigbee, que no recarga el WiFi. Es la opción más cara y el Hue Bridge es casi obligatorio para sacarle partido." }
       ],
