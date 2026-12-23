@@ -7697,6 +7697,231 @@
           "url": "https://www.theregister.com/2025/03/17/amazon_kills_on_device_alexa/"
         }
       ]
+    },
+    {
+      "slug": "automatizaciones-con-condiciones-logica-y-o-no",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "Automatizaciones con condiciones: si pasa X y Y pero no Z (lógica Y, O, NO) (2026)",
+      "tituloCorto": "Automatizaciones con condiciones: lógica Y, O y NO",
+      "descripcion": "Cómo usar condiciones en tus automatizaciones (Y, O, NO, horario y sol) para que las luces no se enciendan de día y las rutinas hagan lo que esperas.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "La primera automatización casi siempre es simple: «si detecta movimiento, enciende la luz». Al día siguiente aparece el problema: la luz también se enciende a mediodía, con el sol entrando por la ventana. Lo que falta es una **condición**: «enciende la luz si hay movimiento **y** está oscuro».",
+        "En esta guía explicamos cómo se arma una automatización por dentro (disparador, condiciones y acciones), cómo combinar condiciones con la lógica **Y, O y NO**, y ejemplos listos para tu casa, tomando como referencia la documentación de Home Assistant. La misma idea sirve en las apps de Aqara, Alexa o Google, aunque los nombres cambien."
+      ],
+      "secciones": [
+        {
+          "titulo": "Las tres partes de una automatización",
+          "bloques": [
+            {
+              "p": "Home Assistant describe cada automatización con tres partes, y casi todas las apps funcionan igual por debajo:"
+            },
+            {
+              "tabla": {
+                "columnas": [
+                  "Parte",
+                  "Qué hace",
+                  "Ejemplo"
+                ],
+                "filas": [
+                  [
+                    "Disparador",
+                    "El evento que pone en marcha la automatización",
+                    "El sensor detecta movimiento"
+                  ],
+                  [
+                    "Condición",
+                    "Lo que tiene que ser cierto en ese momento para seguir",
+                    "Está oscuro y es después de las 18:00"
+                  ],
+                  [
+                    "Acción",
+                    "Lo que se hace si todo se cumple",
+                    "Encender la luz del pasillo"
+                  ]
+                ]
+              }
+            },
+            {
+              "p": "Según Home Assistant, las condiciones **filtran** la automatización: después de que el disparador reacciona, revisa cada condición y **solo ejecuta las acciones si todas se cumplen**. Su propio ejemplo es el clásico: atenuar las luces solo después de la puesta de sol."
+            },
+            {
+              "nota": "Un error común es poner como disparador algo que debería ser condición. El disparador es «cuándo» y se evalúa en el momento en que pasa algo; la condición es «solo si» y se revisa en ese instante."
+            }
+          ]
+        },
+        {
+          "titulo": "La lógica Y, O y NO",
+          "bloques": [
+            {
+              "p": "Las condiciones se combinan con tres operadores que vienen de la lógica digital. Home Assistant los ofrece como bloques:"
+            },
+            {
+              "lista": [
+                "**Y (AND):** la automatización sigue solo si **todas** las condiciones se cumplen. «Hay movimiento **y** está oscuro».",
+                "**O (OR):** sigue si **al menos una** se cumple. «Es fin de semana **o** es feriado».",
+                "**NO (NOT):** sigue si la condición **no** se cumple. «Hay movimiento y **no** es de noche profunda» (para no despertar a nadie con luz fuerte)."
+              ]
+            },
+            {
+              "h3": "Cómo se combinan"
+            },
+            {
+              "p": "Se pueden anidar: un bloque O dentro de un bloque Y. Por ejemplo, «encender la luz del porche si se abre la puerta **y** (es de noche **o** está nublado)». En la práctica, conviene empezar con condiciones Y simples y sumar O o NO solo cuando haga falta: cada condición extra es un caso más para probar."
+            },
+            {
+              "tabla": {
+                "columnas": [
+                  "Quieres que…",
+                  "Lógica",
+                  "Condiciones"
+                ],
+                "filas": [
+                  [
+                    "La luz se encienda con movimiento, pero no de día",
+                    "Y",
+                    "Movimiento + poca luz (o después de la puesta de sol)"
+                  ],
+                  [
+                    "Te avise si se abre la puerta mientras no hay nadie",
+                    "Y + NO",
+                    "Puerta abierta + NO hay nadie en casa"
+                  ],
+                  [
+                    "El aire se apague si se abre una ventana o salen todos",
+                    "O",
+                    "Ventana abierta O casa vacía"
+                  ],
+                  [
+                    "La luz del baño de noche no encandile",
+                    "Y",
+                    "Movimiento + horario nocturno → brillo bajo"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "titulo": "Evitar que las luces se enciendan de día",
+          "bloques": [
+            {
+              "p": "Es el caso más pedido, y hay dos formas de resolverlo:"
+            },
+            {
+              "lista": [
+                "**Con el sol:** Home Assistant tiene una condición de sol, que permite decir «solo entre la puesta y la salida del sol». No necesita sensores, pero no sabe si el cuarto es oscuro por dentro.",
+                "**Con un sensor de luz:** algunos sensores de movimiento miden también la luz del ambiente. El Aqara Motion Sensor P1, por ejemplo, tiene un sensor de luz integrado, y su tiempo de espera se configura de 1 a 200 segundos, según Aqara. Así la condición es «hay movimiento **y** está oscuro aquí»."
+              ]
+            },
+            {
+              "p": "La segunda opción es más precisa en pasillos o baños sin ventanas, donde puede estar oscuro a cualquier hora."
+            },
+            {
+              "oferta": "aqara-motion-sensor-p1",
+              "motivo": "Sensor de movimiento con sensor de luz integrado: permite la condición «movimiento y oscuro» sin depender de la hora. Necesita un hub Aqara."
+            },
+            {
+              "oferta": "aqara-hub-m2",
+              "motivo": "Hub Zigbee de Aqara para el sensor P1 y sus automatizaciones de luz. Tiene puerto de red RJ45, según Aqara."
+            }
+          ]
+        },
+        {
+          "titulo": "Probar y que funcione sin internet",
+          "bloques": [
+            {
+              "lista": [
+                "**Prueba cada condición por separado:** primero que el disparador funcione, después suma una condición a la vez.",
+                "**Mira el historial** de la automatización, si tu app lo tiene, para ver si se disparó y por qué no siguió.",
+                "**Prefiere automatizaciones locales** para lo importante. Según Sonoff, por ejemplo, las escenas entre su sensor de puerta SNZB-04P y otros dispositivos Zigbee siguen funcionando sin internet; las notificaciones al celular, no."
+              ]
+            },
+            {
+              "oferta": "sonoff-snzb-04p",
+              "motivo": "Sensor de apertura Zigbee para condiciones como «si se abre la puerta y es de noche». Sus escenas locales siguen sin internet, según Sonoff."
+            },
+            {
+              "p": "Si estás empezando, arma antes [tu primera rutina con Alexa](/articulos-editoriales/primera-rutina-alexa-desde-cero) y después pasa a las condiciones."
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**Las automatizaciones hacen lo que esperas:** sin luces encendidas a mediodía.",
+        "**Tres operadores alcanzan** para casi todos los casos: Y, O y NO.",
+        "**Funciona igual en casi todas las apps,** aunque los nombres cambien.",
+        "**Un sensor de luz** hace las condiciones más precisas que el horario."
+      ],
+      "desventajas": [
+        "**Cada condición extra** es un caso más que probar.",
+        "**Las apps más simples** no siempre permiten bloques O y NO.",
+        "**La condición de sol** no sabe si un cuarto sin ventanas está oscuro.",
+        "**Las notificaciones** necesitan internet, aunque la automatización sea local."
+      ],
+      "faq": [
+        {
+          "p": "¿Qué es una condición en una automatización?",
+          "r": "Algo que tiene que ser cierto en el momento en que se dispara la automatización para que se ejecuten las acciones. Según Home Assistant, si una condición no se cumple, las acciones no se ejecutan."
+        },
+        {
+          "p": "¿Cómo evito que la luz se encienda de día con el sensor de movimiento?",
+          "r": "Agrega una condición: que sea después de la puesta de sol, o que el sensor de luz marque poca luz. Un sensor como el Aqara P1 trae sensor de luz integrado."
+        },
+        {
+          "p": "¿Qué diferencia hay entre Y y O?",
+          "r": "Con Y, todas las condiciones tienen que cumplirse; con O, basta con que se cumpla una."
+        },
+        {
+          "p": "¿Para qué sirve el NO?",
+          "r": "Para que la automatización siga solo si algo no pasa, por ejemplo «si se abre la puerta y no hay nadie en casa»."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: qué necesitas para condiciones precisas",
+        "intro": "Con un sensor que mida la luz y un hub local resuelves la mayoría de los casos:",
+        "perfiles": [
+          {
+            "perfil": "Quiero que la luz se encienda solo si está oscuro",
+            "texto": "Un sensor de movimiento con sensor de luz.",
+            "producto": "aqara-motion-sensor-p1"
+          },
+          {
+            "perfil": "Necesito un hub para ese sensor",
+            "texto": "Un hub Aqara que ejecute las automatizaciones.",
+            "producto": "aqara-hub-m2"
+          },
+          {
+            "perfil": "Quiero condiciones con puertas y ventanas",
+            "texto": "Un sensor de apertura con escenas locales.",
+            "producto": "sonoff-snzb-04p"
+          }
+        ],
+        "alternativa": "si quieres el control más completo de condiciones, mira cómo [instalar Home Assistant en una Raspberry Pi](/articulos-editoriales/instalar-home-assistant-raspberry-pi-principiantes)."
+      },
+      "fuentes": [
+        {
+          "texto": "Home Assistant: lista de condiciones (Y, O, NO, sol, horario)",
+          "url": "https://www.home-assistant.io/docs/scripts/conditions/"
+        },
+        {
+          "texto": "Home Assistant: conceptos básicos de las automatizaciones (disparadores, condiciones y acciones)",
+          "url": "https://www.home-assistant.io/docs/automation/basics/"
+        },
+        {
+          "texto": "Aqara: especificaciones del Motion Sensor P1 (sensor de luz y tiempo de espera)",
+          "url": "https://www.aqara.com/en/product/motion-sensor-p1/specs/"
+        },
+        {
+          "texto": "Sonoff: SNZB-04P (escenas locales sin internet)",
+          "url": "https://sonoff.tech/products/sonoff-zigbee-door-window-sensor-snzb-04p"
+        },
+        {
+          "texto": "Aqara: especificaciones del Hub M2",
+          "url": "https://www.aqara.com/en/product/hub-m2/specs/"
+        }
+      ]
     }
   ]
 }
