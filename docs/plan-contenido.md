@@ -26,7 +26,6 @@ Cómo leer la lista:
 
 ### Bloque 2 — Clima, agua, energía y asistentes
 
-- [ ] T038 Guía: sensores de fuga de agua: el aparato que evita inundaciones (requiere T008)
 - [ ] T039 Guía: SmartThings vs Tuya / Smart Life: comparativa de ecosistemas
 - [ ] T040 Guía: tinaco o cisterna inteligente: sensor de nivel de agua y control de la bomba (con aviso de electricista)
 - [ ] T041 Productos nuevos: 3 parlantes con asistente — Amazon Echo Dot (5.ª gen.), Google Nest Mini y Apple HomePod mini (categoría nueva)
@@ -119,6 +118,8 @@ Cómo leer la lista:
 - [ ] T119 Guía: el futuro de la domótica: la IA generativa en la casa
 
 ## Hechos
+
+- [x] (2026-12-23) T038 Guía: sensores de fuga de agua (cómo detectan, alarma local sin internet, dónde ponerlos, por qué las válvulas de riego no sirven para la entrada de agua)
 
 - [x] (2026-12-23) T037 Guía: cómo bajar la factura de luz con automatización (cuánto se ahorra de verdad): cuentas con el consumo propio del Tapo P110 y de los focos Hue, Berkeley Lab y ENERGY STAR
 
