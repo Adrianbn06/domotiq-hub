@@ -5356,6 +5356,208 @@
           "url": "https://sonoff.tech/products/sonoff-hydro-series-hydro-one-zigbee-smart-water-valve-swv-zfu-swv-zfe"
         }
       ]
+    },
+    {
+      "slug": "smartthings-vs-tuya-smart-life-ecosistemas",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "SmartThings vs Tuya / Smart Life: qué ecosistema elegir para tu casa (2026)",
+      "tituloCorto": "SmartThings vs Tuya / Smart Life: qué ecosistema elegir",
+      "descripcion": "Diferencias entre SmartThings y Tuya / Smart Life: hub, control local, Matter, Zigbee y qué conviene si ya tienes un televisor Samsung.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "Si en tu casa hay un televisor o un refrigerador Samsung, ya tienes la app **SmartThings** a mano. Si compraste enchufes o focos baratos, lo más probable es que usen **Tuya**, con la app Smart Life. Las dos sirven para manejar la casa desde el celular, pero funcionan por debajo de forma muy distinta: una se apoya en un hub que ejecuta cosas en tu casa y la otra, sobre todo, en la nube.",
+        "En esta guía comparamos cómo trabaja cada ecosistema (hub, nube, Zigbee, Thread y Matter), qué necesitas para empezar con cada uno y cuándo conviene uno u otro, con datos de la documentación de SmartThings, Samsung, Tuya y Home Assistant."
+      ],
+      "secciones": [
+        {
+          "titulo": "Cómo funciona cada uno por debajo",
+          "bloques": [
+            {
+              "h3": "Tuya / Smart Life: la nube primero"
+            },
+            {
+              "p": "Tuya es una plataforma que usan muchas marcas, varias de ellas genéricas. Según Tuya, las apps **Smart Life y Tuya Smart** se construyen sobre la misma plataforma Tuya IoT y ofrecen funciones centrales similares: da igual cuál uses, pero conviene tener todo en una sola. Los enchufes y focos WiFi se conectan directo a tu router, y las órdenes viajan por la **nube de Tuya**. Los sensores Zigbee necesitan un **gateway Tuya**."
+            },
+            {
+              "p": "Esa dependencia de la nube se nota también en las integraciones: la integración oficial de Home Assistant con Tuya funciona con dispositivos de Tuya Smart y Smart Life, pero se comunica **solo con la nube de Tuya**."
+            },
+            {
+              "h3": "SmartThings: un hub que ejecuta en tu casa"
+            },
+            {
+              "p": "SmartThings, de Samsung, gira alrededor de un **hub**. Con su arquitectura Edge, los dispositivos conectados al hub (Zigbee, Z-Wave y Matter por WiFi o Thread) funcionan **en local**: según SmartThings, eso aporta rapidez y fiabilidad. Las automatizaciones que solo usan condiciones y acciones locales (como la hora del día) se ejecutan en el propio hub; la app las marca con el ícono de una casita."
+            },
+            {
+              "p": "El hub puede ser un SmartThings Hub, un Aeotec Smart Home Hub o un producto Samsung con la función de hub. Samsung aclara que algunos de sus productos necesitan un accesorio aparte, el **SmartThings Dongle (VG-STDB10A)**, para conectar dispositivos Zigbee o Thread: se enchufa al puerto USB del televisor y el hub se registra solo. En su página para Latinoamérica lista los televisores de 2023 y 2024 que lo necesitan (por ejemplo, las series CU8000, CU7000, DU8000 y DU7000)."
+            },
+            {
+              "oferta": "gateway-tuya-zigbee",
+              "motivo": "El hub más barato para sumar sensores Zigbee de Tuya a la app Smart Life. Depende de la nube de Tuya y su calidad varía entre vendedores."
+            }
+          ]
+        },
+        {
+          "titulo": "Matter, Thread y Zigbee en cada ecosistema",
+          "bloques": [
+            {
+              "p": "Aquí está la diferencia más importante para el futuro de tu casa:"
+            },
+            {
+              "tabla": {
+                "columnas": [
+                  "",
+                  "SmartThings",
+                  "Tuya / Smart Life"
+                ],
+                "filas": [
+                  [
+                    "Hub",
+                    "SmartThings Hub, Aeotec o producto Samsung con función de hub (algunos con el dongle)",
+                    "Gateway Tuya para Zigbee; los WiFi van sin hub"
+                  ],
+                  [
+                    "Dónde se ejecuta",
+                    "En el hub, con dispositivos Edge y automatizaciones locales",
+                    "Sobre todo en la nube de Tuya"
+                  ],
+                  [
+                    "Matter",
+                    "Sí: el hub hace de controlador Matter desde octubre de 2022, según SmartThings",
+                    "Depende del dispositivo y del gateway"
+                  ],
+                  [
+                    "Thread",
+                    "Necesita un controlador Matter con router de borde Thread",
+                    "Depende del gateway: revisa el anuncio"
+                  ],
+                  [
+                    "Home Assistant",
+                    "Con los dispositivos Matter, compartiéndolos (multi-admin)",
+                    "Integración oficial solo por la nube"
+                  ],
+                  [
+                    "Marcas",
+                    "Dispositivos Matter y Zigbee de muchas marcas",
+                    "Muchas marcas con firmware Tuya, varias genéricas"
+                  ]
+                ]
+              }
+            },
+            {
+              "p": "Con Matter puedes tener **varios controladores a la vez**: SmartThings permite compartir un dispositivo Matter ya añadido con otras plataformas (lo llama «multi-admin»). Para los dispositivos **Thread**, SmartThings indica que hace falta un controlador Matter que incluya un router de borde Thread; el SmartThings Hub de 2015, por ejemplo, maneja Matter por WiFi pero no tiene router Thread."
+            },
+            {
+              "nota": "Un dispositivo Matter se reconoce por el logo en la caja y por su código QR de 11 o 21 dígitos. Si lo compras con Matter, no quedas atado a una sola app: lo puedes usar con SmartThings, Alexa, Google Home o Apple Home."
+            },
+            {
+              "oferta": "tapo-p125m",
+              "motivo": "Enchufe con Matter por WiFi para países de 110–127 V: se añade a SmartThings (o a Alexa, Google Home y Apple Home) sin depender de una sola app."
+            }
+          ]
+        },
+        {
+          "titulo": "Qué conviene en Latinoamérica",
+          "bloques": [
+            {
+              "lista": [
+                "**Ya tienes un televisor o un refrigerador Samsung reciente:** empieza por SmartThings. Comprueba en la app si tu equipo hace de hub y si necesita el dongle para Zigbee o Thread.",
+                "**Quieres gastar lo mínimo y ya usas Smart Life:** quédate en Tuya, con todo en la misma app, y acepta que casi todo pasa por la nube.",
+                "**Te preocupa que la casa siga funcionando sin internet:** SmartThings con dispositivos Zigbee o Matter conectados al hub ejecuta en local; con Tuya, las funciones dependen del modelo.",
+                "**Vas a comprar dispositivos nuevos:** elige con Matter cuando puedas; así no quedas atado a ninguno de los dos."
+              ]
+            },
+            {
+              "p": "Los sensores Zigbee de marcas como Sonoff funcionan con un hub SmartThings, según sus fichas. Lo que no conviene es repartir dispositivos Tuya entre varias apps: si mezclas ecosistemas, usa Alexa o Google Home como lugar común para la voz, o Matter para compartirlos. Lo explicamos en [Smart Life vs Tuya vs eWeLink](/articulos-editoriales/smart-life-vs-tuya-vs-ewelink-que-app-usar)."
+            },
+            {
+              "aviso": "Revisa siempre el voltaje y la clavija de cada dispositivo, sea del ecosistema que sea: los genéricos de Tuya existen en versiones de 110 V y de 220 V. Mira la guía de [voltaje, clavija y rosca](/articulos-editoriales/voltaje-clavija-rosca-antes-de-comprar-domotica-latinoamerica)."
+            },
+            {
+              "oferta": "sonoff-snzb-04p",
+              "motivo": "Sensor de puerta Zigbee que, según su ficha, funciona con un hub SmartThings, con el ZBBridge-P de Sonoff o con Home Assistant. Pila de más de 5 años."
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**SmartThings ejecuta en local:** los dispositivos Edge y las automatizaciones locales siguen funcionando en el hub.",
+        "**SmartThings es controlador Matter:** con un hub compatible sumas dispositivos Matter de cualquier marca.",
+        "**Tuya es barato y está en todas partes:** hay enchufes, focos y sensores de muchas marcas en la misma app.",
+        "**Puedes empezar sin hub con Tuya:** los enchufes y focos WiFi se conectan directo al router."
+      ],
+      "desventajas": [
+        "**Tuya depende de la nube:** su integración oficial con Home Assistant solo funciona por la nube de Tuya.",
+        "**La calidad de Tuya varía** entre vendedores y firmwares.",
+        "**SmartThings necesita un hub** para Zigbee, Thread y la ejecución local, y algunos televisores Samsung necesitan además el dongle.",
+        "**Thread pide un router de borde:** no todos los hubs SmartThings lo traen."
+      ],
+      "faq": [
+        {
+          "p": "¿Puedo usar dispositivos Tuya en SmartThings?",
+          "r": "Los que tienen Matter, sí: se añaden a SmartThings como cualquier dispositivo Matter. Los demás se manejan desde Smart Life; para juntarlo todo, usa Alexa o Google Home."
+        },
+        {
+          "p": "¿Mi televisor Samsung sirve como hub de SmartThings?",
+          "r": "Algunos modelos tienen la función de hub. Samsung indica que varios televisores de 2023 y 2024 necesitan el SmartThings Dongle (VG-STDB10A) en el puerto USB para conectar dispositivos Zigbee o Thread."
+        },
+        {
+          "p": "¿Cuál funciona sin internet?",
+          "r": "SmartThings ejecuta en el hub los dispositivos Edge y las automatizaciones que solo usan condiciones locales. Tuya depende sobre todo de su nube."
+        },
+        {
+          "p": "¿Necesito un hub para Tuya?",
+          "r": "Para los enchufes y focos WiFi, no. Para los sensores Zigbee, sí: un gateway Tuya."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: qué ecosistema elegir según tu perfil",
+        "intro": "Los dos sirven; la diferencia está en el hub, la nube y Matter:",
+        "perfiles": [
+          {
+            "perfil": "Ya uso Smart Life y quiero sumar sensores baratos",
+            "texto": "Un gateway Zigbee de Tuya en la misma app.",
+            "producto": "gateway-tuya-zigbee"
+          },
+          {
+            "perfil": "Quiero no quedar atado a una sola marca",
+            "texto": "Dispositivos con Matter, que funcionan con SmartThings y con los demás asistentes.",
+            "producto": "tapo-p125m"
+          },
+          {
+            "perfil": "Tengo un hub SmartThings y quiero sensores Zigbee",
+            "texto": "Sensores Zigbee compatibles con el hub, que funcionan en local.",
+            "producto": "sonoff-snzb-04p"
+          }
+        ],
+        "alternativa": "si dudas entre asistentes de voz, compara antes [Alexa, Google Home y Apple Home](/articulos-editoriales/alexa-vs-google-home-vs-homekit)."
+      },
+      "fuentes": [
+        {
+          "texto": "SmartThings: SmartThings x Matter Integration (controladores, Thread, multi-admin)",
+          "url": "https://support.smartthings.com/hc/en-us/articles/11219700390804"
+        },
+        {
+          "texto": "SmartThings Developers: Hub Connected Devices (Edge, ejecución local)",
+          "url": "https://developer.smartthings.com/devices/hub-connected"
+        },
+        {
+          "texto": "Samsung Developers: SmartThings Edge para dispositivos y automatizaciones",
+          "url": "https://developer.samsung.com/smartthings/blog/en-us/2021/08/19/new-smartthings-edge-for-devices-and-automations"
+        },
+        {
+          "texto": "Samsung (Latinoamérica): SmartThings Hub y SmartThings Dongle en televisores Samsung",
+          "url": "https://www.samsung.com/latin_en/support/tv-audio-video/how-to-connect-the-smartthings-hub-dongle-to-your-samsung-smart-tv/"
+        },
+        {
+          "texto": "Tuya: qué es la app Smart Life y su relación con Tuya Smart",
+          "url": "https://www.tuya.com/industry-details/smart-life-app-what-it-is-how-it-works-and-what-it-means-for-smart-home-users"
+        },
+        {
+          "texto": "Home Assistant: integración oficial de Tuya (solo nube)",
+          "url": "https://www.home-assistant.io/integrations/tuya/"
+        }
+      ]
     }
   ]
 }
