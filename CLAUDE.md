@@ -79,8 +79,10 @@ técnico pero fácil de entender, pensado para ayudar al lector a decidir qué c
   no es de esa categoría o no sirve en esa red. Cada dato de los motivos tiene que estar ya en la ficha del producto.
   Al añadir un producto de enchufe o foco, revisa si merece entrar en la selección de su red y cambia `actualizado`.
 - `scripts/paises.js` — páginas por país (`/paises/<país>`): red eléctrica, clavijas y qué productos del catálogo
-  funcionan allí. No llevan texto a mano: salen de `PAISES` (`scripts/catalogo.js`, datos de WorldStandards y
-  Silicon Labs) y de `voltajes` / `voltaje` de cada producto, así que se actualizan solas al añadir productos.
+  funcionan allí. Salen de `PAISES` (`scripts/catalogo.js`, datos de WorldStandards y Silicon Labs) y de
+  `voltajes` / `voltaje` de cada producto, así que se actualizan solas al añadir productos. Lo propio de cada país
+  (aduana, tienda Amazon local y sello de seguridad) está en `LOCAL` de `scripts/paises.js`, siempre con fuente
+  oficial. **No pongas cifras de impuestos ni cupos de courier:** cambian a menudo; se enlaza a la aduana.
 - `scripts/paginas.js` — aviso legal, privacidad, nosotros, contacto y 404 (textos fijos).
 - `public/analytics.js` — aviso de cookies: Google Analytics solo se carga si el visitante acepta. No añadas
   etiquetas de Google Analytics directamente en las páginas.

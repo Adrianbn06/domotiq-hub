@@ -4,7 +4,8 @@
  *  - public/paises/index.html      listado de países
  *  - public/paises/<slug>.html     "Domótica en <país>": red eléctrica, clavijas y qué productos sirven
  *
- * No hay texto escrito a mano por país: todo sale de datos ya verificados.
+ * Casi todo sale de datos ya verificados; lo propio de cada país (aduana, Amazon local y sellos de seguridad)
+ * está en LOCAL, siempre con fuente oficial y sin cifras de impuestos (cambian a menudo).
  *  - Red eléctrica (voltaje nominal, frecuencia y clavijas): PAISES, tomado de WorldStandards.
  *  - Qué producto sirve: los campos `voltajes` y `voltaje` de data/productos.json, con la misma regla
  *    que usa "Tu país" (tipoRed): pilas o USB, 100–240 V, versiones por país o un solo voltaje.
@@ -40,6 +41,94 @@ const FUENTES = [
   ['WorldStandards: tipos de enchufes y compatibilidad entre clavijas y tomacorrientes', 'https://www.worldstandards.eu/electricity/plugs-and-sockets/'],
   ['Silicon Labs: frecuencias Z-Wave por país', 'https://www.silabs.com/wireless/z-wave/global-regions'],
 ];
+
+// Datos propios de cada país (bloque 3 de la especificación 001), solo con fuente oficial y sin cifras de
+// impuestos: las reglas de courier cambian a menudo, así que se enlaza a la página oficial de la aduana.
+const AMAZON_ENVIOS = ['Amazon: países de destino del envío internacional', 'https://digprjsurvey.amazon.com/csad/help/node/GCBBSZMUXA6U2P8R'];
+const LOCAL = {
+  mexico: {
+    aduana: ['la Agencia Nacional de Aduanas de México (ANAM)', 'https://www.anam.gob.mx/'],
+    amazonLocal: ['Amazon México', 'https://www.amazon.com.mx/'],
+    sello: {
+      texto: 'En México, los productos eléctricos deben cumplir la NOM-003-SCFI-2014, «Productos eléctricos — Especificaciones de seguridad», vigente desde el 27 de mayo de 2016 según el catálogo de normas de la Secretaría de Economía. La norma remite a la NOM-106-SCFI, que define la contraseña oficial «NOM» de los productos certificados: búscala en la caja o en el anuncio.',
+      fuente: ['Secretaría de Economía: ficha de la NOM-003-SCFI-2014', 'https://platiica.economia.gob.mx/normalizacion/nom-003-scfi-2014/'],
+    },
+  },
+  'centroamerica-y-republica-dominicana': {
+    amazonPaises: 'Costa Rica, El Salvador, Guatemala, Honduras, Panamá y República Dominicana',
+  },
+  colombia: {
+    aduana: ['la DIAN (modalidad de tráfico postal y envíos urgentes)', 'https://www.dian.gov.co/Viajeros-y-Servicios-aduaneros/Paginas/Modalidad-de-trafico-postal-y-envios-urgentes.aspx'],
+    sello: {
+      texto: 'En Colombia, el RETIE (Reglamento Técnico de Instalaciones Eléctricas) es obligatorio: fija la seguridad mínima de las instalaciones eléctricas y se aplica también a los productos que se usan en ellas, los de su Tabla 2.1, según el Ministerio de Minas y Energía. Si vas a instalar relés o interruptores, pide que la instalación cumpla el RETIE: otra razón para contratar a un electricista.',
+      fuente: ['Ministerio de Minas y Energía: preguntas frecuentes del RETIE', 'https://minenergia.gov.co/es/misional/energia-electrica-2/reglamentos-tecnicos/preguntas-frecuentes-reglamentos-t%C3%A9cnicos-del-sector-energ%C3%ADa-el%C3%A9ctrica/'],
+    },
+  },
+  venezuela: {},
+  ecuador: {
+    aduana: ['el Servicio Nacional de Aduana del Ecuador (SENAE), en su página de courier', 'https://www.aduana.gob.ec/courier/'],
+  },
+  peru: {
+    aduana: ['la SUNAT, en su guía para recibir bienes por envíos de entrega rápida', 'https://www.gob.pe/1080-recibir-bienes-por-envios-de-entrega-rapida'],
+  },
+  bolivia: {
+    aduana: ['la Aduana Nacional de Bolivia', 'https://www.aduana.gob.bo/'],
+  },
+  chile: {
+    aduana: ['el Servicio Nacional de Aduanas, en su sección de compras online', 'https://www.aduana.cl/aduana/site/edic/base/port/comercio_electronico.html'],
+    extra: {
+      texto: 'Aduanas advierte que algunas compras necesitan el visto bueno de otro organismo para entrar al país: si es tu caso, Correos de Chile o el courier te lo avisará, y cumplir ese requisito es responsabilidad del comprador.',
+      fuente: ['Aduanas de Chile: productos que requieren autorización o visto bueno', 'https://www.aduana.cl/productos-que-requieren-autorizacion-o-visto-bueno/aduana/2018-12-13/161927.html'],
+    },
+    sello: {
+      texto: 'En Chile, los productos eléctricos certificados llevan el sello SEC con un código QR. En el sitio de la Superintendencia de Electricidad y Combustibles (SEC) puedes verificar ese número y confirmar que el producto cumple la norma de seguridad vigente, es decir, que está certificado en Chile.',
+      fuente: ['ChileAtiende (SEC): verificar la certificación de productos eléctricos', 'https://www.chileatiende.gob.cl/fichas/24131-verificar-la-certificacion-de-productos-electricos-y-de-combustibles'],
+    },
+  },
+  argentina: {
+    aduana: ['ARCA (ex AFIP), en su página del régimen de courier', 'https://servicioscf.afip.gob.ar/publico/sitio/contenido/novedad/ver.aspx?id=5939'],
+  },
+  uruguay: {
+    aduana: ['la Dirección Nacional de Aduanas', 'https://www.aduanas.gub.uy/'],
+    sello: {
+      texto: 'En Uruguay, todos los productos eléctricos de más de 50 V que se venden deben cumplir el Reglamento de Seguridad de Productos Eléctricos de Baja Tensión de la Ursea. Algunos, como fichas y tomacorrientes, interruptores y adaptadores, necesitan además una autorización de la Ursea para venderse.',
+      fuente: ['Ursea: productos eléctricos que requieren autorización', 'https://www.gub.uy/unidad-reguladora-servicios-energia-agua/productos-electricos-requieren-autorizacion-especifica-ursea-comercializacion'],
+    },
+  },
+  paraguay: {
+    aduana: ['la Dirección Nacional de Ingresos Tributarios (DNIT), que incluye la aduana', 'https://www.dnit.gov.py/'],
+  },
+  brasil: {
+    aduana: ['la Receita Federal, donde también puedes consultar la situación de tu compra internacional', 'https://www.gov.br/pt-br/servicos/consultar-situacao-de-sua-compra-internacional'],
+    amazonLocal: ['Amazon Brasil', 'https://www.amazon.com.br/'],
+    sello: {
+      texto: 'En Brasil no se pueden usar ni vender productos de telecomunicaciones sin la homologación de Anatel (pone como ejemplos controles remotos y routers). Los homologados llevan el sello de Anatel con su número de homologación: en un enchufe o foco WiFi, búscalo en la caja o en el anuncio.',
+      fuente: ['gov.br (Anatel): homologar productos de telecomunicaciones', 'https://www.gov.br/pt-br/servicos/homologar-produtos-de-telecomunicacoes-anatel'],
+    },
+  },
+};
+
+function seccionLocal(p) {
+  const l = LOCAL[p.slug];
+  const enlace = ([t, u]) => `<a href="${esc(u)}" rel="noopener nofollow">${esc(t)}</a>`;
+  const destinos = l.amazonPaises ? `incluye a ${l.amazonPaises}` : `incluye a ${p.nombre}`;
+  const html = `<h2 id="comprar">Comprar desde el extranjero${l.sello ? ' y sellos de seguridad' : ''}</h2>
+<h3>Envíos internacionales y aduana</h3>
+<p>La página de ayuda de Amazon sobre envíos internacionales ${esc(destinos)} entre sus destinos. La misma página avisa de que puede haber <strong>impuestos de importación</strong> y límites para los vendedores externos.${l.amazonLocal ? ` Además, ${esc(p.nombre)} tiene tienda local: ${enlace(l.amazonLocal)}. Aun así, revisa el voltaje en la ficha de cada producto.` : ''}</p>
+${l.aduana ? `<p>Los montos libres de impuestos, los cupos y los registros para compras por courier cambian a menudo, así que no los copiamos aquí: consúltalos antes de comprar con ${enlace(l.aduana)}.</p>` : `<p>Los montos libres de impuestos y los requisitos para compras por courier cambian a menudo: consúltalos con la aduana de tu país antes de comprar.</p>`}
+${l.extra ? `<p>${esc(l.extra.texto)}</p>` : ''}
+${l.sello ? `<h3>Qué sello buscar</h3>
+<p>${esc(l.sello.texto)}</p>` : ''}`;
+  const fuentes = [AMAZON_ENVIOS, l.amazonLocal, l.aduana && [`Aduana: ${l.aduana[0].replace(/^(la|el) /, '')}`, l.aduana[1]], l.extra && l.extra.fuente, l.sello && l.sello.fuente].filter(Boolean);
+  // Preguntas para el fragmento enriquecido: solo con lo que ya dice la sección
+  const faq = [];
+  if (l.aduana) {
+    faq.push([`¿Dónde consulto los impuestos de una compra por courier en ${p.nombre}?`,
+      `Con ${l.aduana[0]} (${l.aduana[1]}). Los montos libres de impuestos y los cupos cambian a menudo: revísalos antes de comprar.`]);
+  }
+  if (l.sello) faq.push([`¿Qué sello de seguridad busco en ${p.nombre}?`, l.sello.texto]);
+  return { html, fuentes, faq };
+}
 
 const pais = ([nombre, codigo, v, clavijas, grupo, slug, nominal, hz, zwave]) => ({
   nombre: nombre.replace('Rep. Dominicana', 'República Dominicana'), corto: nombre, codigo, v, grupo, slug, nominal, hz, zwave,
@@ -92,6 +181,8 @@ function paginaPais(p, todos, data, comparativas, mejores = []) {
   const cuenta = { total: productos.length, sirven: sirven.length, version: version.length, no: no.length };
   const en = `en ${p.nombre}`;
   const faq = preguntas(p, cuenta);
+  const local = seccionLocal(p);
+  faq.push(...local.faq);
   // Clavija A o B en una red de 220–240 V: que el aparato entre no significa que sea de ese voltaje
   const clavijaEngana = p.grupo === '220' && p.clavijas.some((c) => c === 'A' || c === 'B');
 
@@ -159,6 +250,8 @@ ${no.map((x) => filaProducto(x, x.voltaje)).join('\n')}
 
 <div class="callout warn">${icono('alerta')}<p><strong>Relés e interruptores.</strong> Aceptan de 100 a 240 V, pero se conectan a la instalación eléctrica de tu casa: si no tienes experiencia, contrata a un electricista.</p></div>
 
+${local.html}
+
 ${p.zwave || p.codigo === 'CA' ? `<h2 id="z-wave">Z-Wave ${esc(en)}</h2>
 <p>${p.zwave
     ? `Z-Wave usa una frecuencia distinta en cada región. Según Silicon Labs, ${esc(p.nombre)} usa <strong>${ZWAVE[p.zwave][0]}</strong>, ${ZWAVE[p.zwave][1]}.`
@@ -181,7 +274,7 @@ ${afines.map((c) => fila({ href: `/comparativas/${c.slug}`, antetitulo: 'Compara
 
 <h2 id="fuentes">Fuentes</h2>
 <ul class="small">
-${FUENTES.map(([t, u]) => `<li><a href="${esc(u)}" rel="noopener nofollow">${esc(t)}</a></li>`).join('\n')}
+${FUENTES.concat(local.fuentes).map(([t, u]) => `<li><a href="${esc(u)}" rel="noopener nofollow">${esc(t)}</a></li>`).join('\n')}
 <li>Voltaje y clavija de cada producto: su ficha en el <a href="/productos/">catálogo</a>, con datos del fabricante.</li>
 </ul>
 </article>
@@ -234,6 +327,7 @@ export function generarPaises(root) {
   // Las páginas dicen que ningún producto del catálogo usa Z-Wave: si algún día se añade uno, hay que cambiar ese texto
   const conZwave = data.productos.find((x) => x.protocolos.some((t) => /z-?wave/i.test(t)));
   if (conZwave) throw new Error(`Páginas por país: "${conZwave.slug}" usa Z-Wave; actualiza el texto de Z-Wave en scripts/paises.js`);
+  for (const p of todos) if (!LOCAL[p.slug]) throw new Error(`País ${p.nombre}: falta su entrada en LOCAL (scripts/paises.js)`);
   for (const p of todos) for (const c of p.clavijas) if (!CLAVIJAS[c]) throw new Error(`País ${p.nombre}: falta describir la clavija "${c}" en CLAVIJAS (scripts/paises.js)`);
   const outDir = path.join(root, 'public', DIR);
   fs.rmSync(outDir, { recursive: true, force: true });
