@@ -5957,6 +5957,178 @@
           "url": "https://www.switch-bot.com/products/switchbot-hub-mini"
         }
       ]
+    },
+    {
+      "slug": "domotica-adultos-mayores-vida-mas-facil",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "Domótica para adultos mayores: luces que se encienden solas, botón de aviso y más tranquilidad (2026)",
+      "tituloCorto": "Domótica para adultos mayores: qué sirve de verdad",
+      "descripcion": "Luces que se encienden solas de noche, un botón para avisar a la familia y sensores de presencia: qué ayuda a un adulto mayor y qué límites tiene.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "Para un adulto mayor que vive solo, los riesgos más comunes están en lo cotidiano: levantarse de noche a oscuras, no alcanzar el teléfono después de un tropiezo o que nadie se entere si algo va mal. La domótica no reemplaza a una persona ni a un servicio de emergencias, pero **puede encender la luz justo cuando hace falta y avisar a la familia con un solo botón**.",
+        "En esta guía repasamos qué aparatos ayudan de verdad, cómo funcionan por debajo (sensores Zigbee, radar de presencia y avisos al celular), dónde ponerlos y qué límites tienen, con datos de las páginas de Sonoff y Aqara."
+      ],
+      "secciones": [
+        {
+          "titulo": "Luz automática de noche: lo más útil y lo más barato",
+          "bloques": [
+            {
+              "p": "El momento de más riesgo suele ser levantarse de noche para ir al baño. Un **sensor de movimiento** en el dormitorio o el pasillo puede encender una luz suave apenas la persona se levanta, y apagarla sola un rato después. Así nadie tiene que buscar el interruptor a oscuras."
+            },
+            {
+              "p": "Por debajo, el sensor detecta el calor del cuerpo con un sensor infrarrojo (PIR) y avisa al hub por **Zigbee**, un protocolo de bajo consumo que le permite funcionar años con una pila. El hub ejecuta la escena: encender un foco inteligente o un relé. El Sonoff SNZB-03P detecta hasta 6 metros con un ángulo de 110° y responde en unos 5 segundos; el Aqara Motion Sensor P1 deja elegir cuánto espera antes de apagar, de 1 a 200 segundos, según Aqara."
+            },
+            {
+              "lista": [
+                "**Dónde ponerlo:** en el pasillo, la entrada del baño o junto a la cama, lejos del sol directo y de fuentes de calor, que lo confunden.",
+                "**Mascotas:** también las detecta. Sonoff sugiere inclinarlo un poco hacia arriba para no detectar a las mascotas, que se mueven más bajo.",
+                "**Luz suave:** de noche conviene un foco regulable con poca intensidad, para no deslumbrar."
+              ]
+            },
+            {
+              "oferta": "sonoff-snzb-03p",
+              "motivo": "Sensor de movimiento Zigbee a pilas que enciende la luz del pasillo o del baño al levantarse de noche: alcance de 6 m y respuesta en unos 5 segundos, según Sonoff. Necesita un hub Zigbee."
+            }
+          ]
+        },
+        {
+          "titulo": "Un botón para avisar a la familia",
+          "bloques": [
+            {
+              "p": "Un **botón inalámbrico** que la persona lleva cerca, o que queda junto a la cama o en el baño, puede mandar una notificación a los celulares de la familia con una sola pulsación. Sonoff propone su botón SNZB-01P justamente para personas mayores: al pulsarlo puede enviar una alerta, y distingue pulsación simple, doble y larga, así que cada una puede hacer algo distinto (por ejemplo, la larga para pedir ayuda y la simple para encender la luz)."
+            },
+            {
+              "p": "Es un botón mecánico, sin sensores dentro: Sonoff indica que aguanta unas 100 000 pulsaciones y que su pila CR2477 dura hasta 5 años. Funciona con hubs Zigbee 3.0 como el ZBBridge-P."
+            },
+            {
+              "aviso": "**No reemplaza a un servicio de emergencias.** La notificación llega solo si hay internet en la casa y en el celular de quien la recibe, y si esa persona la ve. Para una emergencia médica, el contacto directo con la familia o con los servicios de emergencia de tu país sigue siendo lo primero."
+            },
+            {
+              "oferta": "sonoff-snzb-01p",
+              "motivo": "Botón Zigbee que Sonoff propone para personas mayores: con una pulsación puede avisar a los celulares de la familia. Pila de hasta 5 años y unas 100 000 pulsaciones."
+            }
+          ]
+        },
+        {
+          "titulo": "Sensores de presencia: saber que todo va bien sin cámaras",
+          "bloques": [
+            {
+              "p": "Un **sensor de presencia con radar mmWave** detecta a una persona aunque esté quieta, algo que un sensor de movimiento común no hace. A diferencia de una cámara, no toma fotos ni video, así que es menos invasivo para la persona mayor."
+            },
+            {
+              "p": "El Aqara FP2, por ejemplo, cubre una habitación de hasta 40 m², divide el espacio en hasta 30 zonas y sigue hasta 5 personas a la vez, según Aqara. Con eso se pueden armar avisos como «no hubo movimiento en la cocina en toda la mañana». Aqara indica que **detecta caídas solo si se monta en el techo**."
+            },
+            {
+              "lista": [
+                "**Necesita corriente siempre:** el FP2 se alimenta por USB-C (5 V y 1 A) y no funciona a pilas.",
+                "**Usa WiFi de 2,4 GHz:** comprueba que la señal llegue bien a la habitación.",
+                "**Montaje en el techo para caídas:** en la pared detecta presencia y zonas, pero no caídas."
+              ]
+            },
+            {
+              "nota": "Habla con la persona antes de instalar sensores. Explicarle qué hacen y qué no (no graban, no escuchan) evita que se sienta vigilada."
+            },
+            {
+              "oferta": "aqara-fp2",
+              "motivo": "Sensor de presencia por radar que detecta a una persona quieta, divide la habitación en zonas y, montado en el techo, detecta caídas, según Aqara. Va conectado a la corriente."
+            }
+          ]
+        },
+        {
+          "titulo": "Cómo armarlo paso a paso",
+          "bloques": [
+            {
+              "lista": [
+                "**Elige un solo hub y una sola app** para todo, y que la maneje un familiar.",
+                "**Empieza por la luz nocturna:** un sensor de movimiento y un foco en el camino del dormitorio al baño.",
+                "**Agrega el botón de aviso** y pruébalo con la persona: que sepa qué pulsación hace qué.",
+                "**Suma el sensor de presencia** si quieres avisos de inactividad o de caídas.",
+                "**Prueba todo cada mes** y cambia las pilas antes de que se agoten: un sensor sin pila no avisa."
+              ]
+            },
+            {
+              "p": "Las rutinas también se pueden armar con Alexa o Google, por ejemplo para recordatorios a horas fijas. Si nunca hiciste una, empieza por [tu primera rutina con Alexa](/articulos-editoriales/primera-rutina-alexa-desde-cero)."
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**Luz automática de noche**, el cambio más útil y más barato.",
+        "**Aviso a la familia con un botón**, sin tener que desbloquear un celular.",
+        "**Presencia sin cámaras:** el radar no toma fotos ni video.",
+        "**Sin obras** en la mayoría de los casos: sensores a pilas y focos inteligentes."
+      ],
+      "desventajas": [
+        "**No reemplaza a una persona ni a un servicio de emergencias.**",
+        "**Las notificaciones dependen de internet** en la casa y en el celular de quien las recibe.",
+        "**Los sensores Zigbee necesitan un hub**, y el sensor de presencia, corriente constante y WiFi.",
+        "**Hay que mantenerlo:** probar los avisos y cambiar las pilas.",
+        "**Puede sentirse invasivo** si no se habla antes con la persona."
+      ],
+      "faq": [
+        {
+          "p": "¿Un botón inteligente sirve como botón de emergencia?",
+          "r": "Puede avisar a la familia: Sonoff propone su botón SNZB-01P para personas mayores, que manda una alerta a los celulares al pulsarlo. Pero depende de internet y de que alguien vea el aviso, así que no reemplaza a un servicio de emergencias."
+        },
+        {
+          "p": "¿Qué sensor detecta caídas?",
+          "r": "Algunos sensores de presencia por radar, como el Aqara FP2, detectan caídas, pero según Aqara solo si se montan en el techo."
+        },
+        {
+          "p": "¿Qué conviene instalar primero?",
+          "r": "Un sensor de movimiento que encienda la luz del camino al baño de noche: es barato y evita tropiezos a oscuras."
+        },
+        {
+          "p": "¿Los sensores de presencia graban?",
+          "r": "Un sensor de radar como el FP2 no toma fotos ni video: detecta presencia y movimiento. Igual conviene explicárselo a la persona antes de instalarlo."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: qué instalar según la necesidad",
+        "intro": "Empieza por lo simple y suma según haga falta:",
+        "perfiles": [
+          {
+            "perfil": "Se levanta de noche y temo que tropiece",
+            "texto": "Un sensor de movimiento que encienda la luz del pasillo o del baño.",
+            "producto": "sonoff-snzb-03p"
+          },
+          {
+            "perfil": "Quiero que pueda avisarnos con un solo gesto",
+            "texto": "Un botón inalámbrico que mande una alerta a los celulares de la familia.",
+            "producto": "sonoff-snzb-01p"
+          },
+          {
+            "perfil": "Quiero saber que todo va bien, sin cámaras",
+            "texto": "Un sensor de presencia por radar; en el techo, también detecta caídas.",
+            "producto": "aqara-fp2"
+          }
+        ],
+        "alternativa": "si vas a usar sensores Zigbee y todavía no tienes hub, lee [qué es un hub domótico y cuándo lo necesitas](/articulos-editoriales/que-es-un-hub-domotico-cuando-lo-necesitas)."
+      },
+      "fuentes": [
+        {
+          "texto": "Sonoff: SNZB-01P, botón inalámbrico (alertas para personas mayores, pulsaciones, pila)",
+          "url": "https://sonoff.tech/products/sonoff-zigbee-wireless-switch-snzb-01p"
+        },
+        {
+          "texto": "Sonoff: SNZB-03P, sensor de movimiento (alcance, respuesta, mascotas, ubicación)",
+          "url": "https://sonoff.tech/products/sonoff-zigbee-motion-sensor-snzb-03p"
+        },
+        {
+          "texto": "Aqara: Presence Sensor FP2 (zonas, personas, caídas con montaje en el techo)",
+          "url": "https://www.aqara.com/en/product/presence-sensor-fp2/"
+        },
+        {
+          "texto": "Aqara: especificaciones del Presence Sensor FP2 (alimentación y WiFi)",
+          "url": "https://www.aqara.com/en/product/presence-sensor-fp2/specs/"
+        },
+        {
+          "texto": "Aqara: especificaciones del Motion Sensor P1 (tiempo de espera configurable)",
+          "url": "https://www.aqara.com/en/product/motion-sensor-p1/specs/"
+        }
+      ]
     }
   ]
 }
