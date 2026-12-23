@@ -30,7 +30,6 @@ Cómo leer la lista:
 - [ ] T042 Comparativa: Apple HomePod mini vs Echo Dot 5.ª gen. (requiere T041)
 - [ ] T044 Productos nuevos: Amazon Echo Show 8 y Google Nest Hub (2.ª gen.) (requiere T041)
 - [ ] T045 Comparativa: Echo Show 8 vs Nest Hub 2.ª gen. (requiere T044)
-- [ ] T046 Guía: domótica para adultos mayores: hacerles la vida más fácil
 - [ ] T047 Guía: Apple HomeKit vs Home Assistant: privacidad y facilidad vs control total
 - [ ] T048 Guía: instalar Home Assistant en una Raspberry Pi para principiantes
 - [ ] T049 Productos nuevos: 3 cámaras WiFi para interiores — TP-Link Tapo, Ezviz y Eufy (categoría nueva)
@@ -115,6 +114,8 @@ Cómo leer la lista:
 - [ ] T119 Guía: el futuro de la domótica: la IA generativa en la casa
 
 ## Hechos
+
+- [x] (2026-12-23) T046 Guía: domótica para adultos mayores (luz nocturna con sensor, botón de aviso, presencia por radar y caídas con montaje en el techo; aviso de que no reemplaza a un servicio de emergencias)
 
 - [x] (2026-12-23) T043 Guía: cómo hacer inteligente un televisor viejo (HDMI-CEC con streaming, control infrarrojo WiFi y enchufe para la espera). T041 se dejó sin hacer: los modelos de parlantes cambiaron en 2026 (ver su nota)
 
