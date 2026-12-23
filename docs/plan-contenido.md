@@ -121,6 +121,8 @@ Cómo leer la lista:
 
 ## Hechos
 
+- [x] (2026-12-23) Sonoff S26R2 descatalogado: ficha nueva del Tapo P110 (220–240 V en TP-Link Perú, bivolt en TP-Link Brasil) como sustituto en 5 guías, la comparativa Sonoff vs Tuya, las 2 guías de compra de enchufes y la portada; aviso en la ficha del S26R2 y campo `descatalogado` que el build comprueba
+
 - [x] (2026-12-23) T036 Guía: sensores de movimiento vs sensores de presencia (mmWave): diferencias y cuándo usar cada uno (con fichas nuevas del Aqara FP1E y FP2)
 - [x] (2026-12-22) «Quiénes somos» ampliado (261 → 707 palabras): qué hay en el sitio (cifras que salen de los datos), cómo verificamos cada dato, qué no hacemos, política de correcciones con dos ejemplos reales, uso de la IA y financiación. Sin nombre propio (decisión del dueño)
 

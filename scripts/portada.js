@@ -14,7 +14,7 @@ import { leerMejores } from './mejores.js';
 
 // ─── CONTENIDO EDITABLE ───────────────────────────────────────────────────────
 const SELECCION = [
-  ['sonoff-s26r2', 'El enchufe WiFi más barato, con versión para la clavija de casi cada país.'],
+  ['tapo-p110', 'Enchufe que mide el consumo, con versiones de TP-Link para 220 V y bivolt.'],
   ['tapo-l535e', 'Foco de color con Matter y 1055 lm para países de 110–120 V.'],
   ['tapo-l530e', 'La misma idea para países de 220–240 V.'],
   ['sonoff-snzb-04p', 'Sensor de puerta Zigbee con pila de más de 5 años.'],
@@ -69,6 +69,7 @@ export function generarPortada(root) {
   const porSlug = Object.fromEntries(data.productos.map((p) => [p.slug, p]));
   const usar = (slug) => {
     if (!porSlug[slug]) throw new Error(`Portada: el producto "${slug}" no existe en data/productos.json`);
+    if (porSlug[slug].descatalogado) throw new Error(`Portada: "${slug}" está descatalogado; usa su sustituto`);
     return porSlug[slug];
   };
   const comparativasArt = leerComparativas(root);
