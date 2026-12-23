@@ -6734,6 +6734,209 @@
           "url": "https://www.tuya.com/industry-details/smart-life-app-what-it-is-how-it-works-and-what-it-means-for-smart-home-users"
         }
       ]
+    },
+    {
+      "slug": "ip-fija-reserva-dhcp-hubs-domotica",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "IP fija para tus hubs domóticos: qué es la reserva DHCP y cómo configurarla (2026)",
+      "tituloCorto": "IP fija para tus hubs: cómo hacer una reserva DHCP",
+      "descripcion": "Por qué tu hub o Home Assistant deberían tener siempre la misma dirección IP, cómo reservarla en el router y qué conviene conectar por cable.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "Un día la app no encuentra el hub, Home Assistant deja de ver un dispositivo o una integración local falla sin motivo aparente. Muchas veces la causa es simple: **el router le dio otra dirección IP** al aparato después de un corte de luz o de un reinicio.",
+        "En esta guía explicamos qué es una dirección IP local, por qué los hubs y los servidores de domótica deberían tener siempre la misma y cómo lograrlo con una **reserva DHCP** en el router, que es lo más sencillo. Usamos la documentación de Home Assistant y de TP-Link como referencia."
+      ],
+      "secciones": [
+        {
+          "titulo": "Por qué cambia la dirección IP de tus aparatos",
+          "bloques": [
+            {
+              "p": "Cada aparato de tu red tiene una **dirección IP local**, del tipo 192.168.0.25. Quien las reparte es el router, con un servicio llamado **DHCP**: cuando un aparato se conecta, el router le presta una dirección libre por un tiempo. Si el router se reinicia o el préstamo vence, el aparato puede recibir **otra**."
+            },
+            {
+              "p": "Home Assistant lo explica en su documentación: por defecto, el router le asigna una dirección, y esa dirección puede cambiar, por ejemplo después de reiniciar el router. Para tu celular o tu televisor no importa, porque se buscan por nombre o por la nube. Para un **hub o un servidor de domótica**, sí: otras integraciones, accesos directos o reglas pueden estar apuntando a la dirección vieja."
+            },
+            {
+              "h3": "Qué aparatos conviene fijar"
+            },
+            {
+              "lista": [
+                "**El servidor de Home Assistant** (Raspberry Pi, mini PC o Home Assistant Green).",
+                "**Los hubs** Zigbee o Thread y los puentes que se integran en local con otro sistema.",
+                "**Las cámaras** que usas con grabación local o con otro programa.",
+                "**Los relés y enchufes** que controlas en local desde Home Assistant."
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "Reserva DHCP o IP estática: cuál usar",
+          "bloques": [
+            {
+              "tabla": {
+                "columnas": [
+                  "",
+                  "Reserva DHCP (en el router)",
+                  "IP estática (en el aparato)"
+                ],
+                "filas": [
+                  [
+                    "Dónde se configura",
+                    "En el router, una vez",
+                    "En cada aparato"
+                  ],
+                  [
+                    "Riesgo de choque",
+                    "Ninguno: el router no la presta a otro",
+                    "Si eliges una dirección que el router reparte, puede chocar"
+                  ],
+                  [
+                    "Si cambias de router",
+                    "Hay que repetir la reserva",
+                    "El aparato sigue igual, pero puede quedar fuera de la red nueva"
+                  ],
+                  [
+                    "Recomendado para",
+                    "Casi todos los casos",
+                    "Cuando el router no permite reservas"
+                  ]
+                ]
+              }
+            },
+            {
+              "p": "Home Assistant permite las dos cosas: reservar la dirección en el router o fijarla en **Configuración > Sistema > Red**. Si la fijas en el aparato, su documentación pide elegir una dirección que **ningún otro dispositivo use** y que esté **fuera del rango que el router reparte solo**."
+            },
+            {
+              "nota": "Para la mayoría de las casas, la **reserva DHCP en el router** es la opción más simple y la que menos se rompe."
+            }
+          ]
+        },
+        {
+          "titulo": "Cómo hacer una reserva DHCP en el router",
+          "bloques": [
+            {
+              "p": "Cada marca de router lo pone en un menú distinto, pero los pasos son casi siempre los mismos. Tomamos como ejemplo la guía de TP-Link:"
+            },
+            {
+              "lista": [
+                "**Entra a la configuración del router** desde el navegador (la dirección suele estar en la etiqueta del router).",
+                "**Busca la sección DHCP** y dentro, «Reserva de direcciones» (en la guía de TP-Link, en inglés: Advanced > Network > DHCP Server > Address Reservation).",
+                "**Agrega una entrada** con la dirección MAC del aparato y la IP que quieres reservarle. Según TP-Link, la IP debe estar en la misma subred que el router y no estar ya reservada.",
+                "**Activa la entrada y reinicia** el router si te lo pide, para que se aplique.",
+                "**Reinicia el aparato** para que tome la dirección reservada."
+              ]
+            },
+            {
+              "p": "La **dirección MAC** es el identificador fijo de la placa de red del aparato. Suele aparecer en la lista de dispositivos conectados del router, en la app del fabricante o en una etiqueta del propio aparato."
+            },
+            {
+              "aviso": "Si tu internet lo da un proveedor con un equipo que no deja hacer reservas, no cambies la configuración de red a ciegas: pide ayuda a tu proveedor o a alguien con experiencia, para no dejar sin conexión a toda la casa."
+            }
+          ]
+        },
+        {
+          "titulo": "Mejor por cable: hubs con puerto de red",
+          "bloques": [
+            {
+              "p": "Además de fijar la dirección, conectar el hub **por cable** al router evita los cortes del WiFi. Algunos hubs del catálogo lo permiten:"
+            },
+            {
+              "lista": [
+                "**Aqara Hub M2:** tiene puerto de red RJ45, además de WiFi de 2,4 GHz, según Aqara.",
+                "**Aqara Hub M3:** acepta PoE, así que un solo cable de red le da datos y alimentación, y también tiene WiFi de 2,4 y 5 GHz, según Aqara.",
+                "**Sonoff ZBBridge-P:** va por WiFi de 2,4 GHz, y sus escenas Zigbee siguen funcionando en local aunque se caiga el WiFi, según Sonoff. Reservarle la dirección ayuda a que la app y las integraciones lo encuentren siempre."
+              ]
+            },
+            {
+              "oferta": "aqara-hub-m2",
+              "motivo": "Hub Zigbee con puerto de red RJ45: conectado por cable y con su dirección reservada, es de los más estables de la casa."
+            },
+            {
+              "oferta": "aqara-hub-m3",
+              "motivo": "Hub Zigbee, Thread y Matter con PoE: un solo cable de red le da datos y alimentación."
+            },
+            {
+              "oferta": "sonoff-zbbridge-p",
+              "motivo": "Hub Zigbee WiFi que ejecuta escenas en local; con una reserva DHCP, la app y las integraciones lo encuentran siempre en la misma dirección."
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**Menos fallos misteriosos:** las integraciones locales encuentran siempre al aparato.",
+        "**Se configura una vez** en el router y vale para siempre.",
+        "**No hace falta tocar el aparato** con una reserva DHCP.",
+        "**Combinado con cable de red,** el hub queda estable aunque el WiFi falle."
+      ],
+      "desventajas": [
+        "**Cada router lo pone en un menú distinto.**",
+        "**Algunos equipos de proveedor no permiten reservas.**",
+        "**Si cambias de router,** tienes que repetir las reservas.",
+        "**Una IP estática mal elegida** puede chocar con otro aparato."
+      ],
+      "faq": [
+        {
+          "p": "¿Qué es una reserva DHCP?",
+          "r": "Una regla en el router que le da siempre la misma dirección IP a un aparato, identificado por su dirección MAC. Según TP-Link, así el equipo recibe la misma IP cada vez que se conecta."
+        },
+        {
+          "p": "¿Por qué Home Assistant cambia de dirección IP?",
+          "r": "Porque, por defecto, el router se la asigna y puede cambiarla, por ejemplo después de reiniciarse. Se evita con una reserva en el router o con una IP estática en Configuración > Sistema > Red."
+        },
+        {
+          "p": "¿Es mejor una IP estática o una reserva?",
+          "r": "Para casi todas las casas, la reserva en el router: no choca con otros aparatos y se configura una sola vez."
+        },
+        {
+          "p": "¿Dónde encuentro la dirección MAC?",
+          "r": "En la lista de dispositivos conectados del router, en la app del fabricante o en una etiqueta del propio aparato."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: qué hub conviene para una red estable",
+        "intro": "Reserva la dirección de cada hub y, si puedes, conéctalo por cable:",
+        "perfiles": [
+          {
+            "perfil": "Quiero un hub Zigbee por cable",
+            "texto": "Un hub con puerto de red RJ45.",
+            "producto": "aqara-hub-m2"
+          },
+          {
+            "perfil": "Quiero Zigbee, Thread y Matter con un solo cable",
+            "texto": "Un hub con PoE.",
+            "producto": "aqara-hub-m3"
+          },
+          {
+            "perfil": "Mi hub va por WiFi",
+            "texto": "Un hub que ejecute escenas en local, con su dirección reservada.",
+            "producto": "sonoff-zbbridge-p"
+          }
+        ],
+        "alternativa": "si tus aparatos WiFi se desconectan seguido, revisa también [por qué se cae el WiFi con dispositivos inteligentes](/articulos-editoriales/wifi-se-cae-dispositivos-inteligentes-canales-2-4-ghz)."
+      },
+      "fuentes": [
+        {
+          "texto": "Home Assistant: configuración de red (dirección asignada por el router, IP estática y reserva)",
+          "url": "https://www.home-assistant.io/docs/configuration/network/"
+        },
+        {
+          "texto": "TP-Link: cómo configurar la reserva de direcciones en un router TP-Link",
+          "url": "https://www.tp-link.com/us/support/faq/182/"
+        },
+        {
+          "texto": "Aqara: especificaciones del Hub M2 (puerto RJ45)",
+          "url": "https://www.aqara.com/en/product/hub-m2/specs/"
+        },
+        {
+          "texto": "Aqara: especificaciones del Hub M3 (PoE y WiFi de 5 GHz)",
+          "url": "https://www.aqara.com/en/product/hub-m3-specs/"
+        },
+        {
+          "texto": "Sonoff: Zigbee Bridge Pro (escenas locales sin WiFi)",
+          "url": "https://sonoff.tech/products/sonoff-zigbee-bridge-pro"
+        }
+      ]
     }
   ]
 }
