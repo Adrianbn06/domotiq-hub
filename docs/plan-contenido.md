@@ -30,7 +30,6 @@ Cómo leer la lista:
 - [ ] T042 Comparativa: Apple HomePod mini vs Echo Dot 5.ª gen. (requiere T041)
 - [ ] T044 Productos nuevos: Amazon Echo Show 8 y Google Nest Hub (2.ª gen.) (requiere T041)
 - [ ] T045 Comparativa: Echo Show 8 vs Nest Hub 2.ª gen. (requiere T044)
-- [ ] T048 Guía: instalar Home Assistant en una Raspberry Pi para principiantes
 - [ ] T049 Productos nuevos: 3 cámaras WiFi para interiores — TP-Link Tapo, Ezviz y Eufy (categoría nueva)
 - [ ] T050 Comparativa: cámaras WiFi para interiores — Tapo vs Ezviz vs Eufy (requiere T049)
 
@@ -113,6 +112,8 @@ Cómo leer la lista:
 - [ ] T119 Guía: el futuro de la domótica: la IA generativa en la casa
 
 ## Hechos
+
+- [x] (2026-12-23) T048 Guía: instalar Home Assistant en una Raspberry Pi para principiantes (hardware, Home Assistant Installer, primer arranque y qué conectar primero)
 
 - [x] (2026-12-23) T047 Guía: Apple Home (HomeKit) vs Home Assistant (central de Apple, cifrado de extremo a extremo, instalación de Home Assistant, Matter y Thread)
 
