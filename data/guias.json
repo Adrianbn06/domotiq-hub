@@ -8703,6 +8703,176 @@
           "url": "https://sonoff.tech/products/sonoff-zigbee-water-leak-sensor-snzb-05p"
         }
       ]
+    },
+    {
+      "slug": "celular-robado-controlas-tu-casa-que-hacer",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "Qué hacer si te roban el celular con el que controlas tu casa inteligente (2026)",
+      "tituloCorto": "Si te roban el celular con el que controlas tu casa",
+      "descripcion": "Pasos para bloquear el celular, cerrar las sesiones de tus apps de domótica y proteger la casa si te roban o pierdes el teléfono, en el orden correcto.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "El celular es el control remoto de tu casa: con él se encienden las luces, se ven las cámaras y, en algunos casos, se abren cerraduras. Si te lo roban, el ladrón podría tener acceso a todo eso si el teléfono no está bien protegido. Hay que actuar rápido, pero en orden.",
+        "En esta guía damos los pasos en el orden que recomiendan Apple y Google: bloquear el teléfono, cerrar sus sesiones y después revisar cada app de la casa. Al final, lo que conviene preparar hoy para que un robo no sea un problema."
+      ],
+      "secciones": [
+        {
+          "titulo": "Paso 1: bloquea el teléfono",
+          "bloques": [
+            {
+              "h3": "Si es un iPhone"
+            },
+            {
+              "p": "Apple recomienda poner el dispositivo en **Modo perdido** lo antes posible, desde iCloud.com/find o desde la app Encontrar en otro aparato Apple. Según Apple, eso lo bloquea con su código para evitar que el ladrón haga cambios en tu cuenta, y **no necesitas un código de verificación** para entrar a iCloud.com/find, aunque el teléfono robado sea tu dispositivo de confianza."
+            },
+            {
+              "h3": "Si es un Android"
+            },
+            {
+              "p": "Google explica que, si pierdes un dispositivo Android, puedes **encontrarlo, protegerlo o borrar sus datos** con la app Localizador (Encontrar mi dispositivo), que se activa sola si el teléfono tiene una cuenta de Google."
+            },
+            {
+              "aviso": "Apple advierte que **no elimines el iPhone de Encontrar**, ni siquiera después de borrarlo: hacerlo quita el Bloqueo de activación y facilita que lo revendan. Haz también la denuncia ante la policía de tu país."
+            }
+          ]
+        },
+        {
+          "titulo": "Paso 2: cierra las sesiones de tus cuentas",
+          "bloques": [
+            {
+              "p": "Bloquear el teléfono no siempre basta: conviene que tus cuentas dejen de confiar en él."
+            },
+            {
+              "lista": [
+                "**Cuenta de Google** (Google Home): según Google, en tu Cuenta de Google, en Seguridad y acceso, puedes ver los dispositivos con acceso y **salir** de los que perdiste o ya no son tuyos.",
+                "**App Tapo:** en Seguridad de inicio de sesión > Dispositivos de confianza, quita el teléfono robado. Según TP-Link, al quitarlo se cierra su sesión y necesitará un código para volver a entrar.",
+                "**Otras apps de la casa** (eWeLink, Smart Life, Aqara): cambia la contraseña desde otro equipo, para que la sesión del teléfono robado deje de valer.",
+                "**Correo electrónico:** cambia también su contraseña; es lo que se usa para recuperar todas las demás."
+              ]
+            },
+            {
+              "oferta": "tapo-p115",
+              "motivo": "Enchufe de la app Tapo, que permite quitar un dispositivo de confianza y cerrar su sesión a distancia, según TP-Link. Para países de 110–127 V."
+            }
+          ]
+        },
+        {
+          "titulo": "Paso 3: revisa la casa",
+          "bloques": [
+            {
+              "lista": [
+                "**Personas con acceso:** en Google Home, revisa quién tiene acceso y con qué nivel; quita lo que no reconozcas.",
+                "**Automatizaciones y horarios:** revisa que nadie haya cambiado algo, como el horario de una cerradura o de una cámara.",
+                "**Cerraduras y alarmas:** si tienes, cambia los códigos de acceso y revisa el historial.",
+                "**Ubicación y geocercas:** si tenías automatizaciones de «llegar a casa» con ese teléfono, desactívalas hasta tener otro."
+              ]
+            },
+            {
+              "nota": "Lo que funciona en local, como las escenas de un hub Zigbee, sigue funcionando aunque no tengas el celular: según Sonoff, las del ZBBridge-P se ejecutan en el propio hub, sin depender del WiFi ni de la app."
+            },
+            {
+              "oferta": "sonoff-zbbridge-p",
+              "motivo": "Hub Zigbee con escenas que se ejecutan en el propio hub: la casa sigue funcionando aunque te quedes sin celular."
+            }
+          ]
+        },
+        {
+          "titulo": "Lo que conviene preparar hoy",
+          "bloques": [
+            {
+              "lista": [
+                "**Bloqueo de pantalla** con código y, si tu teléfono lo tiene, huella o rostro.",
+                "**Encontrar mi iPhone o Localizador** activados: si no estaban activos antes del robo, no podrás bloquearlo ni borrarlo a distancia.",
+                "**Verificación en dos pasos** en las apps que la tienen. Te lo explicamos en [verificación en dos pasos en tus apps de domótica](/articulos-editoriales/verificacion-dos-pasos-2fa-apps-domotica).",
+                "**Un segundo administrador** de la casa (por ejemplo, tu pareja), que pueda entrar si tú te quedas sin teléfono.",
+                "**Botones físicos** para lo básico, como apagar todo, que no dependan del celular."
+              ]
+            },
+            {
+              "oferta": "sonoff-snzb-01p",
+              "motivo": "Botón Zigbee para lo básico (apagar todo, encender una escena) que sigue sirviendo aunque no tengas el celular."
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**Bloquear y borrar a distancia** es posible en iPhone y Android, si lo activaste antes.",
+        "**Cerrar las sesiones** de Google y Tapo se hace desde otro equipo.",
+        "**Lo local sigue funcionando** sin el celular.",
+        "**Un segundo administrador** evita quedarte fuera de tu propia casa."
+      ],
+      "desventajas": [
+        "**Si no activaste Encontrar o Localizador antes,** no podrás bloquearlo a distancia.",
+        "**Cada app se revisa por separado:** no hay un botón para cerrar todo a la vez.",
+        "**Las apps sin verificación en dos pasos** dependen solo de cambiar la contraseña."
+      ],
+      "faq": [
+        {
+          "p": "¿Qué hago primero si me roban el celular?",
+          "r": "Bloquéalo: en iPhone, con el Modo perdido desde iCloud.com/find; en Android, con la app Localizador. Después cierra las sesiones de tus cuentas desde otro equipo."
+        },
+        {
+          "p": "¿Debo eliminar el iPhone robado de mi cuenta?",
+          "r": "No: Apple advierte que eliminarlo de Encontrar quita el Bloqueo de activación y facilita que lo revendan."
+        },
+        {
+          "p": "¿Cómo cierro la sesión de la app Tapo en el celular robado?",
+          "r": "Desde otro equipo, en Seguridad de inicio de sesión > Dispositivos de confianza, quítalo. Según TP-Link, se cierra su sesión."
+        },
+        {
+          "p": "¿Mi casa sigue funcionando sin el celular?",
+          "r": "Lo que corre en local sí, como las escenas de un hub Zigbee. Lo que depende de la app o de la nube, hasta que tengas otro teléfono, no."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: prepárate antes de que pase",
+        "intro": "Lo que más ayuda es lo que configuras hoy:",
+        "perfiles": [
+          {
+            "perfil": "Uso la app Tapo",
+            "texto": "Activa la verificación en dos pasos y revisa los dispositivos de confianza.",
+            "producto": "tapo-p115"
+          },
+          {
+            "perfil": "Quiero que la casa siga funcionando sin el celular",
+            "texto": "Un hub con escenas locales.",
+            "producto": "sonoff-zbbridge-p"
+          },
+          {
+            "perfil": "Quiero controlar lo básico sin teléfono",
+            "texto": "Un botón inalámbrico para las escenas principales.",
+            "producto": "sonoff-snzb-01p"
+          }
+        ],
+        "alternativa": "si compartes la casa con otras personas, lee [cómo compartir el control sin dar acceso total](/articulos-editoriales/compartir-control-casa-visitas-sin-acceso-total)."
+      },
+      "fuentes": [
+        {
+          "texto": "Apple: si te roban el iPhone o iPad (Modo perdido, no eliminar de Encontrar)",
+          "url": "https://support.apple.com/es-lamr/120837"
+        },
+        {
+          "texto": "Google: cómo borrar, encontrar o proteger un dispositivo Android perdido",
+          "url": "https://support.google.com/accounts/answer/6160491?hl=es-419"
+        },
+        {
+          "texto": "Google: ver los dispositivos con acceso a tu cuenta y salir de los perdidos",
+          "url": "https://support.google.com/accounts/answer/3067630?hl=es-419"
+        },
+        {
+          "texto": "TP-Link Latinoamérica: verificación en dos pasos y dispositivos de confianza en Tapo",
+          "url": "https://www.tp-link.com/latam/support/faq/3395/"
+        },
+        {
+          "texto": "Google Nest: administrar personas y permisos en Google Home",
+          "url": "https://support.google.com/googlenest/answer/9155535?hl=es-419"
+        },
+        {
+          "texto": "Sonoff: Zigbee Bridge Pro (escenas locales)",
+          "url": "https://sonoff.tech/products/sonoff-zigbee-bridge-pro"
+        }
+      ]
     }
   ]
 }
