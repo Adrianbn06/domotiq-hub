@@ -7922,6 +7922,201 @@
           "url": "https://www.aqara.com/en/product/hub-m2/specs/"
         }
       ]
+    },
+    {
+      "slug": "que-es-mqtt-iot-local",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "Qué es MQTT y por qué es clave para una casa inteligente en local (2026)",
+      "tituloCorto": "Qué es MQTT y por qué importa en tu casa inteligente",
+      "descripcion": "Qué es MQTT, cómo funciona el broker y los temas, por qué es tan usado en domótica local y cómo empezar con Home Assistant y Zigbee2MQTT.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "Cuando se habla de domótica sin nube aparece siempre una sigla: **MQTT**. Es el idioma que usan muchos dispositivos y programas para mandarse mensajes dentro de tu casa, sin pasar por los servidores de una marca. Home Assistant lo soporta, Shelly lo incluye en sus relés y hay un programa entero, Zigbee2MQTT, construido alrededor de él.",
+        "En esta guía explicamos qué es MQTT, cómo funciona por debajo (broker, temas, publicar y suscribirse), por qué es tan útil para una casa que funcione en local y cómo empezar a usarlo, con datos de mqtt.org, Home Assistant y Zigbee2MQTT."
+      ],
+      "secciones": [
+        {
+          "titulo": "Qué es MQTT",
+          "bloques": [
+            {
+              "p": "Según mqtt.org, MQTT es un **protocolo de mensajería estándar de OASIS** para el internet de las cosas, diseñado como un transporte de mensajes de publicación y suscripción **muy liviano**, ideal para conectar dispositivos con poco código y poco ancho de banda. Sus clientes son tan pequeños que funcionan en microcontroladores, y sus mensajes llevan encabezados muy cortos."
+            },
+            {
+              "h3": "Cómo funciona: broker, temas y mensajes"
+            },
+            {
+              "p": "En MQTT nadie habla directamente con nadie. Todos los mensajes pasan por un programa central, el **broker**:"
+            },
+            {
+              "lista": [
+                "**Publicar:** un sensor manda un mensaje a un **tema**, por ejemplo «casa/sala/temperatura», con el valor «24,5».",
+                "**Suscribirse:** quien quiera ese dato (Home Assistant, otro programa) se suscribe a ese tema y el broker se lo entrega.",
+                "**Órdenes:** al revés funciona igual: Home Assistant publica «encender» en el tema del relé, y el relé, suscrito, lo ejecuta."
+              ]
+            },
+            {
+              "p": "Como el broker puede estar dentro de tu casa (en una Raspberry Pi, por ejemplo), los mensajes **no necesitan salir a internet**. Según mqtt.org, además, permite cifrar los mensajes con TLS y autenticar a los clientes."
+            }
+          ]
+        },
+        {
+          "titulo": "Por qué es tan usado en domótica local",
+          "bloques": [
+            {
+              "tabla": {
+                "columnas": [
+                  "Ventaja",
+                  "Qué significa en tu casa"
+                ],
+                "filas": [
+                  [
+                    "Liviano",
+                    "Funciona en aparatos pequeños y en redes WiFi cargadas"
+                  ],
+                  [
+                    "Local",
+                    "Con el broker en casa, todo sigue funcionando sin internet"
+                  ],
+                  [
+                    "Abierto",
+                    "Es un estándar: no depende de una sola marca"
+                  ],
+                  [
+                    "Muchos a muchos",
+                    "Un mismo dato lo pueden leer varios programas a la vez"
+                  ]
+                ]
+              }
+            },
+            {
+              "p": "Dos ejemplos concretos del catálogo:"
+            },
+            {
+              "lista": [
+                "**Shelly:** según Shelly, el Shelly 1 Gen4 admite scripts, HTTPS, MQTTS (MQTT con cifrado) y web sockets. Puedes manejarlo por MQTT sin usar la nube de la marca.",
+                "**Zigbee2MQTT:** un programa que se presenta como un puente de Zigbee a MQTT para «librarte de los puentes Zigbee propietarios». Toma los mensajes de tus sensores Zigbee (con un coordinador USB) y los publica en MQTT."
+              ]
+            },
+            {
+              "oferta": "shelly-1-gen4",
+              "motivo": "Relé con MQTTS, scripts y control local según Shelly: se integra por MQTT sin pasar por su nube. La instalación eléctrica la debe hacer un electricista."
+            }
+          ]
+        },
+        {
+          "titulo": "Cómo empezar",
+          "bloques": [
+            {
+              "h3": "1. El broker"
+            },
+            {
+              "p": "Home Assistant indica que el primer paso para usar MQTT es elegir un broker, y que lo más fácil es instalar su app oficial **Mosquitto Broker**, que puede configurarse sola al agregar la integración MQTT. Zigbee2MQTT también recomienda Mosquitto."
+            },
+            {
+              "h3": "2. Un coordinador Zigbee y Zigbee2MQTT"
+            },
+            {
+              "p": "Para sensores Zigbee, Zigbee2MQTT necesita un coordinador USB. Su guía recomienda usar un **cable USB de extensión** para mejorar el alcance y la estabilidad, el mismo consejo que da Sonoff para su ZBDongle-E."
+            },
+            {
+              "oferta": "sonoff-zbdongle-e",
+              "motivo": "Coordinador Zigbee USB compatible con Zigbee2MQTT y con ZHA de Home Assistant. Sonoff recomienda usarlo con un cable USB de extensión."
+            },
+            {
+              "h3": "3. Tus primeros dispositivos"
+            },
+            {
+              "p": "Empieza con un sensor sencillo, como uno de temperatura y humedad, y mira cómo aparecen sus mensajes. Después suma relés y enchufes."
+            },
+            {
+              "oferta": "sonoff-snzb-02p",
+              "motivo": "Sensor de temperatura y humedad Zigbee que funciona sin nube con ZHA o Zigbee2MQTT: un buen primer dispositivo para ver mensajes MQTT."
+            },
+            {
+              "aviso": "Protege el broker con usuario y contraseña, y no lo expongas a internet sin cifrado. Home Assistant genera y guarda en secreto las credenciales cuando usas su Mosquitto oficial: si lo reinstalas, guarda antes una copia."
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**Liviano y abierto:** un estándar de OASIS, no de una marca.",
+        "**Funciona en local** con el broker dentro de tu casa.",
+        "**Lo soportan** Home Assistant, Zigbee2MQTT y relés como Shelly.",
+        "**Permite cifrado** con TLS y autenticación, según mqtt.org."
+      ],
+      "desventajas": [
+        "**Hay que instalar un broker** y mantenerlo.",
+        "**Es más técnico** que una app de marca: temas, mensajes y configuración.",
+        "**No todos los aparatos hablan MQTT:** muchos baratos solo usan la nube de su marca.",
+        "**Un broker mal protegido** es un riesgo: siempre con contraseña."
+      ],
+      "faq": [
+        {
+          "p": "¿Qué es MQTT en domótica?",
+          "r": "Un protocolo de mensajería liviano y estándar, de publicación y suscripción, que usan muchos dispositivos y programas para comunicarse en local a través de un broker."
+        },
+        {
+          "p": "¿Qué es un broker MQTT?",
+          "r": "El programa central por el que pasan todos los mensajes. Para Home Assistant, lo más fácil es su app oficial Mosquitto Broker."
+        },
+        {
+          "p": "¿Para qué sirve Zigbee2MQTT?",
+          "r": "Para usar sensores y dispositivos Zigbee sin los puentes de cada marca: con un coordinador USB, publica sus datos en MQTT."
+        },
+        {
+          "p": "¿MQTT funciona sin internet?",
+          "r": "Sí, si el broker está dentro de tu casa: los mensajes no necesitan salir a internet."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: con qué empezar a usar MQTT",
+        "intro": "Un broker en casa, un coordinador Zigbee y un par de dispositivos alcanzan para empezar:",
+        "perfiles": [
+          {
+            "perfil": "Quiero sensores Zigbee por MQTT",
+            "texto": "Un coordinador USB para Zigbee2MQTT.",
+            "producto": "sonoff-zbdongle-e"
+          },
+          {
+            "perfil": "Quiero mi primer sensor",
+            "texto": "Un sensor de temperatura y humedad Zigbee.",
+            "producto": "sonoff-snzb-02p"
+          },
+          {
+            "perfil": "Quiero un relé que hable MQTT",
+            "texto": "Un relé con MQTTS y control local, instalado por un electricista.",
+            "producto": "shelly-1-gen4"
+          }
+        ],
+        "alternativa": "si todavía no tienes dónde correr el broker, mira cómo [instalar Home Assistant en una Raspberry Pi](/articulos-editoriales/instalar-home-assistant-raspberry-pi-principiantes)."
+      },
+      "fuentes": [
+        {
+          "texto": "mqtt.org: MQTT, el estándar de mensajería para IoT (OASIS, publicación y suscripción, TLS)",
+          "url": "https://mqtt.org/"
+        },
+        {
+          "texto": "Home Assistant: integración MQTT y broker Mosquitto",
+          "url": "https://www.home-assistant.io/integrations/mqtt/"
+        },
+        {
+          "texto": "Zigbee2MQTT: puente de Zigbee a MQTT",
+          "url": "https://www.zigbee2mqtt.io/"
+        },
+        {
+          "texto": "Zigbee2MQTT: primeros pasos (broker Mosquitto y cable USB de extensión)",
+          "url": "https://www.zigbee2mqtt.io/guide/getting-started/"
+        },
+        {
+          "texto": "Shelly: Shelly 1 Gen4 (MQTTS, scripts y control local)",
+          "url": "https://www.shelly.com/es/products/shelly-1-gen4"
+        },
+        {
+          "texto": "Sonoff: ZBDongle-E",
+          "url": "https://sonoff.tech/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-e"
+        }
+      ]
     }
   ]
 }

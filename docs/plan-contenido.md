@@ -42,7 +42,6 @@ Cómo leer la lista:
 - [ ] T061 Guía: sincronizar tiras LED con la pantalla del TV (efecto Ambilight)
 - [ ] T062 Guía: cómo automatizar cortinas o persianas paso a paso
 - [ ] T063 Guía: qué es IFTTT y alternativas para automatizar tu casa
-- [ ] T064 Guía: qué es MQTT y por qué es el rey del IoT local
 - [ ] T067 Productos nuevos: 3 cerraduras inteligentes que se consigan en Latinoamérica (huella, clave o app) (categoría nueva)
 - [ ] T068 Comparativa: cerraduras inteligentes con huella, clave o app (requiere T067)
 - [ ] T069 Guía: ¿son seguras las cerraduras inteligentes con huella?
@@ -104,6 +103,8 @@ Cómo leer la lista:
 - [ ] T119 Guía: el futuro de la domótica: la IA generativa en la casa
 
 ## Hechos
+
+- [x] (2026-12-23) T064 Guía: qué es MQTT (broker, temas, publicar y suscribirse; Mosquitto, Zigbee2MQTT y relés Shelly)
 
 - [x] (2026-12-23) T065 y T066, en una sola guía: automatizaciones con condiciones y lógica Y, O y NO (disparador, condición y acción; evitar luces de día con sol o sensor de luz)
 
