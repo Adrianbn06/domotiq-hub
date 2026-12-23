@@ -9067,6 +9067,229 @@
           "url": "https://platiica.economia.gob.mx/normalizacion/nom-003-scfi-2014/"
         }
       ]
+    },
+    {
+      "slug": "alarma-inteligente-diy-vs-empresa-monitoreo",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "Alarma inteligente hecha por ti vs empresa de monitoreo: qué conviene (2026)",
+      "tituloCorto": "Alarma hecha por ti vs empresa de monitoreo",
+      "descripcion": "Qué puede hacer una alarma armada con sensores y un hub, qué no puede, y cuándo conviene pagar una empresa de monitoreo que responda por ti.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "Con unos sensores de puerta, un sensor de movimiento y un hub puedes armar una alarma que te avise en el celular y haga sonar una sirena. Cuesta una fracción de lo que cobra una empresa de monitoreo y no tiene mensualidad. Pero no es lo mismo: la diferencia está en **quién responde** cuando suena.",
+        "En esta guía explicamos cómo funciona por debajo una alarma hecha por ti (sensores, hub, modos y escenas locales), qué la hace fiable, qué límites tiene y cuándo conviene una empresa de monitoreo, con datos de Sonoff y Amazon."
+      ],
+      "secciones": [
+        {
+          "titulo": "Cómo funciona una alarma hecha por ti",
+          "bloques": [
+            {
+              "tabla": {
+                "columnas": [
+                  "Parte",
+                  "Qué hace",
+                  "Ejemplo del catálogo"
+                ],
+                "filas": [
+                  [
+                    "Sensores de apertura",
+                    "Detectan si se abre una puerta o ventana",
+                    "Sonoff SNZB-04P"
+                  ],
+                  [
+                    "Sensores de movimiento",
+                    "Detectan a alguien dentro de la casa",
+                    "Sonoff SNZB-03P"
+                  ],
+                  [
+                    "Hub",
+                    "Recibe los avisos, activa la sirena y manda notificaciones",
+                    "Sonoff ZBBridge-P"
+                  ],
+                  [
+                    "Avisos",
+                    "Notificación en el celular y sirena en la casa",
+                    "App del hub"
+                  ]
+                ]
+              }
+            },
+            {
+              "p": "El hub es el centro. Según Sonoff, el ZBBridge-P permite crear **modos de seguridad** como En casa, Fuera y Noche, y funciona como **central de alarma local**. Además, sus horarios y escenas entre dispositivos Zigbee se ejecutan en el propio hub, **aunque se caiga internet**."
+            },
+            {
+              "oferta": "sonoff-zbbridge-p",
+              "motivo": "Hub Zigbee con modos de seguridad (En casa, Fuera y Noche) que hace de central de alarma local y ejecuta escenas sin internet, según Sonoff."
+            }
+          ]
+        },
+        {
+          "titulo": "Qué la hace fiable",
+          "bloques": [
+            {
+              "h3": "Sensores con antisabotaje"
+            },
+            {
+              "p": "Un ladrón podría despegar un sensor de puerta junto con su imán para que no detecte nada. El Sonoff SNZB-04P tiene un **botón antisabotaje**: según Sonoff, detecta que lo quitaron y puede hacer sonar la sirena del gateway y mandar una notificación."
+            },
+            {
+              "oferta": "sonoff-snzb-04p",
+              "motivo": "Sensor de apertura Zigbee con botón antisabotaje: si lo despegan, puede hacer sonar la sirena y avisarte, según Sonoff."
+            },
+            {
+              "h3": "Que funcione sin internet"
+            },
+            {
+              "p": "Lo primero que puede fallar en un robo es el internet o la luz. Por eso conviene que la sirena dependa de una **escena local** en el hub, no de la nube. La notificación al celular sí necesita internet: si se corta, solo queda la sirena."
+            },
+            {
+              "h3": "Sensores bien ubicados"
+            },
+            {
+              "p": "Un sensor de movimiento infrarrojo como el SNZB-03P detecta hasta 6 metros con un ángulo de 110° y responde en unos 5 segundos, según Sonoff. Ponlo en un pasillo o en la entrada, donde alguien tenga que pasar, y lejos del sol directo y de fuentes de calor."
+            },
+            {
+              "oferta": "sonoff-snzb-03p",
+              "motivo": "Sensor de movimiento Zigbee para pasillos y entradas: 6 metros de alcance, 110° y respuesta en unos 5 segundos, según Sonoff."
+            },
+            {
+              "nota": "Algunos parlantes también ayudan. Amazon indica que los Echo compatibles pueden configurarse para detectar sonidos como alarmas de humo, de monóxido de carbono y vidrios rotos."
+            }
+          ]
+        },
+        {
+          "titulo": "Hecha por ti o con empresa: la comparación",
+          "bloques": [
+            {
+              "tabla": {
+                "columnas": [
+                  "",
+                  "Alarma hecha por ti",
+                  "Empresa de monitoreo"
+                ],
+                "filas": [
+                  [
+                    "Quién responde",
+                    "Tú, cuando ves la notificación",
+                    "Una central que verifica y llama o envía ayuda"
+                  ],
+                  [
+                    "Costo",
+                    "Solo los aparatos",
+                    "Instalación y una mensualidad"
+                  ],
+                  [
+                    "Si no ves el celular",
+                    "Nadie se entera, salvo por la sirena",
+                    "La central sigue el protocolo"
+                  ],
+                  [
+                    "Si se corta internet",
+                    "Suena la sirena local; no llegan avisos",
+                    "Depende del equipo: algunos usan otra vía de comunicación"
+                  ],
+                  [
+                    "Flexibilidad",
+                    "Total: la amplías cuando quieras",
+                    "Limitada a lo que ofrece la empresa"
+                  ]
+                ]
+              }
+            },
+            {
+              "aviso": "Una alarma hecha por ti **no reemplaza** a un servicio de monitoreo ni a la policía: avisa, pero alguien tiene que ver el aviso y actuar. Si vives solo, viajas seguido o tu zona tiene mucho riesgo, considera una empresa de monitoreo, o combina las dos cosas."
+            }
+          ]
+        },
+        {
+          "titulo": "Cómo empezar",
+          "bloques": [
+            {
+              "lista": [
+                "**Empieza por la puerta principal** con un sensor de apertura y la sirena del hub.",
+                "**Suma un sensor de movimiento** en el pasillo o la entrada.",
+                "**Configura los modos:** Fuera (todo activo), Noche (solo puertas y ventanas) y En casa (apagado).",
+                "**Comparte los avisos** con alguien de confianza, para que no dependa solo de tu celular.",
+                "**Prueba todo cada mes** y cambia las pilas antes de que se agoten."
+              ]
+            },
+            {
+              "p": "Si te vas de viaje, súmale una [simulación de presencia](/articulos-editoriales/simulacion-presencia-casa-habitada-vacaciones) para que la casa parezca habitada."
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**Barata y sin mensualidad:** solo pagas los aparatos.",
+        "**Modos de seguridad y sirena local** con un hub como el ZBBridge-P.",
+        "**Antisabotaje** en sensores como el SNZB-04P.",
+        "**La amplías cuando quieras** con más sensores."
+      ],
+      "desventajas": [
+        "**Nadie responde por ti:** si no ves el aviso, solo queda la sirena.",
+        "**Las notificaciones dependen de internet.**",
+        "**Hay que mantenerla:** pilas, pruebas y actualizaciones.",
+        "**Sin verificación profesional** de las alarmas."
+      ],
+      "faq": [
+        {
+          "p": "¿Puedo armar una alarma con sensores inteligentes?",
+          "r": "Sí: sensores de puerta y de movimiento, un hub con sirena y modos de seguridad, y avisos en el celular. El Sonoff ZBBridge-P, por ejemplo, tiene modos En casa, Fuera y Noche."
+        },
+        {
+          "p": "¿La alarma funciona si se corta internet?",
+          "r": "La sirena sí, si depende de una escena local en el hub. Las notificaciones al celular no llegan sin internet."
+        },
+        {
+          "p": "¿Qué pasa si un ladrón despega el sensor de la puerta?",
+          "r": "Con un sensor con antisabotaje, como el SNZB-04P, el hub detecta que lo quitaron y puede hacer sonar la sirena y avisarte, según Sonoff."
+        },
+        {
+          "p": "¿Conviene una empresa de monitoreo?",
+          "r": "Si necesitas que alguien verifique y responda aunque no veas el celular, sí. Una alarma hecha por ti avisa, pero no responde por ti."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: una alarma básica hecha por ti",
+        "intro": "Con tres aparatos tienes una alarma que avisa y hace ruido:",
+        "perfiles": [
+          {
+            "perfil": "Necesito el centro de la alarma",
+            "texto": "Un hub con modos de seguridad y sirena local.",
+            "producto": "sonoff-zbbridge-p"
+          },
+          {
+            "perfil": "Quiero vigilar puertas y ventanas",
+            "texto": "Sensores de apertura con antisabotaje.",
+            "producto": "sonoff-snzb-04p"
+          },
+          {
+            "perfil": "Quiero detectar a alguien dentro",
+            "texto": "Un sensor de movimiento en el pasillo o la entrada.",
+            "producto": "sonoff-snzb-03p"
+          }
+        ],
+        "alternativa": "si te preocupa la privacidad de las cámaras, mira antes cómo [aislar tus dispositivos en una red aparte](/articulos-editoriales/red-invitados-vlan-aislar-dispositivos-iot)."
+      },
+      "fuentes": [
+        {
+          "texto": "Sonoff: Zigbee Bridge Pro (modos de seguridad, central de alarma local y escenas sin internet)",
+          "url": "https://sonoff.tech/products/sonoff-zigbee-bridge-pro"
+        },
+        {
+          "texto": "Sonoff: SNZB-04P (antisabotaje)",
+          "url": "https://sonoff.tech/products/sonoff-zigbee-door-window-sensor-snzb-04p"
+        },
+        {
+          "texto": "Sonoff: SNZB-03P (alcance, ángulo y respuesta)",
+          "url": "https://sonoff.tech/products/sonoff-zigbee-motion-sensor-snzb-03p"
+        },
+        {
+          "texto": "Amazon: Alexa, los dispositivos Echo y tu privacidad (detección de sonidos)",
+          "url": "https://digprjsurvey.amazon.com/csad/help/node/GVP69FUJ48X9DK8V"
+        }
+      ]
     }
   ]
 }
