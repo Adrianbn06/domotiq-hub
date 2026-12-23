@@ -330,7 +330,7 @@
       "titulo": "Sonoff S31 vs Tapo P115 vs Kasa EP25: ¿qué enchufe con medición de consumo comprar?",
       "tituloCorto": "Sonoff S31 vs Tapo P115 vs Kasa EP25",
       "descripcion": "Comparamos tres enchufes WiFi que miden el consumo: Sonoff S31, TP-Link Tapo P115 y Kasa EP25. Voltaje, carga, apps, Apple Home y qué país los necesita.",
-      "actualizado": "2026-10-05",
+      "actualizado": "2026-12-22",
       "productos": [
         "sonoff-s31",
         "tapo-p115",
@@ -338,7 +338,8 @@
       ],
       "intro": [
         "Un enchufe inteligente con medición de consumo te dice cuántos vatios gasta lo que conectas: el refrigerador viejo, el calentador, el cargador que nunca desenchufas. Con ese dato puedes decidir qué aparato cambiar o apagar, en lugar de adivinar por qué sube el recibo de la luz.",
-        "Tres modelos baratos y muy buscados son el Sonoff S31, el TP-Link Tapo P115 y el TP-Link Kasa EP25. Los tres son WiFi de 2,4 GHz, no necesitan hub y miden consumo, pero cambian en las apps, en la compatibilidad con Apple Home y, sobre todo, en el voltaje de cada versión. Te contamos las diferencias y también los contras."
+        "Tres modelos baratos y muy buscados son el Sonoff S31, el TP-Link Tapo P115 y el TP-Link Kasa EP25. Los tres son WiFi de 2,4 GHz, no necesitan hub y miden consumo, pero cambian en las apps, en la compatibilidad con Apple Home y, sobre todo, en el voltaje de cada versión. Te contamos las diferencias y también los contras.",
+        "Un detalle de nombres: el 18 de diciembre de 2026, TP-Link Systems Inc. (la empresa de Estados Unidos) anunció que cambió su nombre corporativo a Arqorem Inc. Según el comunicado, TP-Link sigue siendo la marca que ve el cliente y las marcas Tapo, Omada y Aginet se mantienen, así que los productos y el soporte de esta comparativa no cambian."
       ],
       "secciones": [
         {
@@ -716,7 +717,7 @@
       "titulo": "Shelly 1 Gen4 vs Sonoff MINIR4: ¿qué relé con neutro te conviene?",
       "tituloCorto": "Shelly 1 Gen4 vs Sonoff MINIR4: relés con neutro",
       "descripcion": "Shelly 1 Gen4 o Sonoff MINIR4: carga, voltaje, Matter, Zigbee, control local y tamaño. Cuál elegir si tu caja de interruptor tiene neutro.",
-      "actualizado": "2026-11-11",
+      "actualizado": "2026-12-22",
       "productos": [
         "shelly-1-gen4",
         "sonoff-minir4"
@@ -761,7 +762,8 @@
           "titulo": "Contras que debes conocer",
           "parrafos": [
             "El MINIR4 no tiene Matter, Zigbee ni Apple Home en este modelo, y su control web en eWeLink es de pago, según la reseña de CNX Software. El Shelly 1 Gen4 suele costar más y su configuración tiene más opciones, lo que puede abrumar a un principiante.",
-            "Ambos usan WiFi de 2,4 GHz, así que si tienes muchos dispositivos WiFi en un router básico, revisa la guía de [WiFi que se cae](/articulos-editoriales/enchufe-foco-inteligente-no-conecta-wifi). Los precios varían por país, tienda e impuestos; en el catálogo el MINIR4 está en el rango más bajo (menos de 15 USD, orientativo) y el Shelly en el medio (15–40 USD, orientativo)."
+            "Ambos usan WiFi de 2,4 GHz, así que si tienes muchos dispositivos WiFi en un router básico, revisa la guía de [WiFi que se cae](/articulos-editoriales/enchufe-foco-inteligente-no-conecta-wifi). Los precios varían por país, tienda e impuestos; en el catálogo el MINIR4 está en el rango más bajo (menos de 15 USD, orientativo) y el Shelly en el medio (15–40 USD, orientativo).",
+            "Una novedad del fabricante: Schneider Electric publicó el 8 de diciembre de 2026 una oferta pública para comprar Shelly Group y, el 17 de diciembre, informó que ya tiene cerca del 27,6 % de los derechos de voto. La oferta sigue abierta y todavía no se ha completado, así que hoy no hay cambios en los productos ni en el soporte; conviene seguir la noticia antes de comprar si piensas en actualizaciones a largo plazo."
           ]
         }
       ],
