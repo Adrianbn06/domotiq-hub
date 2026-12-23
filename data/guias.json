@@ -5741,6 +5741,222 @@
           "url": "https://sonoff.tech/products/sonoff-mini-extreme-wi-fi-smart-switch-minir4"
         }
       ]
+    },
+    {
+      "slug": "hacer-inteligente-televisor-viejo",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "Cómo hacer inteligente un televisor viejo: voz, apps y apagado automático (2026)",
+      "tituloCorto": "Cómo hacer inteligente un televisor viejo",
+      "descripcion": "Tres formas de darle funciones inteligentes a un televisor viejo: un dispositivo de streaming con HDMI-CEC, un control infrarrojo WiFi y un enchufe.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "Un televisor de hace unos años puede tener muy buena imagen y, aun así, no tener apps, ni control por voz, ni forma de apagarlo desde el celular. No hace falta cambiarlo: con uno o dos aparatos baratos puedes **ver apps de streaming, encenderlo y apagarlo con la voz y programar que se apague solo**.",
+        "En esta guía explicamos las tres formas de hacerlo y cómo funciona cada una por debajo (HDMI-CEC, infrarrojo y corte de corriente), qué necesita tu televisor para cada una y qué limitaciones tienen, con datos de las páginas de ayuda de Google, Amazon y SwitchBot."
+      ],
+      "secciones": [
+        {
+          "titulo": "Opción 1: un dispositivo de streaming con HDMI-CEC",
+          "bloques": [
+            {
+              "p": "Un dispositivo de streaming (un Chromecast, un Google TV Streamer o un Fire TV Stick) se conecta a un puerto **HDMI** y le agrega al televisor las apps que no tiene. Lo interesante para la domótica es el **HDMI-CEC**: un estándar que permite que los aparatos conectados por HDMI se controlen entre sí."
+            },
+            {
+              "p": "Según Google, si transmites contenido a un televisor compatible con CEC que está en otra entrada, el televisor **cambia solo al puerto HDMI** del dispositivo, y algunos televisores **se encienden** aunque estén apagados. Con un parlante o una pantalla inteligente de Google vinculados, también puedes encender y apagar el televisor con la voz, siempre que tenga HDMI-CEC y esté activado (Google aclara que la función puede no estar disponible en todas las regiones)."
+            },
+            {
+              "h3": "Cómo se llama el CEC en tu televisor"
+            },
+            {
+              "p": "Casi nunca aparece como «CEC». Google lista los nombres que usan los fabricantes, por ejemplo:"
+            },
+            {
+              "tabla": {
+                "columnas": [
+                  "Marca",
+                  "Nombre del CEC"
+                ],
+                "filas": [
+                  [
+                    "Samsung",
+                    "Anynet+"
+                  ],
+                  [
+                    "LG",
+                    "SimpLink"
+                  ],
+                  [
+                    "Sony",
+                    "BRAVIA Link o BRAVIA Sync"
+                  ],
+                  [
+                    "Panasonic",
+                    "VIERA Link"
+                  ],
+                  [
+                    "Sharp",
+                    "Aquos Link"
+                  ],
+                  [
+                    "Toshiba",
+                    "CE-Link o Regza Link"
+                  ]
+                ]
+              }
+            },
+            {
+              "nota": "El CEC suele venir **desactivado**. Búscalo en el menú de configuración del televisor (casi siempre en «Sistema» o «Entradas») y actívalo. Amazon recomienda lo mismo para manejar el encendido con Alexa desde un Fire TV."
+            },
+            {
+              "aviso": "Google indica que el dispositivo de streaming **debe ir enchufado a un tomacorriente**, no al puerto USB del televisor: si va al USB, se apaga con el televisor y no puede encenderlo."
+            }
+          ]
+        },
+        {
+          "titulo": "Opción 2: un control infrarrojo WiFi",
+          "bloques": [
+            {
+              "p": "Si tu televisor no tiene HDMI-CEC, o si quieres manejar también el decodificador o el aire acondicionado, la solución es un **control infrarrojo WiFi**. Copia las señales de tu control remoto de siempre y las envía cuando se lo pides desde la app o por voz. El SwitchBot Hub Mini, por ejemplo, aprende un control remoto en unos 5 segundos y funciona con WiFi de 2,4 GHz, según SwitchBot."
+            },
+            {
+              "p": "Funciona con casi cualquier televisor que tenga control remoto infrarrojo, incluso muy viejos. Su límite es físico: el infrarrojo **necesita línea de vista**, así que el control tiene que estar en la misma habitación y apuntando al equipo. Tampoco sabe si el televisor quedó prendido o apagado: solo manda la orden."
+            },
+            {
+              "oferta": "switchbot-hub-mini",
+              "motivo": "Control infrarrojo WiFi que aprende tu control remoto en unos 5 segundos: encender, apagar y cambiar de canal desde el celular o por voz. Se alimenta por USB, así que sirve en cualquier país."
+            },
+            {
+              "oferta": "broadlink-rm4-mini",
+              "motivo": "Otro control infrarrojo WiFi, el mejor integrado con Home Assistant de los que tenemos en el catálogo. Solo infrarrojo y necesita ver el equipo."
+            }
+          ]
+        },
+        {
+          "titulo": "Opción 3: un enchufe inteligente para cortar la espera",
+          "bloques": [
+            {
+              "p": "Un enchufe inteligente no hace inteligente al televisor, pero sirve para **cortar el consumo en espera** del televisor y del decodificador cuando nadie los usa, por ejemplo de noche. Antes de comprarlo, mide cuánto gastan apagados: si son pocos vatios, el propio enchufe puede gastar más de lo que ahorra. Hicimos las cuentas en [cuánto se ahorra de verdad con domótica](/articulos-editoriales/bajar-factura-luz-automatizacion-cuanto-se-ahorra)."
+            },
+            {
+              "lista": [
+                "**Corta solo cuando el televisor esté apagado** con su control: cortar la corriente con el equipo encendido no es la forma normal de apagarlo.",
+                "**Algunos decodificadores tardan en arrancar** o se actualizan de noche; si lo cortas, puede demorar en volver a funcionar.",
+                "**Respeta el voltaje y la clavija** de tu país al elegir el enchufe."
+              ]
+            },
+            {
+              "oferta": "tapo-p115",
+              "motivo": "Para países de 110–127 V: mide cuánto gastan el televisor y el decodificador en espera y los apaga con un horario. En países de 220 V, su equivalente es el [Tapo P110](/productos/tapo-p110)."
+            }
+          ]
+        },
+        {
+          "titulo": "Qué opción conviene según tu televisor",
+          "bloques": [
+            {
+              "tabla": {
+                "columnas": [
+                  "Tu televisor",
+                  "Mejor opción",
+                  "Por qué"
+                ],
+                "filas": [
+                  [
+                    "Tiene HDMI y CEC",
+                    "Dispositivo de streaming",
+                    "Te da apps y se enciende o cambia de entrada solo"
+                  ],
+                  [
+                    "Tiene HDMI pero no CEC",
+                    "Streaming + control infrarrojo",
+                    "El streaming pone las apps; el infrarrojo, el encendido por voz"
+                  ],
+                  [
+                    "No tiene HDMI",
+                    "Control infrarrojo",
+                    "Funciona con cualquier control remoto infrarrojo"
+                  ],
+                  [
+                    "Solo quieres que se apague de noche",
+                    "Enchufe inteligente",
+                    "Corta la espera con un horario"
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**Más barato que un televisor nuevo:** un dispositivo de streaming o un control infrarrojo cuestan mucho menos.",
+        "**Control por voz** con Alexa o Google, y apps de streaming en un televisor que no las tenía.",
+        "**Sin obras ni cables nuevos:** todo se conecta por HDMI, USB o al tomacorriente.",
+        "**El control infrarrojo sirve para otros equipos** de la misma habitación, como el aire acondicionado."
+      ],
+      "desventajas": [
+        "**El CEC no funciona igual en todas las marcas** y suele venir desactivado.",
+        "**El infrarrojo necesita línea de vista** y no sabe si el televisor quedó encendido.",
+        "**Cortar la corriente con un enchufe** no sirve para encenderlo, solo para cortar la espera.",
+        "**El encendido por voz con Google** puede no estar disponible en todas las regiones, según Google."
+      ],
+      "faq": [
+        {
+          "p": "¿Puedo encender un televisor viejo con Alexa o Google?",
+          "r": "Sí, de dos formas: con un dispositivo de streaming si el televisor tiene HDMI-CEC activado, o con un control infrarrojo WiFi, que funciona con casi cualquier televisor con control remoto."
+        },
+        {
+          "p": "¿Qué es HDMI-CEC?",
+          "r": "Un estándar que permite que los aparatos conectados por HDMI se controlen entre sí. Cada marca le pone otro nombre: Anynet+ en Samsung, SimpLink en LG o BRAVIA Sync en Sony, según Google."
+        },
+        {
+          "p": "¿Por qué mi Chromecast no enciende el televisor?",
+          "r": "Revisa que el CEC esté activado en el televisor y que el Chromecast esté enchufado a un tomacorriente y no al USB del televisor, como indica Google."
+        },
+        {
+          "p": "¿Un control infrarrojo sirve para un televisor sin HDMI?",
+          "r": "Sí: solo necesita que el televisor tenga control remoto infrarrojo y que el control WiFi esté en la misma habitación, apuntando al equipo."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: qué comprar según tu caso",
+        "intro": "Empieza por lo que tu televisor ya permite:",
+        "perfiles": [
+          {
+            "perfil": "Quiero encender y apagar el televisor por voz, aunque no tenga CEC",
+            "texto": "Un control infrarrojo WiFi que copie tu control remoto.",
+            "producto": "switchbot-hub-mini"
+          },
+          {
+            "perfil": "Uso Home Assistant",
+            "texto": "Un control infrarrojo bien integrado con Home Assistant.",
+            "producto": "broadlink-rm4-mini"
+          },
+          {
+            "perfil": "Quiero cortar el consumo en espera de noche",
+            "texto": "Un enchufe con medición y horario (en 220 V, el Tapo P110).",
+            "producto": "tapo-p115"
+          }
+        ],
+        "alternativa": "si el mismo control infrarrojo va a manejar el aire acondicionado, mira cómo [controlar el aire acondicionado desde el celular](/articulos-editoriales/controlar-aire-acondicionado-split-celular-ahorrar-energia)."
+      },
+      "fuentes": [
+        {
+          "texto": "Google: ¿Qué es CEC? (cambio de entrada, encendido y nombres por marca)",
+          "url": "https://support.google.com/chromecast/answer/7199917?hl=es-419"
+        },
+        {
+          "texto": "Google Nest: encender y apagar la TV con bocinas o pantallas de Google (requisitos de HDMI-CEC)",
+          "url": "https://support.google.com/googlenest/answer/7498991?hl=es-419"
+        },
+        {
+          "texto": "Amazon: activar HDMI ARC o HDMI CEC en tu televisor",
+          "url": "https://digprjsurvey.amazon.com/csad/help/node/GALJZAR7CWNP32KQ"
+        },
+        {
+          "texto": "SwitchBot: Hub Mini (aprende un control en unos 5 segundos, WiFi de 2,4 GHz)",
+          "url": "https://www.switch-bot.com/products/switchbot-hub-mini"
+        }
+      ]
     }
   ]
 }
