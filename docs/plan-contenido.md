@@ -36,7 +36,6 @@ Cómo leer la lista:
 ### Bloque 3 — Seguridad, privacidad, luces y automatizaciones
 
 - [ ] T051 Guía: cómo evitar que hackeen tus cámaras de seguridad WiFi
-- [ ] T053 Guía: micrófonos de Alexa y Google: qué escuchan realmente y cómo borrar las grabaciones
 - [ ] T058 Productos nuevos: 3 tiras LED inteligentes — Tuya / Smart Life WiFi, Govee y Philips Hue Lightstrip (categoría nueva)
 - [ ] T059 Guía de compra: tiras LED inteligentes para tu setup gamer (requiere T058)
 - [ ] T060 Comparativa: Philips Hue vs Govee: ¿vale la pena pagar más por Hue? (requiere T058)
@@ -107,6 +106,8 @@ Cómo leer la lista:
 - [ ] T119 Guía: el futuro de la domótica: la IA generativa en la casa
 
 ## Hechos
+
+- [x] (2026-12-23) T053 Guía: micrófonos de Alexa y Google (palabra de activación, nube, borrar grabaciones, texto para anuncios en Google y alternativas sin micrófono)
 
 - [x] (2026-12-23) T052 Guía: verificación en dos pasos en apps de domótica (Tapo paso a paso, Google, Apple y Amazon; eWeLink y Smart Life sin opción oficial encontrada)
 
