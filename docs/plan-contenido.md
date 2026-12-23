@@ -45,7 +45,6 @@ Cómo leer la lista:
 - [ ] T068 Comparativa: cerraduras inteligentes con huella, clave o app (requiere T067)
 - [ ] T069 Guía: ¿son seguras las cerraduras inteligentes con huella?
 - [ ] T070 Guía: qué hacer si te roban el celular con el que controlas tu casa
-- [ ] T071 Guía: cómo compartir el control de la casa con visitas sin darles acceso total
 - [ ] T072 Guía: cómo actualizar el firmware de tus dispositivos IoT para corregir fallos de seguridad
 - [ ] T073 Guía: el riesgo de los enchufes inteligentes de dudosa procedencia (cortocircuitos y certificaciones)
 - [ ] T074 Guía: detectores de humo y monóxido de carbono inteligentes
@@ -102,6 +101,8 @@ Cómo leer la lista:
 - [ ] T119 Guía: el futuro de la domótica: la IA generativa en la casa
 
 ## Hechos
+
+- [x] (2026-12-23) T071 Guía: compartir el control de la casa sin dar acceso total (niveles de Google Home, compartir dispositivos en Tapo y eWeLink, Matter multi-admin y botones para visitas)
 
 - [x] (2026-12-23) T063 Guía: qué es IFTTT y alternativas (créditos del plan gratuito, rutinas de Alexa y Google, Apple Home, hubs locales y Home Assistant)
 
