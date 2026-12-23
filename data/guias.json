@@ -5160,6 +5160,202 @@
           "url": "https://www.tp-link.com/us/support/faq/3490/"
         }
       ]
+    },
+    {
+      "slug": "sensor-fuga-agua-evitar-inundaciones",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "Sensores de fuga de agua: el aparato barato que evita inundaciones (2026)",
+      "tituloCorto": "Sensores de fuga de agua: cómo evitar una inundación",
+      "descripcion": "Cómo funciona un sensor de fuga de agua, dónde ponerlo en casa, cómo hacer que suene una alarma sin internet y qué hacer para cortar el agua.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "Una manguera de lavadora que se suelta, un calentador que gotea o el desagüe del aire acondicionado que rebalsa: casi todas las inundaciones domésticas empiezan con poca agua en un lugar que nadie mira. Un **sensor de fuga de agua** se pone justo ahí y te avisa en cuanto el piso se moja, aunque no estés en casa.",
+        "En esta guía explicamos cómo detecta el agua, qué pasa después del aviso (notificación, sirena y escenas que funcionan sin internet), dónde conviene ponerlo en una casa de la región y qué opciones hay para cortar el agua. Los datos técnicos salen de las páginas oficiales de Sonoff, el fabricante del sensor de nuestro catálogo."
+      ],
+      "secciones": [
+        {
+          "titulo": "Cómo detecta el agua un sensor de fuga",
+          "bloques": [
+            {
+              "p": "Por debajo tiene unos **contactos metálicos** que quedan a ras del piso. Mientras están secos no pasa corriente entre ellos; cuando el agua los toca, la cierra, y el sensor lo interpreta como una fuga. El Sonoff SNZB-05P, por ejemplo, detecta desde **0,5 mm de agua** con su sonda elevada y, según Sonoff, funciona también sobre superficies metálicas sin falsas alarmas."
+            },
+            {
+              "h3": "Por qué casi todos son Zigbee y a pilas"
+            },
+            {
+              "p": "El sensor pasa casi todo el tiempo dormido y solo «despierta» para avisar. Por eso usa **Zigbee**, un protocolo de bajo consumo, y funciona con una pila: el SNZB-05P usa una CR2477 que, según Sonoff, dura unos 5 años con 50 activaciones al día (la pila no viene incluida). A cambio, necesita un **hub o coordinador Zigbee** que reciba la alerta; no se conecta directo al WiFi."
+            },
+            {
+              "lista": [
+                "**Resistente al agua:** el SNZB-05P tiene protección IP67, contra el polvo y la inmersión temporal.",
+                "**Zonas grandes:** se le pueden conectar cables de detección de agua, en serie, para vigilar un pasillo o un cuarto entero.",
+                "**Alerta repetida:** con el firmware 1.0.2 o posterior, reenvía el aviso cada 10 minutos mientras siga detectando agua, por si la red estaba inestable."
+              ]
+            },
+            {
+              "oferta": "sonoff-snzb-05p",
+              "motivo": "Sensor de fuga Zigbee con protección IP67, detección desde 0,5 mm de agua y pila de unos 5 años según Sonoff. Funciona con hubs de varias marcas y con Home Assistant."
+            }
+          ]
+        },
+        {
+          "titulo": "Qué pasa cuando detecta agua",
+          "bloques": [
+            {
+              "p": "El aviso puede llegar de tres formas, y conviene tener más de una:"
+            },
+            {
+              "lista": [
+                "**Notificación en el celular:** la manda la app del hub (eWeLink, en el caso de Sonoff). Necesita internet, en tu casa y en tu celular.",
+                "**Sirena o alarma en casa:** el hub puede hacer sonar su alarma. Con el Sonoff ZBBridge-P, los horarios y las escenas entre dispositivos Zigbee se ejecutan **en el propio hub**: una vez creadas, siguen funcionando aunque se caiga el WiFi o apagues el router.",
+                "**Automatizaciones:** encender una luz, mandar un aviso por otra app o, si tienes una válvula motorizada instalada, cerrar el agua."
+              ]
+            },
+            {
+              "nota": "Haz una prueba al instalarlo: moja un trapo, apóyalo sobre los contactos y comprueba que llegan la notificación y la alarma. Si el sensor está lejos del hub, un enchufe o relé Zigbee con corriente en el camino ayuda a que la señal llegue."
+            },
+            {
+              "h3": "¿Y cortar el agua automáticamente?"
+            },
+            {
+              "p": "El sensor **solo avisa**: no cierra el agua por sí solo. Para cortarla hace falta una **válvula motorizada en la entrada de agua de la casa**, instalada por un plomero, y un hub que la cierre cuando el sensor detecta agua."
+            },
+            {
+              "aviso": "Ojo con las válvulas inteligentes «de riego». Las Sonoff Hydro, por ejemplo, son para la manguera del jardín: Sonoff no recomienda conectarlas al agua potable y advierte que sus versiones de EE.UU. y de Europa tienen roscas distintas que no son intercambiables. No sirven para cortar la entrada de agua de la casa."
+            },
+            {
+              "oferta": "sonoff-zbbridge-p",
+              "motivo": "Hub Zigbee de Sonoff que recibe la alerta del sensor y ejecuta escenas locales, como hacer sonar su alarma, aunque se caiga el WiFi. Admite hasta 128 dispositivos con repetidores."
+            }
+          ]
+        },
+        {
+          "titulo": "Dónde ponerlo en una casa de la región",
+          "bloques": [
+            {
+              "p": "Ponlo **en el punto más bajo** de cada zona de riesgo, donde el agua se juntaría primero, y con los contactos tocando el piso:"
+            },
+            {
+              "tabla": {
+                "columnas": [
+                  "Lugar",
+                  "Por qué",
+                  "Consejo"
+                ],
+                "filas": [
+                  [
+                    "Detrás de la lavadora",
+                    "Las mangueras de entrada y de desagüe se sueltan o se rompen",
+                    "Ponlo en el piso, cerca de la toma de agua"
+                  ],
+                  [
+                    "Junto al calentador o termotanque",
+                    "Las válvulas y las conexiones gotean con los años",
+                    "Debajo o a un lado, en el punto más bajo"
+                  ],
+                  [
+                    "Debajo del fregadero o del lavamanos",
+                    "Los sifones y las conexiones flexibles pierden agua sin que se vea",
+                    "Dentro del mueble, al fondo"
+                  ],
+                  [
+                    "Bajo la unidad interior del aire acondicionado",
+                    "Si el desagüe del agua que condensa se tapa, gotea dentro de la casa",
+                    "En el piso, justo debajo del equipo"
+                  ],
+                  [
+                    "Cuartos o pasillos grandes",
+                    "Un solo sensor no cubre toda el área",
+                    "Usa cables de detección conectados al sensor"
+                  ]
+                ]
+              }
+            },
+            {
+              "p": "En casas con **cisterna o tinaco**, el riesgo suele ser el rebalse o una tubería rota cerca de la bomba. Si el sensor queda en la azotea o en otro piso, comprueba que llegue la señal Zigbee hasta el hub antes de confiar en él."
+            },
+            {
+              "aviso": "**Seguridad eléctrica.** Si la fuga moja una zona con enchufes o aparatos conectados, corta la luz desde el tablero antes de pisar el agua. Las bombas de agua y los calentadores se conectan con un relé o contactor adecuado instalado por un electricista."
+            },
+            {
+              "oferta": "sonoff-zbdongle-e",
+              "motivo": "Si usas Home Assistant: coordinador Zigbee USB para recibir las alertas del sensor en local, sin nube, con ZHA o Zigbee2MQTT. Sonoff recomienda usarlo con un cable USB de extensión."
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**Barato frente al daño que evita:** el sensor está en el rango de precio más bajo del catálogo (menos de 15 USD, orientativo).",
+        "**Avisa aunque no estés:** recibes la alerta en el celular desde cualquier lugar.",
+        "**Funciona a pilas:** no depende del voltaje de tu país ni necesita un tomacorriente cerca.",
+        "**Alarma local:** con un hub como el ZBBridge-P, la escena que hace sonar la alarma funciona sin internet."
+      ],
+      "desventajas": [
+        "**Solo avisa:** para cortar el agua necesitas una válvula motorizada instalada por un plomero.",
+        "**Necesita hub Zigbee:** no se conecta solo al WiFi.",
+        "**La notificación depende de internet:** si se corta, solo te enteras por la alarma local del hub.",
+        "**Cubre un punto:** para zonas grandes hacen falta varios sensores o cables de detección.",
+        "**Hay que probarlo y cambiar la pila:** un sensor sin pila o sin señal no avisa."
+      ],
+      "faq": [
+        {
+          "p": "¿Un sensor de fuga cierra el agua solo?",
+          "r": "No: solo avisa. Para cerrar el agua hace falta una válvula motorizada en la entrada de la casa, instalada por un plomero, y un hub que la active cuando el sensor detecta agua."
+        },
+        {
+          "p": "¿Funciona sin internet?",
+          "r": "El aviso al celular necesita internet. Con un hub que ejecuta escenas en local, como el Sonoff ZBBridge-P, la alarma del hub suena aunque se caiga el WiFi."
+        },
+        {
+          "p": "¿Con cuánta agua avisa?",
+          "r": "Depende del modelo. El Sonoff SNZB-05P detecta desde 0,5 mm de agua, según el fabricante."
+        },
+        {
+          "p": "¿Cuánto dura la pila?",
+          "r": "En el SNZB-05P, unos 5 años con 50 activaciones al día según Sonoff. Usa una pila CR2477, que no viene incluida."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: qué montar según tu caso",
+        "intro": "El sensor es el mismo; lo que cambia es dónde recibes la alerta:",
+        "perfiles": [
+          {
+            "perfil": "Quiero enterarme de una fuga aunque no esté en casa",
+            "texto": "Uno o varios sensores en los puntos de riesgo, con avisos en el celular.",
+            "producto": "sonoff-snzb-05p"
+          },
+          {
+            "perfil": "Quiero que suene una alarma aunque se caiga internet",
+            "texto": "Un hub Zigbee que ejecute la escena en local.",
+            "producto": "sonoff-zbbridge-p"
+          },
+          {
+            "perfil": "Ya uso Home Assistant",
+            "texto": "Un coordinador Zigbee USB para recibir las alertas sin nube.",
+            "producto": "sonoff-zbdongle-e"
+          }
+        ],
+        "alternativa": "si todavía no tienes un hub, lee [qué es un hub domótico y cuándo lo necesitas](/articulos-editoriales/que-es-un-hub-domotico-cuando-lo-necesitas) antes de comprar."
+      },
+      "fuentes": [
+        {
+          "texto": "Sonoff: SNZB-05P, ficha y preguntas frecuentes (detección, IP67, pila, cables y alerta repetida)",
+          "url": "https://sonoff.tech/products/sonoff-zigbee-water-leak-sensor-snzb-05p"
+        },
+        {
+          "texto": "Sonoff: Zigbee Bridge Pro (ZBBridge-P), escenas locales sin internet y alarma",
+          "url": "https://sonoff.tech/products/sonoff-zigbee-bridge-pro"
+        },
+        {
+          "texto": "Sonoff: ZBDongle-E, coordinador Zigbee USB para Home Assistant",
+          "url": "https://sonoff.tech/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-e"
+        },
+        {
+          "texto": "Sonoff: Hydro ONE, válvula de riego (no recomendada para agua potable)",
+          "url": "https://sonoff.tech/products/sonoff-hydro-series-hydro-one-zigbee-smart-water-valve-swv-zfu-swv-zfe"
+        }
+      ]
     }
   ]
 }
