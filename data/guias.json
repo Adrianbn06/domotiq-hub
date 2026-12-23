@@ -6937,6 +6937,207 @@
           "url": "https://sonoff.tech/products/sonoff-zigbee-bridge-pro"
         }
       ]
+    },
+    {
+      "slug": "red-invitados-vlan-aislar-dispositivos-iot",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "Red de invitados o red IoT: cómo aislar tus dispositivos inteligentes (2026)",
+      "tituloCorto": "Red de invitados o red IoT para tus dispositivos",
+      "descripcion": "Cómo separar enchufes, focos y cámaras en una red de invitados o una red IoT, qué opciones del router activar y qué puede dejar de funcionar.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "Cada enchufe, foco o cámara WiFi es una computadora pequeña conectada a la misma red que tu celular y tu laptop. Si alguno tiene un fallo de seguridad, conviene que no tenga camino directo hacia tus otros equipos. La forma más simple de lograrlo es **ponerlos en una red aparte**: la red de invitados del router o una red IoT dedicada.",
+        "En esta guía explicamos las tres formas de separar la red (red de invitados, red IoT y VLAN), qué opciones del router hay que mirar, qué puede dejar de funcionar al aislar y cómo evitar el problema, con datos de TP-Link y de Home Assistant."
+      ],
+      "secciones": [
+        {
+          "titulo": "Tres formas de separar la red",
+          "bloques": [
+            {
+              "tabla": {
+                "columnas": [
+                  "Opción",
+                  "Qué es",
+                  "Dificultad"
+                ],
+                "filas": [
+                  [
+                    "Red de invitados",
+                    "Una segunda red WiFi del router, pensada para visitas",
+                    "Baja: casi todos los routers la tienen"
+                  ],
+                  [
+                    "Red IoT",
+                    "Una red WiFi dedicada a los dispositivos inteligentes, en algunos routers y sistemas mesh",
+                    "Baja, si tu router la ofrece"
+                  ],
+                  [
+                    "VLAN",
+                    "Una red separada de verdad dentro del mismo equipo, con reglas de quién puede hablar con quién",
+                    "Alta: pide un router o switch avanzado"
+                  ]
+                ]
+              }
+            },
+            {
+              "p": "Para la mayoría de las casas, la **red de invitados** o la **red IoT** son suficientes. Una VLAN da más control, pero exige configurar reglas a mano y un equipo que lo permita."
+            }
+          ]
+        },
+        {
+          "titulo": "Qué opciones del router mirar",
+          "bloques": [
+            {
+              "h3": "En la red de invitados"
+            },
+            {
+              "p": "Tomamos como ejemplo la guía de un router TP-Link (Archer C80), que tiene dos casillas en los permisos de la red de invitados:"
+            },
+            {
+              "lista": [
+                "**«Permitir que los invitados se vean entre sí»:** deja que los aparatos de la red de invitados se comuniquen entre ellos.",
+                "**«Permitir que los invitados accedan a tu red local»:** deja que lleguen a los equipos de tu red principal."
+              ]
+            },
+            {
+              "p": "Para aislar tus dispositivos, lo normal es **dejar desmarcada la segunda**: así un enchufe barato no puede llegar a tu computadora. La primera depende de tus aparatos: algunos necesitan verse entre sí o con su hub."
+            },
+            {
+              "h3": "En una red IoT"
+            },
+            {
+              "p": "Algunos sistemas mesh tienen una red específica para domótica. TP-Link la describe en sus Deco como una red WiFi dedicada al hogar inteligente que **mejora el éxito de conexión y la seguridad**. Tiene además una ventaja práctica: según TP-Link, como la mayoría de los dispositivos IoT solo funcionan en 2,4 GHz y su app pide que el celular esté en la misma banda, una red dedicada evita los fallos de configuración que provoca usar un solo nombre para 2,4 y 5 GHz."
+            },
+            {
+              "nota": "Si tus aparatos fallan al configurarse porque el celular se conecta a la banda de 5 GHz, mira también [qué hacer si un enchufe o foco no se conecta al WiFi](/articulos-editoriales/enchufe-foco-inteligente-no-conecta-wifi)."
+            }
+          ]
+        },
+        {
+          "titulo": "Qué puede dejar de funcionar al aislar",
+          "bloques": [
+            {
+              "p": "Muchos aparatos se encuentran entre sí con **mDNS**, un sistema de anuncios que funciona **solo dentro de la misma red**. Si pones el hub o Home Assistant en una red y los dispositivos en otra, pueden dejar de verse aunque los dos tengan internet."
+            },
+            {
+              "lista": [
+                "**Apps que controlan en local:** el celular en la red principal puede no encontrar un aparato que está en la red de invitados.",
+                "**Home Assistant:** en su integración con HomeKit indica que, con aislamiento de red, hace falta un **reenviador mDNS** (como avahi en modo reflector) y abrir el puerto UDP 5353.",
+                "**Asistentes de voz:** Alexa o Google suelen seguir funcionando porque van por la nube, pero los controles locales pueden fallar."
+              ]
+            },
+            {
+              "aviso": "Aislar la red es útil, pero no hagas cambios en el router sin saber cómo volver atrás. Anota la configuración actual antes de tocar nada; si tu router es del proveedor de internet, pregunta antes qué permite."
+            }
+          ]
+        },
+        {
+          "titulo": "La alternativa: dispositivos que no usan tu WiFi",
+          "bloques": [
+            {
+              "p": "Otra forma de reducir el riesgo es usar dispositivos **Zigbee o Thread**, que no se conectan al WiFi: hablan con un hub o un router de borde, y solo ese equipo queda en tu red. Menos aparatos en el WiFi significa menos puertas abiertas y menos carga para el router."
+            },
+            {
+              "lista": [
+                "**Focos Zigbee** como los Philips Hue: no ocupan el WiFi de tu router.",
+                "**Enchufes Thread** como el Eve Energy: según Eve, no necesita cuenta ni nube propia.",
+                "**Un hub por cable:** el Aqara Hub M2 tiene puerto de red, así que el único aparato «de domótica» en tu red queda conectado por cable."
+              ]
+            },
+            {
+              "oferta": "philips-hue-white-color-a60-e27",
+              "motivo": "Foco Zigbee para 220–240 V: no se conecta a tu WiFi, solo el Hue Bridge queda en la red. Al menos 60 meses de actualizaciones, según Philips Hue."
+            },
+            {
+              "oferta": "eve-energy-matter",
+              "motivo": "Enchufe Matter sobre Thread que no usa tu WiFi ni una nube propia, según Eve. Necesita un router de borde Thread."
+            },
+            {
+              "oferta": "aqara-hub-m2",
+              "motivo": "Hub Zigbee con puerto de red RJ45: los sensores hablan por Zigbee y solo el hub queda en tu red, por cable."
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**Menos riesgo:** un aparato con un fallo no tiene camino directo a tu computadora o tu celular.",
+        "**Fácil de empezar:** casi todos los routers tienen red de invitados.",
+        "**Configuración más simple** en sistemas con red IoT de 2,4 GHz dedicada.",
+        "**Zigbee y Thread** reducen la cantidad de aparatos conectados a tu WiFi."
+      ],
+      "desventajas": [
+        "**El descubrimiento local puede fallar:** mDNS no cruza entre redes.",
+        "**Algunas apps necesitan** que el celular esté en la misma red que el aparato.",
+        "**Una VLAN real** exige un router o switch avanzado y reglas a mano.",
+        "**Los routers de proveedor** a veces no permiten estas opciones."
+      ],
+      "faq": [
+        {
+          "p": "¿Conviene poner los dispositivos inteligentes en la red de invitados?",
+          "r": "Para aparatos que van por la nube, sí: quedan separados de tu computadora y tu celular. Deja desmarcada la opción que permite a los invitados acceder a tu red local."
+        },
+        {
+          "p": "¿Por qué mi app no encuentra el aparato después de aislarlo?",
+          "r": "Porque muchos aparatos se descubren con mDNS, que solo funciona dentro de la misma red. Pon el celular en la misma red para configurarlo, o usa un reenviador mDNS si sabes configurarlo."
+        },
+        {
+          "p": "¿Qué es una red IoT?",
+          "r": "Una red WiFi dedicada a los dispositivos inteligentes que ofrecen algunos routers y sistemas mesh. TP-Link la describe en sus Deco como una red que mejora la conexión y la seguridad."
+        },
+        {
+          "p": "¿Hace falta una VLAN?",
+          "r": "No para la mayoría de las casas. La red de invitados o una red IoT bastan; la VLAN es para quien tiene un router avanzado y quiere reglas a medida."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: cómo reducir lo que está en tu WiFi",
+        "intro": "Separa la red y, cuando puedas, usa dispositivos que no ocupen el WiFi:",
+        "perfiles": [
+          {
+            "perfil": "Quiero focos que no carguen mi WiFi",
+            "texto": "Focos Zigbee con un hub que queda en la red.",
+            "producto": "philips-hue-white-color-a60-e27"
+          },
+          {
+            "perfil": "Quiero un enchufe sin nube ni WiFi",
+            "texto": "Un enchufe Matter sobre Thread.",
+            "producto": "eve-energy-matter"
+          },
+          {
+            "perfil": "Quiero sensores sin sumar aparatos al WiFi",
+            "texto": "Un hub Zigbee conectado por cable.",
+            "producto": "aqara-hub-m2"
+          }
+        ],
+        "alternativa": "si además usas genéricos sin marca, lee [qué riesgos tienen y cómo usarlos con cuidado](/articulos-editoriales/riesgos-dispositivos-genericos-sin-marca-red)."
+      },
+      "fuentes": [
+        {
+          "texto": "TP-Link: guía del Archer C80, permisos de la red de invitados",
+          "url": "https://www.tp-link.com/us/user-guides/archer-c80_v1/chapter-6-guest-network"
+        },
+        {
+          "texto": "TP-Link Latinoamérica: red IoT en los Deco (red dedicada, 2,4 GHz y configuración)",
+          "url": "https://www.tp-link.com/latam/support/faq/4420/"
+        },
+        {
+          "texto": "Home Assistant: integración HomeKit (aislamiento de red, reenviador mDNS y puerto UDP 5353)",
+          "url": "https://www.home-assistant.io/integrations/homekit/"
+        },
+        {
+          "texto": "Eve: Eve Energy (sin cuenta ni nube de Eve)",
+          "url": "https://www.evehome.com/en-us/eve-energy"
+        },
+        {
+          "texto": "Philips Hue: A60 E27 (Zigbee y periodo de actualizaciones)",
+          "url": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-a60-e27-smart-bulb-1100/8719514291171"
+        },
+        {
+          "texto": "Aqara: especificaciones del Hub M2 (puerto RJ45)",
+          "url": "https://www.aqara.com/en/product/hub-m2/specs/"
+        }
+      ]
     }
   ]
 }
