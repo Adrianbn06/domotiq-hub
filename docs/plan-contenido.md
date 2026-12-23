@@ -122,6 +122,8 @@ Cómo leer la lista:
 
 ## Hechos
 
+- [x] (2026-12-22) Páginas por país con datos propios: aduana oficial de cada país (10 de 12), tienda Amazon local (México y Brasil) y el sello de seguridad que hay que buscar (México NOM, Colombia RETIE, Chile SEC, Uruguay Ursea, Brasil Anatel), y hasta 2 preguntas frecuentes más por país
+
 - [x] (2026-12-22) Fichas más completas, parte 3: preguntas con fuente del fabricante en 10 fichas de hubs, relés y controles IR (Sonoff ZBBridge-P, ZBDongle-E, MINIR4, MINIR4M, ZBMINI-L2 y DUALR3 Lite; Aqara Hub M2 y M3; Shelly 1 Gen4; SwitchBot Hub Mini)
 
 - [x] (2026-12-22) Fichas más completas, parte 2: preguntas con fuente del fabricante en 8 fichas (Sonoff S31, Tapo P115, Tapo P125M, Kasa EP25, Aqara Smart Plug, Eve Energy, Tapo L535E y Tapo L530E). Corrección: el Tapo L535E da 1055 lm según TP-Link (no 1100), cambiado en su ficha, la portada, la guía de inicio, dos comparativas y la guía de compra de focos de 110 V
