@@ -6529,6 +6529,211 @@
           "url": "https://www.shelly.com/es/products/shelly-1-gen4"
         }
       ]
+    },
+    {
+      "slug": "riesgos-dispositivos-genericos-sin-marca-red",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "Dispositivos inteligentes genéricos sin marca: qué riesgos tienen y cómo usarlos con cuidado (2026)",
+      "tituloCorto": "Dispositivos genéricos sin marca: riesgos reales",
+      "descripcion": "Qué riesgos tienen los enchufes, focos y cámaras genéricos en tu red, qué deberían cumplir según normas de seguridad y cómo protegerte.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "Los enchufes, focos y sensores genéricos que se venden por montones con la app Smart Life funcionan, son baratos y muchas veces son la puerta de entrada a la domótica. El problema no suele ser que «espíen», sino lo que **no sabes de ellos**: quién los fabrica, cuántos años recibirán actualizaciones de seguridad y qué pasa si el servicio deja de funcionar.",
+        "En esta guía explicamos qué pide una norma de seguridad moderna a un aparato conectado, por qué un genérico puede no cumplirlo, cómo comparar con las marcas que sí publican sus compromisos y qué hacer para usarlos con menos riesgo."
+      ],
+      "secciones": [
+        {
+          "titulo": "Qué debería cumplir un aparato conectado",
+          "bloques": [
+            {
+              "p": "Hay referencias públicas de lo mínimo que debería tener un dispositivo inteligente. En Estados Unidos, el NIST (el instituto de estándares) publicó en el documento **NIST IR 8425** una base de diez criterios de ciberseguridad para productos de consumo. Entre ellos, que el producto **proteja los datos que guarda, envía y recibe**, y que su software **se pueda actualizar con un mecanismo seguro**."
+            },
+            {
+              "p": "En el Reino Unido esas ideas ya son ley: desde el **29 de abril de 2024**, los aparatos conectados que se venden allí deben cumplir tres requisitos, según la guía del gobierno británico:"
+            },
+            {
+              "lista": [
+                "**Sin contraseñas por defecto universales** ni fáciles de adivinar.",
+                "**Publicar cómo reportar problemas de seguridad.**",
+                "**Publicar el periodo mínimo de actualizaciones de seguridad.**"
+              ]
+            },
+            {
+              "p": "En Latinoamérica no hay, por ahora, una regla parecida para todos los países, así que esos tres puntos son una buena lista para revisar antes de comprar."
+            }
+          ]
+        },
+        {
+          "titulo": "Los riesgos reales de un genérico",
+          "bloques": [
+            {
+              "p": "Muchos genéricos usan la plataforma Tuya: según Tuya, cualquier dispositivo con su firmware se maneja desde las apps Smart Life o Tuya Smart, construidas sobre la misma plataforma. Eso es práctico, pero detrás del mismo aspecto puede haber fabricantes muy distintos. Los riesgos concretos son estos:"
+            },
+            {
+              "tabla": {
+                "columnas": [
+                  "Riesgo",
+                  "Qué significa",
+                  "Cómo reducirlo"
+                ],
+                "filas": [
+                  [
+                    "Sin periodo de actualizaciones conocido",
+                    "No sabes hasta cuándo recibirá parches de seguridad",
+                    "Prefiere marcas que publiquen ese periodo"
+                  ],
+                  [
+                    "Fabricante desconocido",
+                    "Si hay un fallo, no hay a quién reclamar ni un canal para reportarlo",
+                    "Compra a vendedores con datos de contacto y garantía"
+                  ],
+                  [
+                    "Dependencia de la nube",
+                    "Si el servicio cambia o cierra, el aparato puede dejar de funcionar desde la app",
+                    "Prefiere control local o Matter cuando puedas"
+                  ],
+                  [
+                    "Contraseña por defecto",
+                    "Sobre todo en cámaras: una clave de fábrica conocida es una puerta abierta",
+                    "Cámbiala al instalar y activa la verificación en dos pasos en la app"
+                  ],
+                  [
+                    "Calidad eléctrica variable",
+                    "El mismo modelo puede cambiar de componentes entre vendedores",
+                    "Revisa voltaje, corriente máxima y sellos de seguridad de tu país"
+                  ]
+                ]
+              }
+            },
+            {
+              "nota": "Que un aparato sea genérico no significa que sea peligroso. Significa que tienes menos información para decidir. Para un enchufe que solo prende una lámpara, el riesgo es bajo; para una cámara dentro de casa, es mucho mayor."
+            }
+          ]
+        },
+        {
+          "titulo": "Marcas que publican sus compromisos",
+          "bloques": [
+            {
+              "p": "Algunas marcas ya dicen por escrito cuánto tiempo actualizarán sus productos. Es el dato más útil para comparar con un genérico:"
+            },
+            {
+              "lista": [
+                "**WiZ y Philips Hue** (ambas de Signify) indican en las fichas de sus focos un periodo de actualizaciones de software de **al menos 60 meses** desde la compra a un revendedor autorizado.",
+                "**Eve** indica que su enchufe Eve Energy no necesita suscripción ni registro y que no usa una nube propia: funciona con Matter en local."
+              ]
+            },
+            {
+              "oferta": "wiz-a19-color",
+              "motivo": "Foco de color para 110–127 V con al menos 60 meses de actualizaciones de software según WiZ, y compatible con Matter."
+            },
+            {
+              "oferta": "philips-hue-white-color-a60-e27",
+              "motivo": "Foco de color para 220–240 V con al menos 60 meses de actualizaciones según Philips Hue. Usa Zigbee, así que no ocupa el WiFi de tu red."
+            },
+            {
+              "oferta": "eve-energy-matter",
+              "motivo": "Enchufe Matter sobre Thread que, según Eve, no necesita cuenta ni nube propia. Funciona en local con Apple Home, Home Assistant y otros sistemas Matter."
+            }
+          ]
+        },
+        {
+          "titulo": "Cómo usar genéricos con menos riesgo",
+          "bloques": [
+            {
+              "lista": [
+                "**Ponlos en una red aparte:** muchos routers tienen una **red de invitados**. Si conectas allí los aparatos baratos, no quedan junto a tu computadora y tu celular.",
+                "**Protege la cuenta de la app** con una contraseña única y, si la app lo permite, la verificación en dos pasos.",
+                "**Cambia las contraseñas de fábrica**, sobre todo en cámaras.",
+                "**Actualiza el firmware** desde la app cuando aparezca una actualización.",
+                "**Evita genéricos en lo delicado:** cámaras dentro de casa, cerraduras y relés de cargas grandes merecen una marca con soporte.",
+                "**Revisa los sellos eléctricos** que pide tu país; los listamos en cada [página por país](/paises/)."
+              ]
+            },
+            {
+              "aviso": "En relés e interruptores, además del riesgo digital está el eléctrico: si no tienes experiencia, contrata a un electricista y usa un aparato con la corriente máxima adecuada."
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**Los genéricos son baratos** y sirven para empezar con aparatos de poco riesgo.",
+        "**Hay referencias claras** de qué pedirle a un aparato: NIST IR 8425 y la ley británica.",
+        "**Algunas marcas publican** cuántos años actualizarán sus productos.",
+        "**Con una red aparte** reduces mucho el riesgo de los aparatos baratos."
+      ],
+      "desventajas": [
+        "**En un genérico casi nunca sabes** quién lo fabrica ni hasta cuándo recibirá actualizaciones.",
+        "**Dependen de la nube** en la mayoría de los casos.",
+        "**La calidad varía** entre vendedores del mismo modelo.",
+        "**En Latinoamérica no hay una regla común** que obligue a publicar el periodo de actualizaciones."
+      ],
+      "faq": [
+        {
+          "p": "¿Los dispositivos genéricos son peligrosos?",
+          "r": "No necesariamente. El problema es que tienes menos información: no sabes quién los fabrica ni hasta cuándo recibirán actualizaciones de seguridad. Para un enchufe de una lámpara el riesgo es bajo; para una cámara dentro de casa, mucho mayor."
+        },
+        {
+          "p": "¿Qué debería cumplir un aparato inteligente?",
+          "r": "Como referencia, la ley británica pide desde el 29 de abril de 2024 que no tenga contraseñas por defecto universales, que el fabricante publique cómo reportar fallos de seguridad y cuál es el periodo mínimo de actualizaciones."
+        },
+        {
+          "p": "¿Cómo sé cuántos años se actualizará un dispositivo?",
+          "r": "Búscalo en la ficha del fabricante. WiZ y Philips Hue, por ejemplo, indican al menos 60 meses de actualizaciones de software. Si un vendedor no lo dice, asume que no hay compromiso."
+        },
+        {
+          "p": "¿Sirve conectarlos a la red de invitados?",
+          "r": "Sí: así los aparatos baratos no quedan en la misma red que tu computadora y tu celular. La mayoría de los routers permiten crear una."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: cuándo pagar por una marca",
+        "intro": "Usa genéricos para lo sencillo y una marca con compromisos públicos para lo importante:",
+        "perfiles": [
+          {
+            "perfil": "Quiero focos para 110–127 V con soporte claro",
+            "texto": "Una marca que publique cuántos años los actualizará.",
+            "producto": "wiz-a19-color"
+          },
+          {
+            "perfil": "Quiero focos para 220–240 V que no carguen el WiFi",
+            "texto": "Focos Zigbee con un periodo de actualizaciones publicado.",
+            "producto": "philips-hue-white-color-a60-e27"
+          },
+          {
+            "perfil": "No quiero depender de la nube de nadie",
+            "texto": "Un enchufe Matter que funcione en local, sin cuenta.",
+            "producto": "eve-energy-matter"
+          }
+        ],
+        "alternativa": "si igual vas a usar genéricos, compara antes [Smart Life, Tuya y eWeLink](/articulos-editoriales/smart-life-vs-tuya-vs-ewelink-que-app-usar) para tenerlos todos en una sola app."
+      },
+      "fuentes": [
+        {
+          "texto": "GOV.UK: Regulations, consumer connectable product security (PSTI, desde el 29 de abril de 2024)",
+          "url": "https://www.gov.uk/guidance/regulations-consumer-connectable-product-security"
+        },
+        {
+          "texto": "NIST: hoja informativa de NIST IR 8425, base de ciberseguridad para IoT de consumo",
+          "url": "https://www.nist.gov/document/consumer-iot-product-cybersecurity-fact-sheet"
+        },
+        {
+          "texto": "WiZ: Bulb 60W A19 E26, periodo de actualizaciones de software",
+          "url": "https://www.wizconnected.com/en-ca/p/modern-bulb-bulb-60w-a19-e26/046677603441"
+        },
+        {
+          "texto": "Philips Hue: A60 E27, periodo de actualizaciones de software",
+          "url": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-a60-e27-smart-bulb-1100/8719514291171"
+        },
+        {
+          "texto": "Eve: Eve Energy (sin suscripción, registro ni nube de Eve)",
+          "url": "https://www.evehome.com/en-us/eve-energy"
+        },
+        {
+          "texto": "Tuya: qué es la app Smart Life",
+          "url": "https://www.tuya.com/industry-details/smart-life-app-what-it-is-how-it-works-and-what-it-means-for-smart-home-users"
+        }
+      ]
     }
   ]
 }
