@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Instalar Home Assistant en una Raspberry Pi</title>
+  <meta name="description" content="Qué Raspberry Pi, tarjeta y fuente necesitas, cómo instalar Home Assistant paso a paso y qué conectar primero, según la guía oficial.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.ofertasdomoticas.com/articulos-editoriales/instalar-home-assistant-raspberry-pi-principiantes">
+  <meta property="og:title" content="Instalar Home Assistant en una Raspberry Pi">
+  <meta property="og:description" content="Qué Raspberry Pi, tarjeta y fuente necesitas, cómo instalar Home Assistant paso a paso y qué conectar primero, según la guía oficial.">
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2026-12-23">
+  <meta property="article:modified_time" content="2026-12-23">
+  <meta property="og:updated_time" content="2026-12-23">
+  <meta property="og:url" content="https://www.ofertasdomoticas.com/articulos-editoriales/instalar-home-assistant-raspberry-pi-principiantes">
+  <meta property="og:image" content="https://www.ofertasdomoticas.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="es_LA">
+  <meta property="og:site_name" content="OfertasDomoticas.com">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f6f6f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400..800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/assets/catalogo.css">
+  <script src="/analytics.js" defer></script>
+  <script src="/assets/pais.js" defer></script>
+
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.ofertasdomoticas.com/"},{"@type":"ListItem","position":2,"name":"Guías","item":"https://www.ofertasdomoticas.com/articulos-editoriales/"},{"@type":"ListItem","position":3,"name":"Instalar Home Assistant en una Raspberry Pi","item":"https://www.ofertasdomoticas.com/articulos-editoriales/instalar-home-assistant-raspberry-pi-principiantes"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Cómo instalar Home Assistant en una Raspberry Pi: guía para principiantes (2026)","description":"Qué Raspberry Pi, tarjeta y fuente necesitas, cómo instalar Home Assistant paso a paso y qué conectar primero, según la guía oficial.","datePublished":"2026-12-23","dateModified":"2026-12-23","inLanguage":"es","image":"https://www.ofertasdomoticas.com/og-image.png","author":{"@type":"Organization","name":"OfertasDomoticas.com","url":"https://www.ofertasdomoticas.com"},"publisher":{"@type":"Organization","name":"OfertasDomoticas.com","url":"https://www.ofertasdomoticas.com"},"mainEntityOfPage":"https://www.ofertasdomoticas.com/articulos-editoriales/instalar-home-assistant-raspberry-pi-principiantes"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Qué Raspberry Pi necesito para Home Assistant?","acceptedAnswer":{"@type":"Answer","text":"Según la guía oficial, una Raspberry Pi 5 o 4 con al menos 2 GB de RAM, con su fuente adecuada y una tarjeta microSD de al menos 32 GB, idealmente A2."}},{"@type":"Question","name":"¿Puedo usar el cargador de mi celular?","acceptedAnswer":{"@type":"Answer","text":"Home Assistant advierte que puede no servir, porque algunos cargadores solo dan la potencia completa con los teléfonos de su marca. Usa la fuente adecuada para tu Raspberry Pi."}},{"@type":"Question","name":"¿Cuánto tarda la instalación?","acceptedAnswer":{"@type":"Answer","text":"Después de escribir la tarjeta, el primer arranque tarda unos 20 minutos según Home Assistant, porque descarga la última versión. Depende de tu internet."}},{"@type":"Question","name":"¿Se puede usar por WiFi?","acceptedAnswer":{"@type":"Answer","text":"Sí, pero la conexión por cable es más fiable y es la que recomienda Home Assistant. Por WiFi solo funcionan redes WPA2 o WPA2/WPA3 con contraseña."}}]}</script>
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false"><defs>
+<linearGradient id="g-plastico" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E3E6EB"/></linearGradient>
+<linearGradient id="g-metal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A3A8B0"/><stop offset=".45" stop-color="#F1F2F4"/><stop offset="1" stop-color="#989DA6"/></linearGradient>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+<symbol id="i-chev-r" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+<symbol id="i-chev-d" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol>
+<symbol id="i-alerta" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol>
+<symbol id="i-verificado" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-ayuda" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></symbol>
+<symbol id="i-prohibido" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></symbol>
+<symbol id="i-enchufe" viewBox="0 0 24 24"><path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/></symbol>
+<symbol id="i-infrarrojo" viewBox="0 0 24 24"><path d="M12 20h.01"/><path d="M2 8.82a15 15 0 0 1 20 0"/><path d="M5 12.859a10 10 0 0 1 14 0"/><path d="M8.5 16.429a5 5 0 0 1 7 0"/></symbol>
+<symbol id="i-bombilla" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></symbol>
+<symbol id="i-sensor" viewBox="0 0 24 24"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/></symbol>
+<symbol id="i-hub" viewBox="0 0 24 24"><rect width="20" height="8" x="2" y="14" rx="2"/><path d="M6.01 18H6"/><path d="M10.01 18H10"/><path d="M15 10v4"/><path d="M17.84 7.17a4 4 0 0 0-5.66 0"/><path d="M20.66 4.34a8 8 0 0 0-11.31 0"/></symbol>
+<symbol id="i-interruptor" viewBox="0 0 24 24"><rect width="20" height="12" x="2" y="6" rx="6"/><circle cx="16" cy="12" r="2"/></symbol>
+<symbol id="i-wifi" viewBox="0 0 24 24"><path d="M12 20h.01"/><path d="M2 8.82a15 15 0 0 1 20 0"/><path d="M5 12.859a10 10 0 0 1 14 0"/><path d="M8.5 16.429a5 5 0 0 1 7 0"/></symbol>
+<symbol id="i-red" viewBox="0 0 24 24"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></symbol>
+<symbol id="i-casa" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+<symbol id="i-columnas" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M12 3v18"/></symbol>
+<symbol id="i-libro" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol>
+<symbol id="i-balanza" viewBox="0 0 24 24"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></symbol>
+<symbol id="i-brujula" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"/></symbol>
+<symbol id="i-externo" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+<symbol id="i-globo" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
+<symbol id="i-lapiz" viewBox="0 0 24 24"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/><path d="m15 5 4 4"/></symbol>
+<symbol id="i-calendario" viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></symbol>
+<symbol id="i-actualizado" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></symbol>
+<symbol id="i-reloj" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="i-bolsa" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></symbol>
+<symbol id="i-rayo" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol>
+<symbol id="i-ubicacion" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="i-cambiar" viewBox="0 0 24 24"><path d="M8 3 4 7l4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/></symbol>
+<symbol id="i-mas" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+<symbol id="i-buscar" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+</defs></svg>
+<script type="application/json" id="od-paises">[{"nombre":"México","codigo":"MX","v":"127","clavijas":"A, B","grupo":"110"},{"nombre":"Centroamérica y Rep. Dominicana","codigo":"CA","v":"120","clavijas":"A, B","grupo":"110"},{"nombre":"Colombia","codigo":"CO","v":"120","clavijas":"A, B","grupo":"110"},{"nombre":"Venezuela","codigo":"VE","v":"120","clavijas":"A, B","grupo":"110"},{"nombre":"Ecuador","codigo":"EC","v":"120","clavijas":"A, B","grupo":"110"},{"nombre":"Perú","codigo":"PE","v":"220","clavijas":"A, B, C","grupo":"220"},{"nombre":"Bolivia","codigo":"BO","v":"220","clavijas":"A, B, C","grupo":"220"},{"nombre":"Chile","codigo":"CL","v":"220","clavijas":"C, L","grupo":"220"},{"nombre":"Argentina","codigo":"AR","v":"220","clavijas":"I","grupo":"220"},{"nombre":"Uruguay","codigo":"UY","v":"220","clavijas":"C, F, L","grupo":"220"},{"nombre":"Paraguay","codigo":"PY","v":"220","clavijas":"A, B, C, N","grupo":"220"},{"nombre":"Brasil","codigo":"BR","v":"127/220","clavijas":"C, N","grupo":"br"}]</script>
+<header class="top">
+  <div class="top-in">
+    <a href="/" class="brand" aria-label="OfertasDomoticas.com, ir a la portada"><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="7.5" y="5.5" width="2.4" height="7" rx="1" fill="currentColor"/><rect x="14.1" y="5.5" width="2.4" height="7" rx="1" fill="currentColor"/><path d="M9.6 17.5a2.4 2.4 0 0 1 4.8 0v1.6H9.6z" fill="currentColor"/></svg></span><span class="wm">ofertas <span>domóticas</span></span></a>
+    <button type="button" class="chip-pais" data-abrir-pais aria-expanded="false" hidden><svg class="i" aria-hidden="true" focusable="false"><use href="#i-ubicacion"/></svg><span data-chip-pais>Tu país</span></button>
+    <nav aria-label="Principal">
+      <a href="/productos/">Catálogo</a>
+      <a href="/comparativas/">Comparativas</a>
+      <a href="/comparar">Comparar</a>
+      <a href="/articulos-editoriales/" aria-current="page">Guías</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="w">
+<div class="bc"><a href="/">Inicio</a> › <a href="/articulos-editoriales/">Guías</a> › Instalar Home Assistant en una Raspberry Pi</div>
+<article class="article guia">
+<span class="article-badge"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-brujula"/></svg>Guía práctica · 2026</span>
+<h1>Cómo instalar Home Assistant en una Raspberry Pi: guía para principiantes (2026)</h1>
+<div class="meta">
+  <span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-lapiz"/></svg>Equipo OfertasDomoticas</span>
+  <span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-calendario"/></svg>23 de diciembre de 2026</span>
+  <span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-actualizado"/></svg>Actualizado el 23 de diciembre de 2026</span>
+  <span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-reloj"/></svg>5 min de lectura</span>
+</div>
+<p class="lead">Home Assistant es el sistema de domótica de código abierto que controla dispositivos de muchas marcas en local, sin depender de la nube. Necesita un equipo que quede encendido todo el día en tu casa, y una <strong>Raspberry Pi</strong> es la forma más común de empezar.</p>
+<p class="lead">En esta guía resumimos, en español y paso a paso, la guía oficial de Home Assistant: qué comprar, cómo instalarlo desde tu computadora con el Home Assistant Installer y qué conectar primero. No hace falta saber programar.</p>
+
+<nav class="toc" aria-label="Tabla de contenidos">
+  <p class="toc-title">Tabla de contenidos</p>
+  <ol>
+    <li><a href="#que-necesitas">Qué necesitas</a></li>
+    <li><a href="#la-instalacion-paso-a-paso">La instalación paso a paso</a></li>
+    <li><a href="#que-conectar-primero">Qué conectar primero</a></li>
+    <li><a href="#consejos-para-que-no-falle">Consejos para que no falle</a></li>
+    <li><a href="#ventajas-y-desventajas">Ventajas y desventajas</a></li>
+    <li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li>
+    <li><a href="#veredicto">Veredicto: qué sumar a tu Raspberry Pi</a></li>
+  </ol>
+</nav>
+
+<h2 id="que-necesitas">Qué necesitas</h2>
+<p>Según la guía oficial de Home Assistant, para instalarlo en una Raspberry Pi necesitas:</p>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">Pieza</th><th scope="col">Qué pide Home Assistant</th><th scope="col">Por qué</th></tr></thead>
+<tbody>
+<tr><td>Raspberry Pi</td><td>Raspberry Pi 5 o Raspberry Pi 4, con al menos 2 GB de RAM</td><td>Son los modelos que recomienda la guía oficial</td></tr>
+<tr><td>Fuente de alimentación</td><td>La adecuada para tu Raspberry Pi</td><td>Un cargador de celular puede no dar la potencia completa, y los puertos USB de la computadora no alcanzan</td></tr>
+<tr><td>Tarjeta microSD</td><td>De al menos 32 GB, idealmente de clase A2</td><td>Las A2 rinden mejor con las lecturas y escrituras pequeñas de Home Assistant</td></tr>
+<tr><td>Lector de tarjetas</td><td>El de tu computadora o uno USB</td><td>Para escribir el sistema en la tarjeta</td></tr>
+<tr><td>Cable de red</td><td>Muy recomendado</td><td>La conexión por cable es más fiable que el WiFi</td></tr>
+</tbody>
+</table></div>
+<div class="highlight con-icono"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-bombilla"/></svg><div>La Raspberry Pi no está en nuestro catálogo. Si no quieres armar nada, Home Assistant vende el <strong>Home Assistant Green</strong>, que viene con todo instalado: solo se conecta a la corriente y a la red.</div></div>
+<div class="warning con-icono"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-alerta"/></svg><div>Usa una fuente de alimentación adecuada para tu modelo de Raspberry Pi. Con una fuente que no da la potencia suficiente, el equipo puede reiniciarse o dañar la tarjeta microSD.</div></div>
+
+<h2 id="la-instalacion-paso-a-paso">La instalación paso a paso</h2>
+<p>Home Assistant usa un programa para tu computadora, el <strong>Home Assistant Installer</strong> (para Windows, macOS y Linux), que descarga el sistema y lo escribe en la tarjeta. Los pasos son estos:</p>
+<ul>
+<li><strong>Descarga e instala el Home Assistant Installer</strong> en tu computadora. En Windows pedirá permiso de administrador para escribir en la tarjeta.</li>
+<li><strong>Inserta la tarjeta microSD</strong> en la computadora. El instalador borra todo lo que tenga: copia antes lo que quieras guardar.</li>
+<li><strong>Elige la tarjeta y la red.</strong> Deja el WiFi apagado si vas a usar cable, que es lo recomendado. Si usas WiFi, Home Assistant indica que solo funcionan redes WPA2 o WPA2/WPA3 con contraseña; las redes abiertas, ocultas o solo WPA3 no.</li>
+<li><strong>Instala:</strong> el programa escribe Home Assistant OS en la tarjeta, lo verifica y la expulsa.</li>
+<li><strong>Arranca la Raspberry Pi:</strong> pon la tarjeta, conecta el cable de red al router (la misma red que tu computadora, con internet) y por último la fuente de alimentación.</li>
+<li><strong>Espera unos 20 minutos:</strong> en el primer arranque, Home Assistant descarga su última versión. El tiempo depende de tu internet.</li>
+<li><strong>Abre Home Assistant</strong> desde el navegador de tu computadora en la dirección homeassistant.local y crea tu usuario.</li>
+</ul>
+<div class="highlight con-icono"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-bombilla"/></svg><div>Si no abre, la guía oficial sugiere probar con http://homeassistant o con la dirección IP de la Raspberry Pi, que puedes ver en la lista de dispositivos de tu router.</div></div>
+
+<h2 id="que-conectar-primero">Qué conectar primero</h2>
+<p>Con Home Assistant funcionando, lo habitual es empezar por tres cosas:</p>
+<ul>
+<li><strong>Lo que ya tienes en la red:</strong> si Home Assistant encuentra dispositivos compatibles en tu casa, te propone agregarlos desde la sección de integraciones.</li>
+<li><strong>Una red Zigbee propia:</strong> con un coordinador Zigbee USB conectado a la Raspberry Pi, los sensores Zigbee funcionan en local, sin hub de marca. Sonoff recomienda usar el suyo con un cable USB de extensión para reducir interferencias.</li>
+<li><strong>Relés y enchufes con control local,</strong> que no dependan de la nube del fabricante.</li>
+</ul>
+<div class="product-card">
+  <a class="stage pc-stage k-hub" href="/productos/sonoff-zbdongle-e" tabindex="-1" aria-hidden="true"><svg class="ill" viewBox="0 0 200 230" aria-hidden="true" focusable="false"><rect x="32" y="48" width="136" height="136" rx="42" fill="url(#g-plastico)" stroke="#D3D7DE" stroke-width="1.5"/><circle cx="100" cy="116" r="40" fill="none" stroke="#B9D4FF" stroke-width="18" opacity=".45"/><circle cx="100" cy="116" r="40" fill="none" stroke="#5C95FF" stroke-width="6"/><circle cx="100" cy="116" r="27" fill="#F2F3F6"/><circle cx="100" cy="116" r="5" fill="#C5CAD2"/></svg></a>
+  <div class="pc-body">
+    <span class="product-badge"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-bolsa"/></svg>En nuestro catálogo</span>
+    <p class="product-name"><a href="/productos/sonoff-zbdongle-e">Sonoff ZBDongle-E (Zigbee 3.0 USB Dongle Plus)</a></p>
+    <div class="badges"><span class="badge">Zigbee 3.0</span></div>
+    <p>Coordinador Zigbee USB para conectar a la Raspberry Pi: crea tu red Zigbee en local con ZHA o Zigbee2MQTT. Úsalo con un cable USB de extensión.</p>
+  </div>
+  <a href="/productos/sonoff-zbdongle-e" class="btn sm">Ver ficha y dónde comprar<svg class="i" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a>
+</div>
+<div class="product-card">
+  <a class="stage pc-stage k-sensor" href="/productos/sonoff-snzb-02p" tabindex="-1" aria-hidden="true"><svg class="ill" viewBox="0 0 200 230" aria-hidden="true" focusable="false"><rect x="52" y="28" width="64" height="172" rx="15" fill="url(#g-plastico)" stroke="#D3D7DE" stroke-width="1.5"/><circle cx="84" cy="54" r="4.5" fill="#5C95FF"/><rect x="66" y="178" width="36" height="4" rx="2" fill="#DDE0E6"/><rect x="128" y="64" width="30" height="102" rx="11" fill="url(#g-plastico)" stroke="#D3D7DE" stroke-width="1.5"/></svg></a>
+  <div class="pc-body">
+    <span class="product-badge"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-bolsa"/></svg>En nuestro catálogo</span>
+    <p class="product-name"><a href="/productos/sonoff-snzb-02p">Sonoff SNZB-02P</a></p>
+    <div class="badges"><span class="badge">Zigbee 3.0</span></div>
+    <p>Un buen primer sensor Zigbee: temperatura y humedad, con pila de hasta 4 años y funcionamiento sin nube en Home Assistant (ZHA o Zigbee2MQTT).</p>
+  </div>
+  <a href="/productos/sonoff-snzb-02p" class="btn sm">Ver ficha y dónde comprar<svg class="i" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a>
+</div>
+<div class="product-card">
+  <a class="stage pc-stage k-interruptor" href="/productos/shelly-1-gen4" tabindex="-1" aria-hidden="true"><svg class="ill" viewBox="0 0 200 230" aria-hidden="true" focusable="false"><rect x="46" y="40" width="108" height="128" rx="18" fill="url(#g-plastico)" stroke="#D3D7DE" stroke-width="1.5"/><rect x="46" y="152" width="108" height="36" rx="9" fill="#2E3138"/><circle cx="70" cy="170" r="7.5" fill="#9AA0A9"/><circle cx="100" cy="170" r="7.5" fill="#9AA0A9"/><circle cx="130" cy="170" r="7.5" fill="#9AA0A9"/><path d="M66 170h8M96 170h8M126 170h8" stroke="#2E3138" stroke-width="2.2"/><circle cx="70" cy="66" r="4.5" fill="#34D399"/><rect x="110" y="60" width="26" height="12" rx="6" fill="#D8DBE1"/><path d="M66 100h68M66 116h46" stroke="#E0E3E8" stroke-width="5" stroke-linecap="round"/></svg></a>
+  <div class="pc-body">
+    <span class="product-badge"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-bolsa"/></svg>En nuestro catálogo</span>
+    <p class="product-name"><a href="/productos/shelly-1-gen4">Shelly 1 Gen4</a></p>
+    <div class="badges"><span class="badge">WiFi 6</span><span class="badge">Zigbee 3.0</span><span class="badge">Matter</span><span class="badge volt">110–120 V / 220–240 V</span></div>
+    <p>Relé WiFi, Zigbee y Matter que funciona en local y tiene integración propia en Home Assistant. Su instalación eléctrica la debe hacer un electricista.</p>
+  </div>
+  <a href="/productos/shelly-1-gen4" class="btn sm">Ver ficha y dónde comprar<svg class="i" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a>
+</div>
+
+<h2 id="consejos-para-que-no-falle">Consejos para que no falle</h2>
+<ul>
+<li><strong>Ponla junto al router,</strong> con cable de red, y en un lugar ventilado.</li>
+<li><strong>Usa la fuente adecuada:</strong> es la causa más común de problemas en una Raspberry Pi.</li>
+<li><strong>Haz copias de seguridad</strong> desde Home Assistant antes de actualizar o cambiar algo grande.</li>
+<li><strong>Reserva su dirección IP en el router,</strong> para que siempre tenga la misma.</li>
+</ul>
+<p>Si dudas entre Home Assistant y algo más sencillo, compara antes <a href="/articulos-editoriales/apple-home-homekit-vs-home-assistant">Apple Home y Home Assistant</a>.</p>
+
+<h2 id="ventajas-y-desventajas">Ventajas y desventajas</h2>
+<div class="proscons">
+  <div><h3>Ventajas</h3><div class="group">
+<div class="fila"><span class="ib ok"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span><span class="fila-t"><strong><strong>Control local:</strong> tus dispositivos siguen funcionando aunque se caiga internet.</strong></span></div>
+<div class="fila"><span class="ib ok"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span><span class="fila-t"><strong><strong>Muchas marcas en un solo lugar,</strong> incluidas las que no se llevan entre sí.</strong></span></div>
+<div class="fila"><span class="ib ok"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span><span class="fila-t"><strong><strong>Instalación guiada</strong> con un programa para Windows, macOS y Linux, sin escribir comandos.</strong></span></div>
+<div class="fila"><span class="ib ok"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span><span class="fila-t"><strong><strong>Equipo pequeño y de bajo consumo</strong> que queda encendido todo el día.</strong></span></div>
+  </div></div>
+  <div><h3>Desventajas</h3><div class="group">
+<div class="fila"><span class="ib bad"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-x"/></svg></span><span class="fila-t"><strong><strong>Lleva tiempo aprender</strong> a configurarlo bien.</strong></span></div>
+<div class="fila"><span class="ib bad"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-x"/></svg></span><span class="fila-t"><strong><strong>Depende de una tarjeta microSD,</strong> que puede fallar: haz copias de seguridad.</strong></span></div>
+<div class="fila"><span class="ib bad"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-x"/></svg></span><span class="fila-t"><strong><strong>Hay que comprar varias piezas</strong> (Raspberry Pi, fuente, tarjeta), o pagar más por un Home Assistant Green listo.</strong></span></div>
+<div class="fila"><span class="ib bad"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-x"/></svg></span><span class="fila-t"><strong><strong>El acceso desde fuera de casa</strong> necesita configurarse o un servicio de pago.</strong></span></div>
+  </div></div>
+</div>
+
+<h2 id="preguntas-frecuentes">Preguntas frecuentes</h2>
+<details class="faq"><summary>¿Qué Raspberry Pi necesito para Home Assistant?</summary><p>Según la guía oficial, una Raspberry Pi 5 o 4 con al menos 2 GB de RAM, con su fuente adecuada y una tarjeta microSD de al menos 32 GB, idealmente A2.</p></details>
+<details class="faq"><summary>¿Puedo usar el cargador de mi celular?</summary><p>Home Assistant advierte que puede no servir, porque algunos cargadores solo dan la potencia completa con los teléfonos de su marca. Usa la fuente adecuada para tu Raspberry Pi.</p></details>
+<details class="faq"><summary>¿Cuánto tarda la instalación?</summary><p>Después de escribir la tarjeta, el primer arranque tarda unos 20 minutos según Home Assistant, porque descarga la última versión. Depende de tu internet.</p></details>
+<details class="faq"><summary>¿Se puede usar por WiFi?</summary><p>Sí, pero la conexión por cable es más fiable y es la que recomienda Home Assistant. Por WiFi solo funcionan redes WPA2 o WPA2/WPA3 con contraseña.</p></details>
+
+<h2 id="veredicto">Veredicto: qué sumar a tu Raspberry Pi</h2>
+<p>Con Home Assistant instalado, estos son buenos primeros pasos:</p>
+<div class="profile-grid">
+  <div class="profile-card">
+    <p class="profile-title">Quiero sensores Zigbee sin hub de marca</p>
+    <p>Un coordinador Zigbee USB conectado a la Raspberry Pi.</p>
+    <a href="/productos/sonoff-zbdongle-e">Ver Sonoff ZBDongle-E (Zigbee 3.0 USB Dongle Plus)</a>
+  </div>
+  <div class="profile-card">
+    <p class="profile-title">Quiero mi primer sensor</p>
+    <p>Un sensor de temperatura y humedad Zigbee, sin nube.</p>
+    <a href="/productos/sonoff-snzb-02p">Ver Sonoff SNZB-02P</a>
+  </div>
+  <div class="profile-card">
+    <p class="profile-title">Quiero automatizar una luz con control local</p>
+    <p>Un relé con integración local, instalado por un electricista.</p>
+    <a href="/productos/shelly-1-gen4">Ver Shelly 1 Gen4</a>
+  </div>
+</div>
+<div class="highlight con-icono"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-bombilla"/></svg><div><strong>Mejor alternativa:</strong> si no quieres armar nada, Home Assistant vende el Home Assistant Green, que viene listo para usar.</div></div>
+
+<h2 id="fuentes">Fuentes</h2>
+<ul class="small">
+<li><a href="https://www.home-assistant.io/installation/raspberrypi/" rel="noopener nofollow">Home Assistant: instalar en Raspberry Pi (hardware, Home Assistant Installer y primer arranque)</a></li>
+<li><a href="https://www.home-assistant.io/installation/" rel="noopener nofollow">Home Assistant: opciones de instalación (Green, equipo dedicado o máquina virtual)</a></li>
+<li><a href="https://sonoff.tech/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-e" rel="noopener nofollow">Sonoff: ZBDongle-E (cable USB de extensión recomendado)</a></li>
+<li><a href="https://www.shelly.com/es/products/shelly-1-gen4" rel="noopener nofollow">Shelly: Shelly 1 Gen4</a></li>
+</ul>
+
+<h2 id="sigue-leyendo">Sigue leyendo</h2>
+<div class="group">
+<a class="fila" href="/articulos-editoriales/casa-inteligente-sin-internet-que-funciona-en-local"><span class="ib"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-libro"/></svg></span><span class="fila-t"><span class="eyebrow">Guía</span><strong>Casa inteligente sin internet: qué sigue funcionando</strong></span><svg class="i chev" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a>
+<a class="fila" href="/articulos-editoriales/tinaco-cisterna-inteligente-nivel-agua-bomba"><span class="ib"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-libro"/></svg></span><span class="fila-t"><span class="eyebrow">Guía</span><strong>Tinaco o cisterna inteligente: nivel de agua y bomba</strong></span><svg class="i chev" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a>
+<a class="fila" href="/articulos-editoriales/sensor-fuga-agua-evitar-inundaciones"><span class="ib"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-libro"/></svg></span><span class="fila-t"><span class="eyebrow">Guía</span><strong>Sensores de fuga de agua: cómo evitar una inundación</strong></span><svg class="i chev" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a>
+<a class="fila" href="/comparativas/shelly-1-gen4-vs-sonoff-minir4-reles-con-neutro"><span class="ib"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-balanza"/></svg></span><span class="fila-t"><span class="eyebrow">Comparativa</span><strong>Shelly 1 Gen4 vs Sonoff MINIR4: relés con neutro</strong></span><svg class="i chev" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a>
+<a class="fila" href="/comparativas/aqara-vs-sonoff-snzb-02p-sensor-temperatura-humedad"><span class="ib"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-balanza"/></svg></span><span class="fila-t"><span class="eyebrow">Comparativa</span><strong>Aqara vs Sonoff SNZB-02P: temperatura y humedad</strong></span><svg class="i chev" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a>
+</div>
+
+<div class="cta-box">
+  <p>¿Quieres ver más opciones con voltaje, clavija y compatibilidad revisados?</p>
+  <div class="links-list"><a href="/productos/" class="btn">Ver el catálogo</a><a href="/comparar" class="btn secondary"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-columnas"/></svg>Comparar productos</a></div>
+</div>
+</article>
+<p class="disclosure">Algunos enlaces de compra pueden ser de afiliado: si compras a través de ellos podemos recibir una pequeña comisión, sin coste extra para ti. No mostramos precios exactos porque cambian a diario; el rango es orientativo. En calidad de afiliado de Amazon, OfertasDomoticas.com obtiene ingresos por las compras adscritas que cumplen los requisitos aplicables.</p>
+</div>
+</main>
+<footer class="pie">
+  <div class="w pie-in">
+    <a href="/" class="brand" aria-label="OfertasDomoticas.com, ir a la portada"><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="7.5" y="5.5" width="2.4" height="7" rx="1" fill="currentColor"/><rect x="14.1" y="5.5" width="2.4" height="7" rx="1" fill="currentColor"/><path d="M9.6 17.5a2.4 2.4 0 0 1 4.8 0v1.6H9.6z" fill="currentColor"/></svg></span><span class="wm">ofertas <span>domóticas</span></span></a>
+    <p class="pie-lema">Domótica práctica para Latinoamérica: fichas verificadas, comparativas y guías para redes de 110 V y 220 V.</p>
+    <nav aria-label="Secciones">
+      <a href="/productos/">Catálogo</a><a href="/comparativas/">Comparativas</a><a href="/comparar">Comparar</a><a href="/articulos-editoriales/">Guías</a><a href="/mejores/">Qué comprar</a><a href="/paises/">Países</a><a href="/glosario">Glosario</a>
+    </nav>
+    <nav aria-label="Información">
+      <a href="/nosotros">Nosotros</a><a href="/contacto">Contacto</a><a href="/aviso-legal">Aviso legal</a><a href="/privacidad">Privacidad</a><a href="/privacidad#cookies" data-cookies>Configurar cookies</a>
+    </nav>
+    <small>© 2026 OfertasDomoticas.com</small>
+  </div>
+</footer>
+</body>
+</html>

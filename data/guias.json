@@ -6329,6 +6329,206 @@
           "url": "https://www.home-assistant.io/integrations/matter/"
         }
       ]
+    },
+    {
+      "slug": "instalar-home-assistant-raspberry-pi-principiantes",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "Cómo instalar Home Assistant en una Raspberry Pi: guía para principiantes (2026)",
+      "tituloCorto": "Instalar Home Assistant en una Raspberry Pi",
+      "descripcion": "Qué Raspberry Pi, tarjeta y fuente necesitas, cómo instalar Home Assistant paso a paso y qué conectar primero, según la guía oficial.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "Home Assistant es el sistema de domótica de código abierto que controla dispositivos de muchas marcas en local, sin depender de la nube. Necesita un equipo que quede encendido todo el día en tu casa, y una **Raspberry Pi** es la forma más común de empezar.",
+        "En esta guía resumimos, en español y paso a paso, la guía oficial de Home Assistant: qué comprar, cómo instalarlo desde tu computadora con el Home Assistant Installer y qué conectar primero. No hace falta saber programar."
+      ],
+      "secciones": [
+        {
+          "titulo": "Qué necesitas",
+          "bloques": [
+            {
+              "p": "Según la guía oficial de Home Assistant, para instalarlo en una Raspberry Pi necesitas:"
+            },
+            {
+              "tabla": {
+                "columnas": [
+                  "Pieza",
+                  "Qué pide Home Assistant",
+                  "Por qué"
+                ],
+                "filas": [
+                  [
+                    "Raspberry Pi",
+                    "Raspberry Pi 5 o Raspberry Pi 4, con al menos 2 GB de RAM",
+                    "Son los modelos que recomienda la guía oficial"
+                  ],
+                  [
+                    "Fuente de alimentación",
+                    "La adecuada para tu Raspberry Pi",
+                    "Un cargador de celular puede no dar la potencia completa, y los puertos USB de la computadora no alcanzan"
+                  ],
+                  [
+                    "Tarjeta microSD",
+                    "De al menos 32 GB, idealmente de clase A2",
+                    "Las A2 rinden mejor con las lecturas y escrituras pequeñas de Home Assistant"
+                  ],
+                  [
+                    "Lector de tarjetas",
+                    "El de tu computadora o uno USB",
+                    "Para escribir el sistema en la tarjeta"
+                  ],
+                  [
+                    "Cable de red",
+                    "Muy recomendado",
+                    "La conexión por cable es más fiable que el WiFi"
+                  ]
+                ]
+              }
+            },
+            {
+              "nota": "La Raspberry Pi no está en nuestro catálogo. Si no quieres armar nada, Home Assistant vende el **Home Assistant Green**, que viene con todo instalado: solo se conecta a la corriente y a la red."
+            },
+            {
+              "aviso": "Usa una fuente de alimentación adecuada para tu modelo de Raspberry Pi. Con una fuente que no da la potencia suficiente, el equipo puede reiniciarse o dañar la tarjeta microSD."
+            }
+          ]
+        },
+        {
+          "titulo": "La instalación paso a paso",
+          "bloques": [
+            {
+              "p": "Home Assistant usa un programa para tu computadora, el **Home Assistant Installer** (para Windows, macOS y Linux), que descarga el sistema y lo escribe en la tarjeta. Los pasos son estos:"
+            },
+            {
+              "lista": [
+                "**Descarga e instala el Home Assistant Installer** en tu computadora. En Windows pedirá permiso de administrador para escribir en la tarjeta.",
+                "**Inserta la tarjeta microSD** en la computadora. El instalador borra todo lo que tenga: copia antes lo que quieras guardar.",
+                "**Elige la tarjeta y la red.** Deja el WiFi apagado si vas a usar cable, que es lo recomendado. Si usas WiFi, Home Assistant indica que solo funcionan redes WPA2 o WPA2/WPA3 con contraseña; las redes abiertas, ocultas o solo WPA3 no.",
+                "**Instala:** el programa escribe Home Assistant OS en la tarjeta, lo verifica y la expulsa.",
+                "**Arranca la Raspberry Pi:** pon la tarjeta, conecta el cable de red al router (la misma red que tu computadora, con internet) y por último la fuente de alimentación.",
+                "**Espera unos 20 minutos:** en el primer arranque, Home Assistant descarga su última versión. El tiempo depende de tu internet.",
+                "**Abre Home Assistant** desde el navegador de tu computadora en la dirección homeassistant.local y crea tu usuario."
+              ]
+            },
+            {
+              "nota": "Si no abre, la guía oficial sugiere probar con http://homeassistant o con la dirección IP de la Raspberry Pi, que puedes ver en la lista de dispositivos de tu router."
+            }
+          ]
+        },
+        {
+          "titulo": "Qué conectar primero",
+          "bloques": [
+            {
+              "p": "Con Home Assistant funcionando, lo habitual es empezar por tres cosas:"
+            },
+            {
+              "lista": [
+                "**Lo que ya tienes en la red:** si Home Assistant encuentra dispositivos compatibles en tu casa, te propone agregarlos desde la sección de integraciones.",
+                "**Una red Zigbee propia:** con un coordinador Zigbee USB conectado a la Raspberry Pi, los sensores Zigbee funcionan en local, sin hub de marca. Sonoff recomienda usar el suyo con un cable USB de extensión para reducir interferencias.",
+                "**Relés y enchufes con control local,** que no dependan de la nube del fabricante."
+              ]
+            },
+            {
+              "oferta": "sonoff-zbdongle-e",
+              "motivo": "Coordinador Zigbee USB para conectar a la Raspberry Pi: crea tu red Zigbee en local con ZHA o Zigbee2MQTT. Úsalo con un cable USB de extensión."
+            },
+            {
+              "oferta": "sonoff-snzb-02p",
+              "motivo": "Un buen primer sensor Zigbee: temperatura y humedad, con pila de hasta 4 años y funcionamiento sin nube en Home Assistant (ZHA o Zigbee2MQTT)."
+            },
+            {
+              "oferta": "shelly-1-gen4",
+              "motivo": "Relé WiFi, Zigbee y Matter que funciona en local y tiene integración propia en Home Assistant. Su instalación eléctrica la debe hacer un electricista."
+            }
+          ]
+        },
+        {
+          "titulo": "Consejos para que no falle",
+          "bloques": [
+            {
+              "lista": [
+                "**Ponla junto al router,** con cable de red, y en un lugar ventilado.",
+                "**Usa la fuente adecuada:** es la causa más común de problemas en una Raspberry Pi.",
+                "**Haz copias de seguridad** desde Home Assistant antes de actualizar o cambiar algo grande.",
+                "**Reserva su dirección IP en el router,** para que siempre tenga la misma."
+              ]
+            },
+            {
+              "p": "Si dudas entre Home Assistant y algo más sencillo, compara antes [Apple Home y Home Assistant](/articulos-editoriales/apple-home-homekit-vs-home-assistant)."
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**Control local:** tus dispositivos siguen funcionando aunque se caiga internet.",
+        "**Muchas marcas en un solo lugar,** incluidas las que no se llevan entre sí.",
+        "**Instalación guiada** con un programa para Windows, macOS y Linux, sin escribir comandos.",
+        "**Equipo pequeño y de bajo consumo** que queda encendido todo el día."
+      ],
+      "desventajas": [
+        "**Lleva tiempo aprender** a configurarlo bien.",
+        "**Depende de una tarjeta microSD,** que puede fallar: haz copias de seguridad.",
+        "**Hay que comprar varias piezas** (Raspberry Pi, fuente, tarjeta), o pagar más por un Home Assistant Green listo.",
+        "**El acceso desde fuera de casa** necesita configurarse o un servicio de pago."
+      ],
+      "faq": [
+        {
+          "p": "¿Qué Raspberry Pi necesito para Home Assistant?",
+          "r": "Según la guía oficial, una Raspberry Pi 5 o 4 con al menos 2 GB de RAM, con su fuente adecuada y una tarjeta microSD de al menos 32 GB, idealmente A2."
+        },
+        {
+          "p": "¿Puedo usar el cargador de mi celular?",
+          "r": "Home Assistant advierte que puede no servir, porque algunos cargadores solo dan la potencia completa con los teléfonos de su marca. Usa la fuente adecuada para tu Raspberry Pi."
+        },
+        {
+          "p": "¿Cuánto tarda la instalación?",
+          "r": "Después de escribir la tarjeta, el primer arranque tarda unos 20 minutos según Home Assistant, porque descarga la última versión. Depende de tu internet."
+        },
+        {
+          "p": "¿Se puede usar por WiFi?",
+          "r": "Sí, pero la conexión por cable es más fiable y es la que recomienda Home Assistant. Por WiFi solo funcionan redes WPA2 o WPA2/WPA3 con contraseña."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: qué sumar a tu Raspberry Pi",
+        "intro": "Con Home Assistant instalado, estos son buenos primeros pasos:",
+        "perfiles": [
+          {
+            "perfil": "Quiero sensores Zigbee sin hub de marca",
+            "texto": "Un coordinador Zigbee USB conectado a la Raspberry Pi.",
+            "producto": "sonoff-zbdongle-e"
+          },
+          {
+            "perfil": "Quiero mi primer sensor",
+            "texto": "Un sensor de temperatura y humedad Zigbee, sin nube.",
+            "producto": "sonoff-snzb-02p"
+          },
+          {
+            "perfil": "Quiero automatizar una luz con control local",
+            "texto": "Un relé con integración local, instalado por un electricista.",
+            "producto": "shelly-1-gen4"
+          }
+        ],
+        "alternativa": "si no quieres armar nada, Home Assistant vende el Home Assistant Green, que viene listo para usar."
+      },
+      "fuentes": [
+        {
+          "texto": "Home Assistant: instalar en Raspberry Pi (hardware, Home Assistant Installer y primer arranque)",
+          "url": "https://www.home-assistant.io/installation/raspberrypi/"
+        },
+        {
+          "texto": "Home Assistant: opciones de instalación (Green, equipo dedicado o máquina virtual)",
+          "url": "https://www.home-assistant.io/installation/"
+        },
+        {
+          "texto": "Sonoff: ZBDongle-E (cable USB de extensión recomendado)",
+          "url": "https://sonoff.tech/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-e"
+        },
+        {
+          "texto": "Shelly: Shelly 1 Gen4",
+          "url": "https://www.shelly.com/es/products/shelly-1-gen4"
+        }
+      ]
     }
   ]
 }
