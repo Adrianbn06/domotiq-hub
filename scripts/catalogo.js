@@ -575,7 +575,8 @@ function paginaProducto(p, data, tiendas, comparativas = [], guias = [], mejores
   const enGuias = guias.filter((g) => productosDeGuia(g).includes(p.slug))
     .sort((a, b) => b.actualizado.localeCompare(a.actualizado)).slice(0, 4);
   const cat = data.categorias[p.categoria];
-  const otros = data.productos.filter((o) => o.categoria === p.categoria && o.slug !== p.slug);
+  // Los descatalogados no se ofrecen como alternativa desde otras fichas
+  const otros = data.productos.filter((o) => o.categoria === p.categoria && o.slug !== p.slug && !o.descatalogado);
   const compat = fichaCompat(p);
   if (p.notaHA) compat.find((f) => f.label === 'Home Assistant').nota = p.notaHA;
   if (p.notaMatter) compat.find((f) => f.label === 'Matter').nota = p.notaMatter;
