@@ -1164,7 +1164,41 @@
       ],
       "idealPara": "Empezar con sensores Zigbee de Sonoff sin montar Home Assistant.",
       "notaLatam": "Se alimenta por USB: sirve en cualquier país con un cargador de celular.",
-      "busqueda": "sonoff zbbridge-p zigbee bridge pro"
+      "busqueda": "sonoff zbbridge-p zigbee bridge pro",
+      "preguntas": [
+        {
+          "p": "¿Cuántos dispositivos admite?",
+          "r": "Directamente, 26: hasta 10 pueden ser dispositivos finales (como los sensores a pilas) y el resto, dispositivos con corriente que hacen de repetidores. Con repetidores llega a **128** dispositivos Zigbee en total.",
+          "fuente": {
+            "texto": "Sonoff: Zigbee Bridge Pro (ZBBridge-P), ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-bridge-pro"
+          }
+        },
+        {
+          "p": "¿Funcionan las automatizaciones sin internet?",
+          "r": "Sí: los horarios y las escenas entre dispositivos Zigbee se ejecutan en el propio hub. Necesitas WiFi para crearlas; después siguen funcionando aunque se caiga el WiFi o apagues el router.",
+          "fuente": {
+            "texto": "Sonoff: Zigbee Bridge Pro (ZBBridge-P), ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-bridge-pro"
+          }
+        },
+        {
+          "p": "¿Puede funcionar como alarma?",
+          "r": "Sí: permite crear modos de seguridad como En casa, Fuera y Noche, y hacer de central de alarma local con tus sensores.",
+          "fuente": {
+            "texto": "Sonoff: Zigbee Bridge Pro (ZBBridge-P), ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-bridge-pro"
+          }
+        },
+        {
+          "p": "¿Qué hago si no logra añadir un sensor?",
+          "r": "Sonoff sugiere acercar el sensor al hub en modo de emparejamiento, comprobar el WiFi, probar otro canal Zigbee desde los ajustes del hub y, si llegaste al límite, quitar un dispositivo a pilas y añadir uno con corriente. Algunos dispositivos de otras marcas no siguen bien el estándar Zigbee.",
+          "fuente": {
+            "texto": "Sonoff: Zigbee Bridge Pro (ZBBridge-P), ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-bridge-pro"
+          }
+        }
+      ]
     },
     {
       "slug": "aqara-hub-m2",
@@ -1203,7 +1237,41 @@
       "idealPara": "Casas con iPhone y aire acondicionado que quieren un hub completo a precio medio.",
       "notaLatam": "Se alimenta por USB 5 V: sirve en cualquier país con un cargador de celular.",
       "busqueda": "aqara hub m2",
-      "notaMatter": "Como puente Matter para dispositivos Aqara (firmware 4.0 o superior); no es router Thread."
+      "notaMatter": "Como puente Matter para dispositivos Aqara (firmware 4.0 o superior); no es router Thread.",
+      "preguntas": [
+        {
+          "p": "¿Qué código de modelo busco en la tienda?",
+          "r": "**HM2-G01**. Comprueba que el anuncio diga ese modelo.",
+          "fuente": {
+            "texto": "Aqara: especificaciones del Hub M2",
+            "url": "https://www.aqara.com/en/product/hub-m2/specs/"
+          }
+        },
+        {
+          "p": "¿Puedo conectarlo por cable?",
+          "r": "Sí: tiene puerto de red RJ45, además de WiFi de 2,4 GHz, Zigbee 3.0 y Bluetooth 5.0.",
+          "fuente": {
+            "texto": "Aqara: especificaciones del Hub M2",
+            "url": "https://www.aqara.com/en/product/hub-m2/specs/"
+          }
+        },
+        {
+          "p": "¿Qué viene en la caja?",
+          "r": "El hub, un cable Micro USB y el manual: el cargador no viene incluido. Necesita 5 V a 1 A o 2 A.",
+          "fuente": {
+            "texto": "Aqara: especificaciones del Hub M2",
+            "url": "https://www.aqara.com/en/product/hub-m2/specs/"
+          }
+        },
+        {
+          "p": "¿En qué condiciones funciona?",
+          "r": "De 5 a 50 °C y con humedad de 0 a 95 % sin condensación.",
+          "fuente": {
+            "texto": "Aqara: especificaciones del Hub M2",
+            "url": "https://www.aqara.com/en/product/hub-m2/specs/"
+          }
+        }
+      ]
     },
     {
       "slug": "aqara-hub-m3",
@@ -1243,7 +1311,33 @@
       ],
       "idealPara": "Quien quiere un hub preparado para Matter y Thread durante muchos años.",
       "notaLatam": "Alimentación por USB-C o PoE: no depende del voltaje de tu país.",
-      "busqueda": "aqara hub m3"
+      "busqueda": "aqara hub m3",
+      "preguntas": [
+        {
+          "p": "¿Se puede alimentar por el cable de red?",
+          "r": "Sí: acepta PoE (48 V), así que con un switch o adaptador PoE basta un cable de red para alimentarlo y conectarlo. También funciona con USB-C a 5 V y 2 A.",
+          "fuente": {
+            "texto": "Aqara: especificaciones del Hub M3",
+            "url": "https://www.aqara.com/en/product/hub-m3-specs/"
+          }
+        },
+        {
+          "p": "¿Funciona con WiFi de 5 GHz?",
+          "r": "Sí: a diferencia de muchos hubs, tiene WiFi de 2,4 GHz y 5 GHz, además de Zigbee, Thread y Bluetooth 5.1.",
+          "fuente": {
+            "texto": "Aqara: especificaciones del Hub M3",
+            "url": "https://www.aqara.com/en/product/hub-m3-specs/"
+          }
+        },
+        {
+          "p": "¿Qué viene en la caja?",
+          "r": "El hub, un cable USB-A a USB-C, un soporte con tornillos y tacos, y el manual. El cargador no aparece en la lista.",
+          "fuente": {
+            "texto": "Aqara: especificaciones del Hub M3",
+            "url": "https://www.aqara.com/en/product/hub-m3-specs/"
+          }
+        }
+      ]
     },
     {
       "slug": "sonoff-zbdongle-e",
@@ -1277,7 +1371,49 @@
       ],
       "idealPara": "Quien quiere montar Home Assistant y no depender de ninguna marca.",
       "notaLatam": "Se conecta por USB a tu servidor: no depende del voltaje de tu país.",
-      "busqueda": "sonoff zbdongle-e"
+      "busqueda": "sonoff zbdongle-e",
+      "preguntas": [
+        {
+          "p": "¿Necesito un cable USB de extensión?",
+          "r": "Sonoff lo recomienda mucho: alejar el dongle del puerto USB del equipo reduce las interferencias.",
+          "fuente": {
+            "texto": "Sonoff: ZBDongle-E, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-e"
+          }
+        },
+        {
+          "p": "¿Con qué software funciona?",
+          "r": "Con Home Assistant (ZHA o Zigbee2MQTT), openHAB y otras plataformas. Viene con el firmware de coordinador instalado.",
+          "fuente": {
+            "texto": "Sonoff: ZBDongle-E, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-e"
+          }
+        },
+        {
+          "p": "¿Cuántos dispositivos admite?",
+          "r": "Según Sonoff, 30 dispositivos directos en modo coordinador y más a través de repetidores; el límite total depende de la plataforma que uses.",
+          "fuente": {
+            "texto": "Sonoff: ZBDongle-E, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-e"
+          }
+        },
+        {
+          "p": "¿Puedo usar ZHA y Zigbee2MQTT con el mismo dongle?",
+          "r": "No a la vez: con un dongle usas uno u otro. Si quieres los dos, necesitas un segundo dongle, en canales Zigbee distintos.",
+          "fuente": {
+            "texto": "Sonoff: ZBDongle-E, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-e"
+          }
+        },
+        {
+          "p": "¿Sirve como repetidor?",
+          "r": "Sí, si le instalas el firmware de router con la herramienta web de Sonoff. Así ya no es coordinador: amplía la señal de otra red Zigbee.",
+          "fuente": {
+            "texto": "Sonoff: ZBDongle-E, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-e"
+          }
+        }
+      ]
     },
     {
       "slug": "gateway-tuya-zigbee",
@@ -1355,7 +1491,33 @@
       ],
       "idealPara": "Automatizar luces manteniendo tu interruptor de pared de siempre.",
       "notaLatam": "Acepta de 100 a 240 V: vale para cualquier país de la región. La instalación eléctrica debe hacerla alguien que sepa.",
-      "busqueda": "sonoff minir4"
+      "busqueda": "sonoff minir4",
+      "preguntas": [
+        {
+          "p": "¿Qué puedo conectar?",
+          "r": "Cargas resistivas de hasta **10 A**, como luces, ventiladores o cafeteras. Sonoff pide no conectar cargas inductivas (por ejemplo, motores) que superen la potencia nominal. Si no tienes experiencia con instalaciones eléctricas, contrata a un electricista.",
+          "fuente": {
+            "texto": "Sonoff: MINIR4, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-mini-extreme-wi-fi-smart-switch-minir4"
+          }
+        },
+        {
+          "p": "¿Puedo seguir usando mi interruptor de pared?",
+          "r": "Sí: acepta interruptores de pulsador, de dos vías (conmutadores) y normales. Además tiene un modo \"relé separado\" en el que el interruptor y el relé funcionan de forma independiente.",
+          "fuente": {
+            "texto": "Sonoff: MINIR4, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-mini-extreme-wi-fi-smart-switch-minir4"
+          }
+        },
+        {
+          "p": "¿Se puede instalar en un baño o afuera?",
+          "r": "No sin protección: no es resistente al agua y no debe usarse en lugares húmedos o al aire libre. Cabe en la mayoría de cajas de interruptor.",
+          "fuente": {
+            "texto": "Sonoff: MINIR4, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-mini-extreme-wi-fi-smart-switch-minir4"
+          }
+        }
+      ]
     },
     {
       "slug": "sonoff-zbmini-l2",
@@ -1395,7 +1557,33 @@
       ],
       "idealPara": "Casas con instalación antigua sin neutro en la caja del interruptor.",
       "notaLatam": "Acepta de 100 a 240 V. Con 120 V, el máximo para LED es de 150 W.",
-      "busqueda": "sonoff zbmini-l2"
+      "busqueda": "sonoff zbmini-l2",
+      "preguntas": [
+        {
+          "p": "¿Cuánta carga aguanta?",
+          "r": "Hasta **6 A**, con cargas resistivas como focos LED, incandescentes o halógenos. Funciona con focos de solo 3 W sin módulo antiparpadeo. Si no tienes experiencia con instalaciones eléctricas, contrata a un electricista.",
+          "fuente": {
+            "texto": "Sonoff: ZBMINIL2, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zbmini-extreme-zigbee-smart-switch-zbminil2"
+          }
+        },
+        {
+          "p": "¿Necesito un módulo antiparpadeo?",
+          "r": "No, y no hay que ponerlo: Sonoff advierte que no admite módulos antiparpadeo externos y que conectar uno puede dañarlo.",
+          "fuente": {
+            "texto": "Sonoff: ZBMINIL2, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zbmini-extreme-zigbee-smart-switch-zbminil2"
+          }
+        },
+        {
+          "p": "¿Repite la señal Zigbee?",
+          "r": "No: es un dispositivo final, no un repetidor. Para no parpadear y gastar poco, no reenvía la señal a otros dispositivos. Para ampliar la red Zigbee usa un enchufe o relé Zigbee con neutro.",
+          "fuente": {
+            "texto": "Sonoff: ZBMINIL2, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-zbmini-extreme-zigbee-smart-switch-zbminil2"
+          }
+        }
+      ]
     },
     {
       "slug": "shelly-1-gen4",
@@ -1438,7 +1626,41 @@
       ],
       "idealPara": "Quien quiere el relé más versátil y sin depender de la nube.",
       "notaLatam": "Acepta 110–240 V: vale para cualquier país de la región. La instalación eléctrica debe hacerla alguien que sepa.",
-      "busqueda": "shelly 1 gen4"
+      "busqueda": "shelly 1 gen4",
+      "preguntas": [
+        {
+          "p": "¿Funciona sin internet?",
+          "r": "Sí: funciona por su cuenta dentro de tu red WiFi local y tiene una página web propia para controlarlo y configurarlo. Admite horarios, escenas y acciones locales; internet solo hace falta para manejarlo desde fuera de casa.",
+          "fuente": {
+            "texto": "Shelly: Shelly 1 Gen4, ficha y especificaciones",
+            "url": "https://www.shelly.com/es/products/shelly-1-gen4"
+          }
+        },
+        {
+          "p": "¿Repite la señal Zigbee?",
+          "r": "Sí: Shelly lo indica como repetidor Zigbee. También puede ampliar el alcance del WiFi para otros dispositivos y hacer de puente para los sensores Bluetooth Shelly BLU.",
+          "fuente": {
+            "texto": "Shelly: Shelly 1 Gen4, ficha y especificaciones",
+            "url": "https://www.shelly.com/es/products/shelly-1-gen4"
+          }
+        },
+        {
+          "p": "¿Sirve para equipos de bajo voltaje?",
+          "r": "Sí: es de contacto seco (sin potencial), así que conmuta hasta 16 A a 240 V CA o 10 A a 30 V CC, por ejemplo para un portón o un timbre. Se alimenta con 110–240 V CA, 24–48 V CC o 12 V CC. Si no tienes experiencia con instalaciones eléctricas, contrata a un electricista.",
+          "fuente": {
+            "texto": "Shelly: Shelly 1 Gen4, ficha y especificaciones",
+            "url": "https://www.shelly.com/es/products/shelly-1-gen4"
+          }
+        },
+        {
+          "p": "¿Qué protección pide en el tablero?",
+          "r": "Shelly pide un interruptor termomagnético (breaker) de como máximo 16 A en el circuito.",
+          "fuente": {
+            "texto": "Shelly: Shelly 1 Gen4, ficha y especificaciones",
+            "url": "https://www.shelly.com/es/products/shelly-1-gen4"
+          }
+        }
+      ]
     },
     {
       "slug": "aqara-motion-sensor-p1",
@@ -1692,7 +1914,33 @@
       ],
       "idealPara": "Quien quiere automatizar luces sin quedar atado a un solo asistente y tiene neutro en la caja.",
       "notaLatam": "Acepta de 100 a 240 V: vale para cualquier país de la región. Si no tienes experiencia con cables, contrata a un electricista.",
-      "busqueda": "sonoff minir4m"
+      "busqueda": "sonoff minir4m",
+      "preguntas": [
+        {
+          "p": "¿Necesita cable neutro?",
+          "r": "Sí: Sonoff indica que el MINIR4M necesita neutro para instalarse y funcionar. Si tu caja no lo tiene, mira el [ZBMINI-L2](/productos/sonoff-zbmini-l2). Si no tienes experiencia con instalaciones eléctricas, contrata a un electricista.",
+          "fuente": {
+            "texto": "Sonoff: MINIR4M, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-mini-extreme-wi-fi-smart-switch-matter-enabled"
+          }
+        },
+        {
+          "p": "¿Cuánta potencia aguanta?",
+          "r": "Hasta 10 A, unos 2400 W a 240 V; en una red de 120 V, 10 A equivalen a unos 1200 W.",
+          "fuente": {
+            "texto": "Sonoff: MINIR4M, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-mini-extreme-wi-fi-smart-switch-matter-enabled"
+          }
+        },
+        {
+          "p": "¿Con qué asistentes funciona?",
+          "r": "Con Matter se añade a Apple Home, Alexa, Google Home, SmartThings y otros ecosistemas compatibles con Matter.",
+          "fuente": {
+            "texto": "Sonoff: MINIR4M, ficha y preguntas frecuentes",
+            "url": "https://sonoff.tech/products/sonoff-mini-extreme-wi-fi-smart-switch-matter-enabled"
+          }
+        }
+      ]
     },
     {
       "slug": "moes-zs-eub",
@@ -1775,7 +2023,33 @@
       ],
       "idealPara": "Cajas con dos luces o un motor de cortina que necesitan dos salidas.",
       "notaLatam": "Acepta de 100 a 240 V: vale para cualquier país de la región. Si no tienes experiencia con cables, contrata a un electricista.",
-      "busqueda": "sonoff dualr3 lite"
+      "busqueda": "sonoff dualr3 lite",
+      "preguntas": [
+        {
+          "p": "¿Sirve para cortinas?",
+          "r": "Sí: tiene un modo motor para controlar cortinas o persianas motorizadas, además del modo con dos canales independientes. En modo motor admite motores de 10 a 240 W (1 A). Si no tienes experiencia con instalaciones eléctricas, contrata a un electricista.",
+          "fuente": {
+            "texto": "Sonoff: DUALR3 / DUALR3 Lite, ficha y especificaciones",
+            "url": "https://sonoff.tech/products/sonoff-dualr3-dualr3-lite-dual-relay-two-way-power-metering-smart-switch"
+          }
+        },
+        {
+          "p": "¿Mide el consumo?",
+          "r": "El DUALR3 Lite no: la medición por canal es solo del DUALR3. Revisa el modelo exacto, porque se venden en la misma página.",
+          "fuente": {
+            "texto": "Sonoff: DUALR3 / DUALR3 Lite, ficha y especificaciones",
+            "url": "https://sonoff.tech/products/sonoff-dualr3-dualr3-lite-dual-relay-two-way-power-metering-smart-switch"
+          }
+        },
+        {
+          "p": "¿Cuánta carga aguanta?",
+          "r": "Hasta 10 A por canal y 15 A entre los dos (cargas resistivas).",
+          "fuente": {
+            "texto": "Sonoff: DUALR3 / DUALR3 Lite, ficha y especificaciones",
+            "url": "https://sonoff.tech/products/sonoff-dualr3-dualr3-lite-dual-relay-two-way-power-metering-smart-switch"
+          }
+        }
+      ]
     },
     {
       "slug": "tapo-p125m",
@@ -2003,7 +2277,41 @@
       ],
       "idealPara": "Quien quiere empezar fácil con el aire acondicionado y el televisor, y quizá sumar luego más productos SwitchBot.",
       "notaLatam": "Se alimenta por USB (5 V): sirve en 110–127 V y en 220 V con un cargador de celular. Solo funciona con WiFi de 2,4 GHz.",
-      "busqueda": "switchbot hub mini"
+      "busqueda": "switchbot hub mini",
+      "preguntas": [
+        {
+          "p": "¿Funciona solo por Bluetooth?",
+          "r": "No: necesita WiFi (solo de 2,4 GHz). Sin WiFi no se pueden registrar ni manejar los controles remotos.",
+          "fuente": {
+            "texto": "SwitchBot: Hub Mini, ficha y preguntas frecuentes",
+            "url": "https://www.switch-bot.com/products/switchbot-hub-mini"
+          }
+        },
+        {
+          "p": "¿Qué cargador necesito?",
+          "r": "Cualquier cargador USB de 5 V y 1 A o 2 A, con cable Micro USB. No viene en la caja.",
+          "fuente": {
+            "texto": "SwitchBot: Hub Mini, ficha y preguntas frecuentes",
+            "url": "https://www.switch-bot.com/products/switchbot-hub-mini"
+          }
+        },
+        {
+          "p": "¿Gasta muchos datos?",
+          "r": "Muy pocos: SwitchBot indica 159 kB por hora. Si además conecta a la nube sensores Bluetooth de SwitchBot, se suman 159 kB por hora por cada uno.",
+          "fuente": {
+            "texto": "SwitchBot: Hub Mini, ficha y preguntas frecuentes",
+            "url": "https://www.switch-bot.com/products/switchbot-hub-mini"
+          }
+        },
+        {
+          "p": "¿Puedo tener varios en una cuenta?",
+          "r": "Sí: puedes añadir varios Hub Mini a la misma cuenta, incluso en redes WiFi distintas (por ejemplo, en dos casas), y manejarlos todos desde el celular.",
+          "fuente": {
+            "texto": "SwitchBot: Hub Mini, ficha y preguntas frecuentes",
+            "url": "https://www.switch-bot.com/products/switchbot-hub-mini"
+          }
+        }
+      ]
     },
     {
       "slug": "control-ir-tuya-wifi",
