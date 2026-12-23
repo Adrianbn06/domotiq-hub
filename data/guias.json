@@ -6129,6 +6129,206 @@
           "url": "https://www.aqara.com/en/product/motion-sensor-p1/specs/"
         }
       ]
+    },
+    {
+      "slug": "apple-home-homekit-vs-home-assistant",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "Apple Home (HomeKit) vs Home Assistant: facilidad y privacidad o control total (2026)",
+      "tituloCorto": "Apple Home vs Home Assistant: cuál elegir",
+      "descripcion": "Apple Home es fácil y privado si tienes iPhone; Home Assistant da control total y local. Diferencias, qué necesita cada uno y cuál te conviene.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "Si tienes iPhone, la app **Casa (Apple Home)** viene instalada y funciona sin que tengas que aprender nada técnico. **Home Assistant**, en cambio, es un sistema de código abierto que instalas en tu propio equipo y que te deja controlar casi cualquier dispositivo, de casi cualquier marca, sin depender de la nube. Los dos ponen la privacidad por delante, pero de formas muy distintas.",
+        "En esta guía comparamos cómo funciona cada uno por debajo, qué necesitas para empezar, cómo se llevan con Matter, Thread y Zigbee y para qué perfil conviene cada uno, con datos de la documentación de Apple y de Home Assistant."
+      ],
+      "secciones": [
+        {
+          "titulo": "Cómo funciona cada uno por debajo",
+          "bloques": [
+            {
+              "h3": "Apple Home: una central y la nube de Apple, cifrada"
+            },
+            {
+              "p": "Apple Home necesita una **central de la casa**: un HomePod, un HomePod mini o un Apple TV. Según Apple, la central permite el control remoto, compartir el control con otras personas y las automatizaciones, y es obligatoria para agregar accesorios Matter; los accesorios Thread necesitan una central con Thread, como el HomePod mini o un Apple TV 4K compatible."
+            },
+            {
+              "p": "En privacidad, Apple describe en su documentación de seguridad que la app Casa usa iCloud y la seguridad del dispositivo para proteger y sincronizar los datos **sin exponerlos a Apple**, y que las órdenes que mandas desde fuera de casa viajan a la central **cifradas de extremo a extremo**."
+            },
+            {
+              "h3": "Home Assistant: todo en un equipo de tu casa"
+            },
+            {
+              "p": "Home Assistant se define como un sistema de domótica de código abierto que pone **primero el control local y la privacidad**. Corre en un equipo que queda encendido todo el día en tu casa, y las integraciones con tus dispositivos se ejecutan ahí. Para entrar desde fuera de casa sin abrir puertos en el router existe **Home Assistant Link**, un servicio opcional de pago de sus creadores."
+            },
+            {
+              "p": "Home Assistant indica tres formas de instalarlo: comprar un **Home Assistant Green**, que viene listo para usar; instalarlo en un **equipo dedicado**, como una Raspberry Pi o un mini PC; o agregarlo a un equipo que ya tienes, en una máquina virtual."
+            }
+          ]
+        },
+        {
+          "titulo": "Matter, Thread y Zigbee en cada uno",
+          "bloques": [
+            {
+              "tabla": {
+                "columnas": [
+                  "",
+                  "Apple Home",
+                  "Home Assistant"
+                ],
+                "filas": [
+                  [
+                    "Qué necesitas",
+                    "iPhone y una central (HomePod, HomePod mini o Apple TV)",
+                    "Un equipo siempre encendido (Green, Raspberry Pi o mini PC)"
+                  ],
+                  [
+                    "Matter",
+                    "Sí, con una central",
+                    "Sí, con su integración Matter"
+                  ],
+                  [
+                    "Thread",
+                    "Con una central que tenga Thread, como el HomePod mini",
+                    "Con un router de borde Thread, propio o de otra marca"
+                  ],
+                  [
+                    "Zigbee",
+                    "No directo: a través de un puente (por ejemplo, un hub Aqara)",
+                    "Sí, con un coordinador Zigbee USB"
+                  ],
+                  [
+                    "Dónde corre",
+                    "En la central y en iCloud, con cifrado",
+                    "En tu equipo, en local"
+                  ],
+                  [
+                    "Dificultad",
+                    "Baja",
+                    "Media o alta"
+                  ]
+                ]
+              }
+            },
+            {
+              "p": "Un detalle técnico de Home Assistant: para Thread puede usar un router de borde de otra marca, como un HomePod mini o un Nest Hub, solo para acceder a la red de radio. Según Home Assistant, la comunicación entre su controlador Matter y los dispositivos va **cifrada**, y el router de borde solo pasa los datos, sin poder leerlos."
+            },
+            {
+              "oferta": "eve-energy-matter",
+              "motivo": "Enchufe Matter sobre Thread con medición de consumo que funciona con Apple Home y con Home Assistant, según su ficha. Necesita un router de borde Thread."
+            },
+            {
+              "oferta": "aqara-hub-m3",
+              "motivo": "Hub Zigbee, router de borde Thread y controlador Matter en uno: lleva sensores Zigbee a Apple Home o a Home Assistant a través de Matter."
+            }
+          ]
+        },
+        {
+          "titulo": "Cuál conviene en Latinoamérica",
+          "bloques": [
+            {
+              "lista": [
+                "**Tienes iPhone y quieres algo que funcione sin pelearte:** Apple Home, sumando una central. Elige dispositivos con Matter o compatibles con la app Casa; Apple tiene una lista en su página de México.",
+                "**Quieres mezclar marcas baratas, Zigbee y control local:** Home Assistant, con un coordinador Zigbee USB. Requiere tiempo para aprender.",
+                "**Te importa que la casa siga funcionando si se cae internet:** Home Assistant ejecuta en local; Apple Home también ejecuta automatizaciones en la central, pero el acceso desde fuera depende de internet.",
+                "**No quieres elegir para siempre:** usa dispositivos con Matter. Se pueden compartir entre Apple Home y Home Assistant al mismo tiempo."
+              ]
+            },
+            {
+              "aviso": "Los dos ecosistemas necesitan que cada aparato sea de tu voltaje y tu clavija. Revisa la guía de [voltaje, clavija y rosca](/articulos-editoriales/voltaje-clavija-rosca-antes-de-comprar-domotica-latinoamerica) antes de comprar."
+            },
+            {
+              "p": "Si te decides por Home Assistant y vas a usar una Raspberry Pi, empieza por la guía de [Thread y los Border Routers](/articulos-editoriales/thread-border-router-que-es-y-cual-necesitas) para entender qué radio necesitas."
+            },
+            {
+              "oferta": "sonoff-zbdongle-e",
+              "motivo": "Coordinador Zigbee USB para Home Assistant: suma sensores y relés Zigbee de muchas marcas, 100 % en local con ZHA o Zigbee2MQTT."
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**Apple Home es fácil:** viene en el iPhone y no exige conocimientos técnicos.",
+        "**Apple cifra los datos** y las órdenes remotas viajan cifradas de extremo a extremo, según Apple.",
+        "**Home Assistant es local y abierto:** controla dispositivos de muchas marcas sin depender de la nube.",
+        "**Los dos hablan Matter:** puedes compartir dispositivos entre ambos."
+      ],
+      "desventajas": [
+        "**Apple Home exige una central** (HomePod, HomePod mini o Apple TV) para casi todo.",
+        "**Apple Home no maneja Zigbee directo:** necesitas un puente.",
+        "**Home Assistant pide tiempo:** hay que instalarlo, mantenerlo y aprender a usarlo.",
+        "**El acceso remoto fácil de Home Assistant es de pago** (Home Assistant Link) o exige configurarlo por tu cuenta."
+      ],
+      "faq": [
+        {
+          "p": "¿Necesito un Apple TV o un HomePod para usar Apple Home?",
+          "r": "Para casi todo, sí: según Apple, la central es la que permite el control remoto, compartir el control y las automatizaciones, y es obligatoria para agregar accesorios Matter."
+        },
+        {
+          "p": "¿Home Assistant funciona sin internet?",
+          "r": "Sí: corre en un equipo de tu casa y prioriza el control local. Internet solo hace falta para entrar desde fuera o para dispositivos que dependen de la nube de su fabricante."
+        },
+        {
+          "p": "¿Puedo usar Apple Home y Home Assistant a la vez?",
+          "r": "Sí, con dispositivos Matter, que pueden compartirse entre varias plataformas al mismo tiempo."
+        },
+        {
+          "p": "¿En qué se instala Home Assistant?",
+          "r": "En un Home Assistant Green, que viene listo, en un equipo dedicado como una Raspberry Pi o un mini PC, o en una máquina virtual en un equipo que ya tengas."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: cuál elegir según tu perfil",
+        "intro": "La pregunta clave es cuánto tiempo quieres dedicarle:",
+        "perfiles": [
+          {
+            "perfil": "Tengo iPhone y quiero algo simple",
+            "texto": "Apple Home con una central y dispositivos Matter.",
+            "producto": "eve-energy-matter"
+          },
+          {
+            "perfil": "Quiero sensores Zigbee en Apple Home o en Home Assistant",
+            "texto": "Un hub que los comparta por Matter.",
+            "producto": "aqara-hub-m3"
+          },
+          {
+            "perfil": "Quiero control total y local",
+            "texto": "Home Assistant con un coordinador Zigbee USB.",
+            "producto": "sonoff-zbdongle-e"
+          }
+        ],
+        "alternativa": "si todavía dudas entre asistentes, compara antes [Alexa, Google Home y Apple Home](/articulos-editoriales/alexa-vs-google-home-vs-homekit)."
+      },
+      "fuentes": [
+        {
+          "texto": "Apple Soporte: configurar una central de la casa (HomePod, Apple TV, Matter y Thread)",
+          "url": "https://support.apple.com/es-lamr/102557"
+        },
+        {
+          "texto": "Apple Platform Security: seguridad de las comunicaciones de HomeKit (cifrado de extremo a extremo)",
+          "url": "https://support.apple.com/guide/security/homekit-communication-security-sec3a881ccb1/web"
+        },
+        {
+          "texto": "Apple México: accesorios compatibles con la app Casa",
+          "url": "https://www.apple.com/mx/home-app/accessories/"
+        },
+        {
+          "texto": "Home Assistant: página principal (código abierto, control local y privacidad)",
+          "url": "https://www.home-assistant.io/"
+        },
+        {
+          "texto": "Home Assistant: instalación (Green, equipo dedicado o máquina virtual)",
+          "url": "https://www.home-assistant.io/installation/"
+        },
+        {
+          "texto": "Home Assistant Link: acceso remoto sin abrir puertos (servicio de pago)",
+          "url": "https://www.home-assistant.io/cloud/"
+        },
+        {
+          "texto": "Home Assistant: integración Matter (routers de borde Thread de otras marcas, cifrado)",
+          "url": "https://www.home-assistant.io/integrations/matter/"
+        }
+      ]
     }
   ]
 }
