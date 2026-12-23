@@ -15,7 +15,7 @@ import { leerMejores } from './mejores.js';
 // ─── CONTENIDO EDITABLE ───────────────────────────────────────────────────────
 const SELECCION = [
   ['sonoff-s26r2', 'El enchufe WiFi más barato, con versión para la clavija de casi cada país.'],
-  ['tapo-l535e', 'Foco de color con Matter y 1100 lm para países de 110–120 V.'],
+  ['tapo-l535e', 'Foco de color con Matter y 1055 lm para países de 110–120 V.'],
   ['tapo-l530e', 'La misma idea para países de 220–240 V.'],
   ['sonoff-snzb-04p', 'Sensor de puerta Zigbee con pila de más de 5 años.'],
   ['aqara-hub-m3', 'El hub más completo: Zigbee, Thread y Matter en uno.'],

@@ -122,6 +122,8 @@ Cómo leer la lista:
 
 ## Hechos
 
+- [x] (2026-12-22) Fichas más completas, parte 2: preguntas con fuente del fabricante en 8 fichas (Sonoff S31, Tapo P115, Tapo P125M, Kasa EP25, Aqara Smart Plug, Eve Energy, Tapo L535E y Tapo L530E). Corrección: el Tapo L535E da 1055 lm según TP-Link (no 1100), cambiado en su ficha, la portada, la guía de inicio, dos comparativas y la guía de compra de focos de 110 V
+
 - [x] (2026-12-18) Fichas más completas: secciones "¿Funciona en tu país?" y "Qué necesitas para usarlo" en las 38 fichas, y 3–5 preguntas con fuente del fabricante en los 8 sensores. Corrección: el Sonoff SNZB-02P, SNZB-03P y SNZB-04P sí funcionan con Apple Home a través de un puente Matter (y sus 3 comparativas). El glosario ya tiene la marca `<main>`
 
 (La tarea programada mueve aquí los temas terminados.)

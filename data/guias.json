@@ -7,7 +7,7 @@
       "tituloCorto": "Qué es la domótica y cómo empezar con poco (2026)",
       "descripcion": "Qué es la domótica, cómo funciona por dentro (WiFi, Zigbee, Matter) y un kit inicial por menos de 50 USD revisado para el voltaje de tu país.",
       "publicado": "2026-03-15",
-      "actualizado": "2026-10-07",
+      "actualizado": "2026-12-22",
       "intro": [
         "Quieres que la lámpara se encienda sola al anochecer o apagar el ventilador desde el trabajo, pero cada video que ves empieza con un hub caro, cables y aplicaciones que no conoces. El problema real casi nunca es el dinero: es **comprar el aparato equivocado** para tu voltaje, tu clavija o tu WiFi.",
         "En esta guía analizamos qué es la domótica, cómo funciona por dentro (protocolos, topologías de red y lógica de automatización) y con qué kit empezar por menos de 50 USD sin romper paredes. Revisamos cada dato en la web del fabricante y también te decimos los contras."
@@ -222,7 +222,7 @@
             },
             {
               "oferta": "tapo-l535e",
-              "motivo": "Foco de color con Matter, 1100 lúmenes y rosca E26 para redes de 120 V. Si tu país es de 220 V, el Tapo L530E (E27) es de 220–240 V pero no tiene Matter; TP-Link vende en otros mercados una L535E de 220–240 V con rosca E27."
+              "motivo": "Foco de color con Matter, 1055 lúmenes y rosca E26 para redes de 120 V. Si tu país es de 220 V, el Tapo L530E (E27) es de 220–240 V pero no tiene Matter; TP-Link vende en otros mercados una L535E de 220–240 V con rosca E27."
             },
             {
               "h3": "Seguridad eléctrica"

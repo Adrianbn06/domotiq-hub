@@ -96,13 +96,13 @@
       "titulo": "Mejores focos inteligentes para 110–127 V (rosca E26) en 2026",
       "tituloCorto": "Mejores focos inteligentes para 110 V (2026)",
       "descripcion": "Focos o bombillas inteligentes E26 para México, Centroamérica, Colombia, Ecuador y Venezuela: el más luminoso, el más barato con Matter y el más completo.",
-      "actualizado": "2026-11-27",
+      "actualizado": "2026-12-22",
       "intro": [
         "En los países de 110–127 V los focos inteligentes tienen que ser de **120 V con rosca E26**, la misma de los focos comunes de estilo estadounidense. Hay buenas opciones sin hub y con Matter a precio bajo.",
         "Aquí ordenamos los focos de nuestro catálogo que sirven para 110–127 V según lo que buscas: más luz, Matter y Apple Home, o el ecosistema más completo. La selección sale de las especificaciones de cada fabricante, no de pruebas propias."
       ],
       "seleccion": [
-        { "perfil": "El más luminoso con Matter a precio bajo", "producto": "tapo-l535e", "motivo": "Da 1100 lm, tiene buena reproducción de color (CRI ≥ 90) y certificación Matter, así que funciona con Apple Home. Está en el rango de precio más bajo y no necesita hub." },
+        { "perfil": "Muy luminoso, con Matter y a precio bajo", "producto": "tapo-l535e", "motivo": "Da 1055 lm, tiene buena reproducción de color (CRI ≥ 90) y certificación Matter, así que funciona con Apple Home. Está en el rango de precio más bajo y no necesita hub." },
         { "perfil": "Barato, con Matter y de la empresa de Hue", "producto": "wiz-a19-color", "motivo": "800 lm, color y blancos regulables, compatible con Matter y sin hub. Lo fabrica Signify, la misma empresa de Philips Hue." },
         { "perfil": "El más completo, si no te importa pagar más", "producto": "philips-hue-white-color-a19", "motivo": "Hasta 1100 lm, funciona con todos los asistentes y con Matter, y usa Zigbee, que no recarga el WiFi. Es la opción más cara y el Hue Bridge es casi obligatorio para sacarle partido." }
       ],
@@ -111,7 +111,7 @@
           "titulo": "Qué mirar antes de comprar un foco inteligente para 110 V",
           "parrafos": [
             "**Voltaje y rosca.** Busca 120 V (o un rango que lo incluya) y rosca E26. Un foco de 220–240 V con rosca E27 no es para tu red, aunque la rosca parezca igual.",
-            "**La luz.** 800 lm equivalen más o menos a un foco de 60 W, y 1100 lm a uno de 75 W, según los fabricantes. Para una sala o una cocina conviene el más luminoso.",
+            "**La luz.** 800 lm equivalen más o menos a un foco de 60 W, y entre 1055 y 1100 lm a uno de 75 W, según los fabricantes. Para una sala o una cocina conviene el más luminoso.",
             "**WiFi o Zigbee.** Los WiFi (Tapo, WiZ) no necesitan hub, pero muchos focos WiFi pueden saturar un router básico. Hue usa Zigbee y con el Hue Bridge no recarga tu WiFi. Lo comparamos en [focos WiFi baratos vs Zigbee de marca](/comparativas/focos-wifi-baratos-vs-zigbee-hue).",
             "**Apple Home.** Los tres funcionan con Apple Home: Hue de forma directa, y el Tapo L535E y el WiZ A19 a través de Matter. Si dudas entre los tres, mira la [comparativa WiZ vs Tapo vs Philips Hue](/comparativas/focos-inteligentes-wiz-vs-tapo-vs-philips-hue)."
           ]
