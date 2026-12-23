@@ -2349,6 +2349,151 @@
       "idealPara": "Quien busca lo más barato para controlar un aire acondicionado o televisor y acepta elegir bien al vendedor.",
       "notaLatam": "Se alimenta por USB: sirve en 110–127 V y en 220 V con un cargador de celular. Revisa en la ficha de cada vendedor que el modelo sea para WiFi de 2,4 GHz y el alcance infrarrojo, porque varían entre marcas.",
       "busqueda": "control remoto infrarrojo wifi tuya smart life"
+    },
+    {
+      "slug": "aqara-fp1e",
+      "nombre": "Aqara Presence Sensor FP1E",
+      "marca": "Aqara",
+      "categoria": "sensor",
+      "tipoSensor": "Presencia (radar mmWave de 60–61 GHz)",
+      "protocolos": [
+        "Zigbee"
+      ],
+      "hub": "Hub Aqara con Zigbee (por ejemplo M2 o M3)",
+      "app": "Aqara Home",
+      "bateria": "Sin pilas: alimentación por cable USB-A de 5 V y 1 A (el cargador no viene incluido)",
+      "alcance": "Hasta 6 m (según reseña de Matter Alpha)",
+      "compat": {
+        "alexa": "sin-confirmar",
+        "google": "sin-confirmar",
+        "homekit": "sin-confirmar",
+        "matter": "via-hub",
+        "homeAssistant": "si"
+      },
+      "notaHA": "Zigbee2MQTT lo lista como compatible, con presencia, distancia y sensibilidad.",
+      "precio": 2,
+      "resumen": "Sensor de presencia con radar mmWave que detecta a una persona aunque esté quieta. Funciona por Zigbee y va conectado a la corriente por USB.",
+      "pros": [
+        "Detecta presencia aunque la persona esté quieta, algo que un sensor de movimiento común no hace",
+        "Zigbee: no ocupa un lugar en el WiFi del router",
+        "Se puede instalar en pared, techo o esquina"
+      ],
+      "contras": [
+        "Necesita un hub Aqara con Zigbee",
+        "Va conectado por USB-A: hay que tener un tomacorriente cerca y comprar el cargador de 5 V",
+        "No distingue cuántas personas hay ni tiene zonas, ni sensor de luz (según Matter Alpha)",
+        "Detectar que la persona se fue tarda unos 30 segundos en las pruebas de esa reseña"
+      ],
+      "idealPara": "Baños, escritorios o salas donde la luz se apaga por quedarte quieto con un sensor de movimiento común.",
+      "notaLatam": "El sensor funciona a 5 V; el cargador USB no viene incluido, así que elige uno que sirva con el voltaje y la clavija de tu país (110–127 V o 220 V). El código de modelo es PS-S03D / PS-S03E; confirma en la tienda cuál es el de tu región.",
+      "busqueda": "aqara presence sensor fp1e",
+      "preguntas": [
+        {
+          "p": "¿Qué alimentación necesita?",
+          "r": "Aqara indica una entrada de 5 V y 1 A con conector USB-A. No funciona con pilas, y la reseña de Matter Alpha apunta que el cargador no viene en la caja.",
+          "fuente": {
+            "texto": "Aqara: especificaciones del Presence Sensor FP1E",
+            "url": "https://www.aqara.com/en/product/presence-sensor-fp1e-specs/"
+          }
+        },
+        {
+          "p": "¿Qué radar usa y qué modelo es?",
+          "r": "Según Aqara, un radar de 60–61 GHz y Zigbee. Los códigos de modelo son PS-S03D y PS-S03E.",
+          "fuente": {
+            "texto": "Aqara: especificaciones del Presence Sensor FP1E",
+            "url": "https://www.aqara.com/en/product/presence-sensor-fp1e-specs/"
+          }
+        },
+        {
+          "p": "¿Detecta a alguien que no se mueve?",
+          "r": "Sí: Aqara dice que detecta a una persona en movimiento o quieta y cuánto tiempo lleva así.",
+          "fuente": {
+            "texto": "Aqara: Presence Sensor FP1E",
+            "url": "https://www.aqara.com/en/product/presence-sensor-fp1e/"
+          }
+        },
+        {
+          "p": "¿Se puede usar con Matter?",
+          "r": "Aqara habla de \"Matter over Bridge\": se conecta al hub Aqara por Zigbee y el hub lo comparte por Matter. No es un dispositivo Matter directo.",
+          "fuente": {
+            "texto": "Matter Alpha: reseña del Aqara FP1E",
+            "url": "https://www.matteralpha.com/review/aqara-fp1e-presence-sensor-review"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "aqara-fp2",
+      "nombre": "Aqara Presence Sensor FP2",
+      "marca": "Aqara",
+      "categoria": "sensor",
+      "tipoSensor": "Presencia (radar mmWave) con zonas y sensor de luz",
+      "protocolos": [
+        "WiFi 2,4 GHz",
+        "Bluetooth"
+      ],
+      "hub": "No requiere hub Aqara para conectarse a otros ecosistemas",
+      "app": "Aqara Home",
+      "bateria": "Sin pilas: alimentación constante por USB-C (5 V y 1 A según Aqara)",
+      "alcance": "Una habitación de hasta 40 m²",
+      "compat": {
+        "alexa": "si",
+        "google": "si",
+        "homekit": "si",
+        "matter": "sin-confirmar",
+        "homeAssistant": "si"
+      },
+      "notaHA": "Aqara lo anuncia compatible con Home Assistant.",
+      "precio": 3,
+      "resumen": "Sensor de presencia con radar mmWave que divide la habitación en hasta 30 zonas, sigue hasta 5 personas y lleva sensor de luz.",
+      "pros": [
+        "Zonas dentro de la habitación: puedes distinguir el sofá del escritorio",
+        "Detecta hasta 5 personas a la vez (mejor con 3 o menos, según Aqara)",
+        "Sensor de luz integrado y compatibilidad con Alexa, Google Home y HomeKit sin hub Aqara"
+      ],
+      "contras": [
+        "Es el más caro de la comparación y va conectado a la corriente",
+        "La detección de caídas exige montarlo en el techo, y las zonas y varias personas piden montarlo en pared",
+        "Matter: Aqara solo lo menciona como compatibilidad futura, sin detalles",
+        "Para automatizaciones locales necesita otros dispositivos Aqara o compatibles con Apple Home"
+      ],
+      "idealPara": "Salas o dormitorios donde quieres automatizar según en qué parte del cuarto está la persona.",
+      "notaLatam": "El sensor funciona a 5 V por USB-C; el cargador se elige según tu red (110–127 V o 220 V). Aqara lista los modelos PS-S02D y PS-S02E; confirma en la tienda cuál se vende en tu país.",
+      "busqueda": "aqara presence sensor fp2",
+      "preguntas": [
+        {
+          "p": "¿Cómo se conecta y se alimenta?",
+          "r": "Usa WiFi de 2,4 GHz (802.11 b/g/n) y Bluetooth 4.2, y se alimenta con 5 V y 1 A por USB-C. Aqara indica que debe estar siempre conectado a la corriente.",
+          "fuente": {
+            "texto": "Aqara: especificaciones del Presence Sensor FP2",
+            "url": "https://www.aqara.com/en/product/presence-sensor-fp2/specs/"
+          }
+        },
+        {
+          "p": "¿Cuánto cubre y cuántas personas detecta?",
+          "r": "Aqara dice que monitorea una habitación de hasta 40 m², con hasta 30 zonas y hasta 5 personas a la vez.",
+          "fuente": {
+            "texto": "Aqara: Presence Sensor FP2",
+            "url": "https://www.aqara.com/en/product/presence-sensor-fp2/"
+          }
+        },
+        {
+          "p": "¿Necesito un hub Aqara?",
+          "r": "Aqara indica que para usarlo en otros ecosistemas no hace falta hub Aqara. Las automatizaciones locales sí requieren otros dispositivos Aqara o compatibles con Apple Home.",
+          "fuente": {
+            "texto": "Aqara: Presence Sensor FP2",
+            "url": "https://www.aqara.com/en/product/presence-sensor-fp2/"
+          }
+        },
+        {
+          "p": "¿Detecta caídas?",
+          "r": "Sí, pero solo con el sensor montado en el techo.",
+          "fuente": {
+            "texto": "Aqara: Presence Sensor FP2",
+            "url": "https://www.aqara.com/en/product/presence-sensor-fp2/"
+          }
+        }
+      ]
     }
   ]
 }

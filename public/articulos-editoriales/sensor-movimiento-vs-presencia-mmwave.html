@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Sensor de movimiento vs presencia mmWave: cuál elegir</title>
+  <meta name="description" content="La luz se apaga mientras sigues en el cuarto: sensor de movimiento PIR vs presencia mmWave, cómo funcionan, sus límites y cuál conviene en cada caso.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.ofertasdomoticas.com/articulos-editoriales/sensor-movimiento-vs-presencia-mmwave">
+  <meta property="og:title" content="Sensor de movimiento vs presencia mmWave: cuál elegir">
+  <meta property="og:description" content="La luz se apaga mientras sigues en el cuarto: sensor de movimiento PIR vs presencia mmWave, cómo funcionan, sus límites y cuál conviene en cada caso.">
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2026-12-23">
+  <meta property="article:modified_time" content="2026-12-23">
+  <meta property="og:updated_time" content="2026-12-23">
+  <meta property="og:url" content="https://www.ofertasdomoticas.com/articulos-editoriales/sensor-movimiento-vs-presencia-mmwave">
+  <meta property="og:image" content="https://www.ofertasdomoticas.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="es_LA">
+  <meta property="og:site_name" content="OfertasDomoticas.com">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f6f6f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400..800&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/assets/catalogo.css">
+  <script src="/analytics.js" defer></script>
+  <script src="/assets/pais.js" defer></script>
+
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.ofertasdomoticas.com/"},{"@type":"ListItem","position":2,"name":"Guías","item":"https://www.ofertasdomoticas.com/articulos-editoriales/"},{"@type":"ListItem","position":3,"name":"Sensor de movimiento vs presencia mmWave: cuál elegir","item":"https://www.ofertasdomoticas.com/articulos-editoriales/sensor-movimiento-vs-presencia-mmwave"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Sensor de movimiento vs sensor de presencia mmWave: diferencias y cuál comprar","description":"La luz se apaga mientras sigues en el cuarto: sensor de movimiento PIR vs presencia mmWave, cómo funcionan, sus límites y cuál conviene en cada caso.","datePublished":"2026-12-23","dateModified":"2026-12-23","inLanguage":"es","image":"https://www.ofertasdomoticas.com/og-image.png","author":{"@type":"Organization","name":"OfertasDomoticas.com","url":"https://www.ofertasdomoticas.com"},"publisher":{"@type":"Organization","name":"OfertasDomoticas.com","url":"https://www.ofertasdomoticas.com"},"mainEntityOfPage":"https://www.ofertasdomoticas.com/articulos-editoriales/sensor-movimiento-vs-presencia-mmwave"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Un sensor de presencia reemplaza a uno de movimiento?","acceptedAnswer":{"@type":"Answer","text":"No siempre. En pasillos y entradas un sensor de movimiento a pilas es más práctico y barato; el de presencia conviene donde te quedas quieto."}},{"@type":"Question","name":"¿Detecta mascotas el FP1E?","acceptedAnswer":{"@type":"Answer","text":"Aqara dice que filtra la interferencia de mascotas, vidrio, espejos y aparatos eléctricos. Pruébalo en tu casa y ajusta la sensibilidad."}},{"@type":"Question","name":"¿Necesito hub para un sensor de presencia?","acceptedAnswer":{"@type":"Answer","text":"El FP1E sí: usa Zigbee con un hub Aqara. El FP2 se conecta por WiFi y, según Aqara, no pide hub Aqara para otros ecosistemas."}},{"@type":"Question","name":"¿Funciona a pilas un sensor de presencia?","acceptedAnswer":{"@type":"Answer","text":"Los dos de Aqara que revisamos, no: se conectan a la corriente por USB."}}]}</script>
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false"><defs>
+<linearGradient id="g-plastico" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E3E6EB"/></linearGradient>
+<linearGradient id="g-metal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A3A8B0"/><stop offset=".45" stop-color="#F1F2F4"/><stop offset="1" stop-color="#989DA6"/></linearGradient>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+<symbol id="i-chev-r" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+<symbol id="i-chev-d" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol>
+<symbol id="i-alerta" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol>
+<symbol id="i-verificado" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-ayuda" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></symbol>
+<symbol id="i-prohibido" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></symbol>
+<symbol id="i-enchufe" viewBox="0 0 24 24"><path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/></symbol>
+<symbol id="i-infrarrojo" viewBox="0 0 24 24"><path d="M12 20h.01"/><path d="M2 8.82a15 15 0 0 1 20 0"/><path d="M5 12.859a10 10 0 0 1 14 0"/><path d="M8.5 16.429a5 5 0 0 1 7 0"/></symbol>
+<symbol id="i-bombilla" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></symbol>
+<symbol id="i-sensor" viewBox="0 0 24 24"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/></symbol>
+<symbol id="i-hub" viewBox="0 0 24 24"><rect width="20" height="8" x="2" y="14" rx="2"/><path d="M6.01 18H6"/><path d="M10.01 18H10"/><path d="M15 10v4"/><path d="M17.84 7.17a4 4 0 0 0-5.66 0"/><path d="M20.66 4.34a8 8 0 0 0-11.31 0"/></symbol>
+<symbol id="i-interruptor" viewBox="0 0 24 24"><rect width="20" height="12" x="2" y="6" rx="6"/><circle cx="16" cy="12" r="2"/></symbol>
+<symbol id="i-wifi" viewBox="0 0 24 24"><path d="M12 20h.01"/><path d="M2 8.82a15 15 0 0 1 20 0"/><path d="M5 12.859a10 10 0 0 1 14 0"/><path d="M8.5 16.429a5 5 0 0 1 7 0"/></symbol>
+<symbol id="i-red" viewBox="0 0 24 24"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></symbol>
+<symbol id="i-casa" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+<symbol id="i-columnas" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M12 3v18"/></symbol>
+<symbol id="i-libro" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol>
+<symbol id="i-balanza" viewBox="0 0 24 24"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></symbol>
+<symbol id="i-brujula" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"/></symbol>
+<symbol id="i-externo" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+<symbol id="i-globo" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
+<symbol id="i-lapiz" viewBox="0 0 24 24"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/><path d="m15 5 4 4"/></symbol>
+<symbol id="i-calendario" viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></symbol>
+<symbol id="i-actualizado" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></symbol>
+<symbol id="i-reloj" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="i-bolsa" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></symbol>
+<symbol id="i-rayo" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol>
+<symbol id="i-ubicacion" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="i-cambiar" viewBox="0 0 24 24"><path d="M8 3 4 7l4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/></symbol>
+<symbol id="i-mas" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+<symbol id="i-buscar" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+</defs></svg>
+<script type="application/json" id="od-paises">[{"nombre":"México","codigo":"MX","v":"127","clavijas":"A, B","grupo":"110"},{"nombre":"Centroamérica y Rep. Dominicana","codigo":"CA","v":"120","clavijas":"A, B","grupo":"110"},{"nombre":"Colombia","codigo":"CO","v":"120","clavijas":"A, B","grupo":"110"},{"nombre":"Venezuela","codigo":"VE","v":"120","clavijas":"A, B","grupo":"110"},{"nombre":"Ecuador","codigo":"EC","v":"120","clavijas":"A, B","grupo":"110"},{"nombre":"Perú","codigo":"PE","v":"220","clavijas":"A, B, C","grupo":"220"},{"nombre":"Bolivia","codigo":"BO","v":"220","clavijas":"A, B, C","grupo":"220"},{"nombre":"Chile","codigo":"CL","v":"220","clavijas":"C, L","grupo":"220"},{"nombre":"Argentina","codigo":"AR","v":"220","clavijas":"I","grupo":"220"},{"nombre":"Uruguay","codigo":"UY","v":"220","clavijas":"C, F, L","grupo":"220"},{"nombre":"Paraguay","codigo":"PY","v":"220","clavijas":"A, B, C, N","grupo":"220"},{"nombre":"Brasil","codigo":"BR","v":"127/220","clavijas":"C, N","grupo":"br"}]</script>
+<header class="top">
+  <div class="top-in">
+    <a href="/" class="brand" aria-label="OfertasDomoticas.com, ir a la portada"><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="7.5" y="5.5" width="2.4" height="7" rx="1" fill="currentColor"/><rect x="14.1" y="5.5" width="2.4" height="7" rx="1" fill="currentColor"/><path d="M9.6 17.5a2.4 2.4 0 0 1 4.8 0v1.6H9.6z" fill="currentColor"/></svg></span><span class="wm">ofertas <span>domóticas</span></span></a>
+    <button type="button" class="chip-pais" data-abrir-pais aria-expanded="false" hidden><svg class="i" aria-hidden="true" focusable="false"><use href="#i-ubicacion"/></svg><span data-chip-pais>Tu país</span></button>
+    <nav aria-label="Principal">
+      <a href="/productos/">Catálogo</a>
+      <a href="/comparativas/">Comparativas</a>
+      <a href="/comparar">Comparar</a>
+      <a href="/articulos-editoriales/" aria-current="page">Guías</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="w">
+<div class="bc"><a href="/">Inicio</a> › <a href="/articulos-editoriales/">Guías</a> › Sensor de movimiento vs presencia mmWave: cuál elegir</div>
+<article class="article guia">
+<span class="article-badge"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-brujula"/></svg>Guía práctica · 2026</span>
+<h1>Sensor de movimiento vs sensor de presencia mmWave: diferencias y cuál comprar</h1>
+<div class="meta">
+  <span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-lapiz"/></svg>Equipo OfertasDomoticas</span>
+  <span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-calendario"/></svg>23 de diciembre de 2026</span>
+  <span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-actualizado"/></svg>Actualizado el 23 de diciembre de 2026</span>
+  <span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-reloj"/></svg>6 min de lectura</span>
+</div>
+<p class="lead">Estás sentado en el baño o trabajando en el escritorio, la luz se apaga y tienes que agitar el brazo para que vuelva. Es el síntoma clásico de un <strong>sensor de movimiento</strong> usado donde hace falta un <strong>sensor de presencia</strong>. Parecen lo mismo, pero detectan cosas distintas.</p>
+<p class="lead">Analizamos cómo funciona cada tecnología por debajo, qué límites tiene y en qué cuartos conviene cada una, con los datos publicados por Aqara y fuentes técnicas. Si todavía no tienes hub, revisa antes <a href="/articulos-editoriales/que-es-un-hub-domotico-cuando-lo-necesitas">qué es un hub domótico y cuándo lo necesitas</a>.</p>
+
+<nav class="toc" aria-label="Tabla de contenidos">
+  <p class="toc-title">Tabla de contenidos</p>
+  <ol>
+    <li><a href="#como-funciona-un-sensor-de-movimiento-pir">Cómo funciona un sensor de movimiento (PIR)</a></li>
+    <li><a href="#como-funciona-un-sensor-de-presencia-mmwave">Cómo funciona un sensor de presencia mmWave</a></li>
+    <li><a href="#latencia-red-y-protocolo-zigbee-frente-a-wifi">Latencia, red y protocolo: Zigbee frente a WiFi</a></li>
+    <li><a href="#que-comprar-segun-el-cuarto-y-que-revisar-en-latinoamerica">Qué comprar según el cuarto (y qué revisar en Latinoamérica)</a></li>
+    <li><a href="#ventajas-y-desventajas">Ventajas y desventajas</a></li>
+    <li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li>
+    <li><a href="#veredicto">Qué sensor elegir según tu perfil</a></li>
+  </ol>
+</nav>
+
+<h2 id="como-funciona-un-sensor-de-movimiento-pir">Cómo funciona un sensor de movimiento (PIR)</h2>
+<p>PIR significa infrarrojo pasivo. El sensor no emite nada: <strong>mide la radiación infrarroja</strong> que llega a su vista y reacciona a los <strong>cambios</strong>. Una lente de plástico divide el campo en zonas sensibles e insensibles, y cuando un cuerpo caliente cruza de una zona a otra la señal sube y baja y se activa el aviso (Wikipedia, Passive infrared sensor).</p>
+<p>De ahí sale su gran límite: una señal que cambia despacio se ignora. Una persona que se queda <strong>quieta</strong> no cruza zonas, así que el sensor deja de verla y la luz se apaga aunque estés ahí.</p>
+<h3>Otros límites de los PIR</h3>
+<ul>
+<li><strong>Solo movimiento:</strong> detecta que algo se movió, no quién ni qué fue.</li>
+<li><strong>Fuentes de calor y luz:</strong> faros o el sol directo pueden provocar falsas alarmas, y el aire de un aire acondicionado sobre una ventana también.</li>
+<li><strong>Vidrio:</strong> el infrarrojo no lo atraviesa bien, así que no &quot;ve&quot; a través de una ventana.</li>
+</ul>
+<p>A cambio, un PIR es barato y funciona <strong>a pilas</strong>. Por ejemplo, el Aqara Motion Sensor P1 usa dos pilas CR2450 y ofrece unos 170° de ángulo y hasta unos 7 m de distancia, según Aqara; además lleva sensor de luz para encender solo de noche.</p>
+<div class="product-card">
+  <a class="stage pc-stage k-sensor" href="/productos/aqara-motion-sensor-p1" tabindex="-1" aria-hidden="true"><svg class="ill" viewBox="0 0 200 230" aria-hidden="true" focusable="false"><rect x="52" y="28" width="64" height="172" rx="15" fill="url(#g-plastico)" stroke="#D3D7DE" stroke-width="1.5"/><circle cx="84" cy="54" r="4.5" fill="#5C95FF"/><rect x="66" y="178" width="36" height="4" rx="2" fill="#DDE0E6"/><rect x="128" y="64" width="30" height="102" rx="11" fill="url(#g-plastico)" stroke="#D3D7DE" stroke-width="1.5"/></svg></a>
+  <div class="pc-body">
+    <span class="product-badge"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-bolsa"/></svg>En nuestro catálogo</span>
+    <p class="product-name"><a href="/productos/aqara-motion-sensor-p1">Aqara Motion Sensor P1</a></p>
+    <div class="badges"><span class="badge">Zigbee 3.0</span></div>
+    <p>Es un sensor de movimiento Zigbee a pilas con sensor de luz y tiempo de espera ajustable. Va bien en pasillos, entradas y escaleras, donde pasas sin quedarte. Funciona con un hub Aqara.</p>
+  </div>
+  <a href="/productos/aqara-motion-sensor-p1" class="btn sm">Ver ficha y dónde comprar<svg class="i" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a>
+</div>
+
+<h2 id="como-funciona-un-sensor-de-presencia-mmwave">Cómo funciona un sensor de presencia mmWave</h2>
+<p>Un sensor de presencia mmWave es un <strong>radar</strong> de ondas milimétricas. A diferencia del PIR, sí emite: los modelos de Aqara que revisamos trabajan en la banda de 60 GHz (60–61 GHz el FP1E y 60–64 GHz el FP2, según sus fichas técnicas). Texas Instruments también ofrece chips de 60 GHz pensados para detectar movimiento, presencia y distancia.</p>
+<p>Como no depende del calor del cuerpo, Aqara afirma que el FP1E detecta a una persona <strong>en movimiento o quieta</strong>, y el FP2 detecta presencia aunque no te muevas. Por eso es la opción para salas, dormitorios, baños y escritorios, donde pasas mucho tiempo casi sin moverte.</p>
+<h3>Qué cambia entre un FP1E y un FP2</h3>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">Característica</th><th scope="col">Aqara FP1E</th><th scope="col">Aqara FP2</th></tr></thead>
+<tbody>
+<tr><td>Conexión</td><td>Zigbee (con hub Aqara)</td><td>WiFi 2,4 GHz y Bluetooth</td></tr>
+<tr><td>Alimentación</td><td>USB-A, 5 V y 1 A</td><td>USB-C, 5 V y 1 A</td></tr>
+<tr><td>Alcance indicado</td><td>Hasta 6 m (reseña de Matter Alpha)</td><td>Habitación de hasta 40 m² (Aqara)</td></tr>
+<tr><td>Varias personas y zonas</td><td>No (según Matter Alpha)</td><td>Hasta 5 personas y 30 zonas (Aqara)</td></tr>
+<tr><td>Sensor de luz</td><td>No (según Matter Alpha)</td><td>Sí</td></tr>
+<tr><td>Caídas</td><td>No</td><td>Sí, solo montado en el techo</td></tr>
+</tbody>
+</table></div>
+<div class="product-card">
+  <a class="stage pc-stage k-sensor" href="/productos/aqara-fp1e" tabindex="-1" aria-hidden="true"><svg class="ill" viewBox="0 0 200 230" aria-hidden="true" focusable="false"><rect x="52" y="28" width="64" height="172" rx="15" fill="url(#g-plastico)" stroke="#D3D7DE" stroke-width="1.5"/><circle cx="84" cy="54" r="4.5" fill="#5C95FF"/><rect x="66" y="178" width="36" height="4" rx="2" fill="#DDE0E6"/><rect x="128" y="64" width="30" height="102" rx="11" fill="url(#g-plastico)" stroke="#D3D7DE" stroke-width="1.5"/></svg></a>
+  <div class="pc-body">
+    <span class="product-badge"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-bolsa"/></svg>En nuestro catálogo</span>
+    <p class="product-name"><a href="/productos/aqara-fp1e">Aqara Presence Sensor FP1E</a></p>
+    <div class="badges"><span class="badge">Zigbee</span></div>
+    <p>Es el sensor de presencia más sencillo de Aqara: Zigbee, sin zonas ni sensor de luz, pero detecta personas quietas. Necesita hub Aqara y un cargador USB-A de 5 V que no viene incluido.</p>
+  </div>
+  <a href="/productos/aqara-fp1e" class="btn sm">Ver ficha y dónde comprar<svg class="i" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a>
+</div>
+
+<h2 id="latencia-red-y-protocolo-zigbee-frente-a-wifi">Latencia, red y protocolo: Zigbee frente a WiFi</h2>
+<p>Un sensor Zigbee forma parte de una <strong>red en malla</strong> de baja potencia con el hub y no ocupa un lugar en el WiFi del router. El FP2 va por WiFi de 2,4 GHz: es un cliente más del router, pero a cambio no necesita hub Aqara para integrarse con otros ecosistemas, según Aqara. Para entender mejor la diferencia, mira <a href="/articulos-editoriales/zigbee-vs-zwave-vs-wifi-2026">Zigbee vs Z-Wave vs WiFi</a>.</p>
+<p>Los radares también tienen un compromiso en la <strong>detección de ausencia</strong>: la reseña de Matter Alpha midió unos 30 segundos hasta que el FP1E marcó que la persona se había ido. Es normal que un sensor de presencia espere antes de apagar la luz, para no apagarla con alguien presente.</p>
+<div class="highlight con-icono"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-bombilla"/></svg><div>Si usas el FP2 para varias zonas o varias personas, Aqara indica que debe montarse en pared; para detectar caídas debe ir en el techo. No se pueden usar las dos funciones a la vez con la misma instalación.</div></div>
+<div class="product-card">
+  <a class="stage pc-stage k-sensor" href="/productos/aqara-fp2" tabindex="-1" aria-hidden="true"><svg class="ill" viewBox="0 0 200 230" aria-hidden="true" focusable="false"><rect x="52" y="28" width="64" height="172" rx="15" fill="url(#g-plastico)" stroke="#D3D7DE" stroke-width="1.5"/><circle cx="84" cy="54" r="4.5" fill="#5C95FF"/><rect x="66" y="178" width="36" height="4" rx="2" fill="#DDE0E6"/><rect x="128" y="64" width="30" height="102" rx="11" fill="url(#g-plastico)" stroke="#D3D7DE" stroke-width="1.5"/></svg></a>
+  <div class="pc-body">
+    <span class="product-badge"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-bolsa"/></svg>En nuestro catálogo</span>
+    <p class="product-name"><a href="/productos/aqara-fp2">Aqara Presence Sensor FP2</a></p>
+    <div class="badges"><span class="badge">WiFi 2,4 GHz</span><span class="badge">Bluetooth</span></div>
+    <p>Es el sensor de presencia con zonas, hasta 5 personas y sensor de luz. Cuesta más y necesita corriente, pero es el único de la guía que distingue en qué parte del cuarto estás.</p>
+  </div>
+  <a href="/productos/aqara-fp2" class="btn sm">Ver ficha y dónde comprar<svg class="i" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a>
+</div>
+
+<h2 id="que-comprar-segun-el-cuarto-y-que-revisar-en-latinoamerica">Qué comprar según el cuarto (y qué revisar en Latinoamérica)</h2>
+<div class="table-wrap"><table>
+<thead><tr><th scope="col">Lugar</th><th scope="col">Mejor opción</th><th scope="col">Por qué</th></tr></thead>
+<tbody>
+<tr><td>Pasillo, escalera, entrada</td><td>Sensor de movimiento (PIR)</td><td>Pasas sin quedarte y funciona a pilas</td></tr>
+<tr><td>Baño, escritorio, sala</td><td>Presencia mmWave</td><td>Te quedas quieto y la luz debe mantenerse</td></tr>
+<tr><td>Dormitorio</td><td>Presencia mmWave</td><td>Evita que la luz se apague mientras lees; revisa la sensibilidad para no activarla con tu pareja al lado</td></tr>
+<tr><td>Cuarto con ventanas al sol</td><td>Presencia mmWave</td><td>El sol directo puede engañar a un PIR</td></tr>
+</tbody>
+</table></div>
+<h3>Voltaje y clavija</h3>
+<p>Los sensores de presencia revisados funcionan a <strong>5 V por USB</strong>, así que lo que debes revisar es el <strong>cargador</strong>: que su etiqueta sirva con la red de tu país (110–127 V en México, Centroamérica, Colombia, Ecuador y Venezuela; 220 V en Perú, Chile, Argentina, Bolivia, Uruguay y Paraguay) y que la clavija encaje en tu tomacorriente. El FP1E no trae cargador. Aqara lista modelos distintos por región (PS-S03D y PS-S03E para el FP1E; PS-S02D y PS-S02E para el FP2), así que confirma el tuyo en la tienda.</p>
+<div class="warning con-icono"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-alerta"/></svg><div>El radar de 60 GHz emite ondas. En la ficha del FP2, Aqara indica una potencia máxima de salida de 20 dBm y aclara que esa cifra es para la región de la UE. Si te preocupa, revisa la ficha del modelo que vendan en tu país.</div></div>
+
+<h2 id="ventajas-y-desventajas">Ventajas y desventajas</h2>
+<div class="proscons">
+  <div><h3>Ventajas</h3><div class="group">
+<div class="fila"><span class="ib ok"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span><span class="fila-t"><strong><strong>Presencia real:</strong> el mmWave mantiene la luz encendida mientras estás quieto.</strong></span></div>
+<div class="fila"><span class="ib ok"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span><span class="fila-t"><strong><strong>El PIR sigue siendo muy bueno</strong> en pasillos: barato, a pilas y con sensor de luz.</strong></span></div>
+<div class="fila"><span class="ib ok"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span><span class="fila-t"><strong><strong>Zigbee no carga el WiFi</strong> (FP1E y P1); el FP2 evita comprar un hub Aqara para otros ecosistemas.</strong></span></div>
+  </div></div>
+  <div><h3>Desventajas</h3><div class="group">
+<div class="fila"><span class="ib bad"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-x"/></svg></span><span class="fila-t"><strong><strong>Los de presencia necesitan corriente:</strong> no van a pilas y hay que tener un tomacorriente cerca.</strong></span></div>
+<div class="fila"><span class="ib bad"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-x"/></svg></span><span class="fila-t"><strong><strong>Un PIR apaga la luz si te quedas quieto</strong> y puede dispararse con calor o sol directo.</strong></span></div>
+<div class="fila"><span class="ib bad"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-x"/></svg></span><span class="fila-t"><strong><strong>Detectar ausencia tarda:</strong> un sensor mmWave espera antes de apagar.</strong></span></div>
+<div class="fila"><span class="ib bad"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-x"/></svg></span><span class="fila-t"><strong><strong>El FP2 es el más caro</strong> y sus funciones avanzadas piden montaje distinto (pared o techo).</strong></span></div>
+  </div></div>
+</div>
+
+<h2 id="preguntas-frecuentes">Preguntas frecuentes</h2>
+<details class="faq"><summary>¿Un sensor de presencia reemplaza a uno de movimiento?</summary><p>No siempre. En pasillos y entradas un sensor de movimiento a pilas es más práctico y barato; el de presencia conviene donde te quedas quieto.</p></details>
+<details class="faq"><summary>¿Detecta mascotas el FP1E?</summary><p>Aqara dice que filtra la interferencia de mascotas, vidrio, espejos y aparatos eléctricos. Pruébalo en tu casa y ajusta la sensibilidad.</p></details>
+<details class="faq"><summary>¿Necesito hub para un sensor de presencia?</summary><p>El FP1E sí: usa Zigbee con un hub Aqara. El FP2 se conecta por WiFi y, según Aqara, no pide hub Aqara para otros ecosistemas.</p></details>
+<details class="faq"><summary>¿Funciona a pilas un sensor de presencia?</summary><p>Los dos de Aqara que revisamos, no: se conectan a la corriente por USB.</p></details>
+
+<h2 id="veredicto">Qué sensor elegir según tu perfil</h2>
+<p>La regla corta: movimiento (PIR) donde pasas, presencia (mmWave) donde te quedas.</p>
+<div class="profile-grid">
+  <div class="profile-card">
+    <p class="profile-title">Pasillos, escaleras y entradas</p>
+    <p></p>
+    <a href="/productos/aqara-motion-sensor-p1">Ver Aqara Motion Sensor P1</a>
+  </div>
+  <div class="profile-card">
+    <p class="profile-title">Baño o escritorio con hub Aqara</p>
+    <p></p>
+    <a href="/productos/aqara-fp1e">Ver Aqara Presence Sensor FP1E</a>
+  </div>
+  <div class="profile-card">
+    <p class="profile-title">Sala o dormitorio con automatizaciones por zona</p>
+    <p></p>
+    <a href="/productos/aqara-fp2">Ver Aqara Presence Sensor FP2</a>
+  </div>
+</div>
+<div class="highlight con-icono"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-bombilla"/></svg><div><strong>Mejor alternativa:</strong> Si no quieres un radar, puedes combinar un sensor de movimiento con un tiempo de espera más largo; la luz seguirá apagándose si te quedas quieto, pero con menos molestia.</div></div>
+
+<h2 id="fuentes">Fuentes</h2>
+<ul class="small">
+<li><a href="https://en.wikipedia.org/wiki/Passive_infrared_sensor" rel="noopener nofollow">Wikipedia: Passive infrared sensor</a></li>
+<li><a href="https://www.ti.com/sensors/mmwave-radar/overview.html" rel="noopener nofollow">Texas Instruments: sensores de radar mmWave</a></li>
+<li><a href="https://www.aqara.com/en/product/motion-sensor-p1/specs/" rel="noopener nofollow">Aqara: Motion Sensor P1, especificaciones</a></li>
+<li><a href="https://www.aqara.com/en/product/presence-sensor-fp1e/" rel="noopener nofollow">Aqara: Presence Sensor FP1E</a></li>
+<li><a href="https://www.aqara.com/en/product/presence-sensor-fp1e-specs/" rel="noopener nofollow">Aqara: Presence Sensor FP1E, especificaciones</a></li>
+<li><a href="https://www.aqara.com/en/product/presence-sensor-fp2/" rel="noopener nofollow">Aqara: Presence Sensor FP2</a></li>
+<li><a href="https://www.aqara.com/en/product/presence-sensor-fp2/specs/" rel="noopener nofollow">Aqara: Presence Sensor FP2, especificaciones</a></li>
+<li><a href="https://www.matteralpha.com/review/aqara-fp1e-presence-sensor-review" rel="noopener nofollow">Matter Alpha: reseña del Aqara FP1E</a></li>
+<li><a href="https://www.zigbee2mqtt.io/devices/FP1E.html" rel="noopener nofollow">Zigbee2MQTT: Aqara FP1E</a></li>
+</ul>
+
+<h2 id="sigue-leyendo">Sigue leyendo</h2>
+<div class="group">
+<a class="fila" href="/articulos-editoriales/que-es-la-domotica-como-empezar-menos-50"><span class="ib"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-libro"/></svg></span><span class="fila-t"><span class="eyebrow">Guía</span><strong>Qué es la domótica y cómo empezar con poco (2026)</strong></span><svg class="i chev" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a>
+<a class="fila" href="/articulos-editoriales/wifi-se-cae-dispositivos-inteligentes-canales-2-4-ghz"><span class="ib"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-libro"/></svg></span><span class="fila-t"><span class="eyebrow">Guía</span><strong>Por qué se cae el WiFi con dispositivos inteligentes</strong></span><svg class="i chev" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a>
+<a class="fila" href="/articulos-editoriales/primera-rutina-alexa-desde-cero"><span class="ib"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-libro"/></svg></span><span class="fila-t"><span class="eyebrow">Guía</span><strong>Primera rutina en Alexa desde cero: paso a paso</strong></span><svg class="i chev" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a>
+<a class="fila" href="/comparativas/aqara-motion-p1-vs-sonoff-snzb-03p-sensor-movimiento"><span class="ib"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-balanza"/></svg></span><span class="fila-t"><span class="eyebrow">Comparativa</span><strong>Aqara Motion P1 vs Sonoff SNZB-03P</strong></span><svg class="i chev" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a>
+<a class="fila" href="/comparativas/aqara-t1-vs-sonoff-snzb-04p-sensor-puerta"><span class="ib"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-balanza"/></svg></span><span class="fila-t"><span class="eyebrow">Comparativa</span><strong>Aqara T1 vs Sonoff SNZB-04P</strong></span><svg class="i chev" aria-hidden="true" focusable="false"><use href="#i-chev-r"/></svg></a>
+</div>
+
+<div class="cta-box">
+  <p>¿Quieres ver más opciones con voltaje, clavija y compatibilidad revisados?</p>
+  <div class="links-list"><a href="/productos/" class="btn">Ver el catálogo</a><a href="/comparar" class="btn secondary"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-columnas"/></svg>Comparar productos</a></div>
+</div>
+</article>
+<p class="disclosure">Algunos enlaces de compra pueden ser de afiliado: si compras a través de ellos podemos recibir una pequeña comisión, sin coste extra para ti. No mostramos precios exactos porque cambian a diario; el rango es orientativo. En calidad de afiliado de Amazon, OfertasDomoticas.com obtiene ingresos por las compras adscritas que cumplen los requisitos aplicables.</p>
+</div>
+</main>
+<footer class="pie">
+  <div class="w pie-in">
+    <a href="/" class="brand" aria-label="OfertasDomoticas.com, ir a la portada"><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="7.5" y="5.5" width="2.4" height="7" rx="1" fill="currentColor"/><rect x="14.1" y="5.5" width="2.4" height="7" rx="1" fill="currentColor"/><path d="M9.6 17.5a2.4 2.4 0 0 1 4.8 0v1.6H9.6z" fill="currentColor"/></svg></span><span class="wm">ofertas <span>domóticas</span></span></a>
+    <p class="pie-lema">Domótica práctica para Latinoamérica: fichas verificadas, comparativas y guías para redes de 110 V y 220 V.</p>
+    <nav aria-label="Secciones">
+      <a href="/productos/">Catálogo</a><a href="/comparativas/">Comparativas</a><a href="/comparar">Comparar</a><a href="/articulos-editoriales/">Guías</a><a href="/mejores/">Qué comprar</a><a href="/paises/">Países</a><a href="/glosario">Glosario</a>
+    </nav>
+    <nav aria-label="Información">
+      <a href="/nosotros">Nosotros</a><a href="/contacto">Contacto</a><a href="/aviso-legal">Aviso legal</a><a href="/privacidad">Privacidad</a><a href="/privacidad#cookies" data-cookies>Configurar cookies</a>
+    </nav>
+    <small>© 2026 OfertasDomoticas.com</small>
+  </div>
+</footer>
+</body>
+</html>

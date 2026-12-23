@@ -26,7 +26,6 @@ Cómo leer la lista:
 
 ### Bloque 2 — Clima, agua, energía y asistentes
 
-- [ ] T036 Guía: sensores de movimiento vs sensores de presencia (mmWave): diferencias y cuándo usar cada uno
 - [ ] T037 Guía: cómo bajar la factura de luz con automatización (cuánto se ahorra de verdad, sin promesas exageradas)
 - [ ] T038 Guía: sensores de fuga de agua: el aparato que evita inundaciones (requiere T008)
 - [ ] T039 Guía: SmartThings vs Tuya / Smart Life: comparativa de ecosistemas
@@ -122,6 +121,7 @@ Cómo leer la lista:
 
 ## Hechos
 
+- [x] (2026-12-23) T036 Guía: sensores de movimiento vs sensores de presencia (mmWave): diferencias y cuándo usar cada uno (con fichas nuevas del Aqara FP1E y FP2)
 - [x] (2026-12-22) «Quiénes somos» ampliado (261 → 707 palabras): qué hay en el sitio (cifras que salen de los datos), cómo verificamos cada dato, qué no hacemos, política de correcciones con dos ejemplos reales, uso de la IA y financiación. Sin nombre propio (decisión del dueño)
 
 - [x] (2026-12-22) Páginas por país con datos propios: aduana oficial de cada país (10 de 12), tienda Amazon local (México y Brasil) y el sello de seguridad que hay que buscar (México NOM, Colombia RETIE, Chile SEC, Uruguay Ursea, Brasil Anatel), y hasta 2 preguntas frecuentes más por país
