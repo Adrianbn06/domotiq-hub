@@ -7,7 +7,7 @@
 
 import fs from 'fs';
 import path from 'path';
-import { pagina, tituloSeo, AVISO_AFILIADOS } from './catalogo.js';
+import { pagina, tituloSeo, AVISO_AFILIADOS, PAISES } from './catalogo.js';
 
 const ACTUALIZADO = '3 de octubre de 2026';
 const CORREO = 'casainteligente06@hotmail.com';
@@ -96,33 +96,57 @@ const PAGINAS = {
 
   nosotros: {
     title: tituloSeo('Sobre nosotros y cómo trabajamos'),
-    description: 'Quiénes somos, cómo verificamos las especificaciones de cada producto, cómo se financia el sitio y por qué ponemos el foco en el voltaje de Latinoamérica.',
-    body: `<div class="bc"><a href="/">Inicio</a> › Nosotros</div>
+    description: 'Quiénes somos, cómo verificamos cada dato, cómo corregimos los errores, cómo usamos la IA y cómo se financia el sitio.',
+    // Las cifras salen de los datos en cada build (ver generarPaginas), para que nunca queden viejas
+    body: (n) => `<div class="bc"><a href="/">Inicio</a> › Nosotros</div>
 <article class="article">
 <h1>Sobre OfertasDomoticas.com</h1>
 <p class="lead">Somos un sitio de domótica práctica para Latinoamérica. Queremos que puedas automatizar tu casa sin comprar algo que no funcione en tu país, sin pagar de más y sin depender de reseñas pensadas para Estados Unidos o Europa.</p>
 
-<h2>Cómo trabajamos</h2>
+<h2>Qué encontrarás aquí</h2>
+<p>Hoy el sitio reúne <strong>${n.productos} fichas de producto</strong>, ${n.comparativas} comparativas, ${n.guias} guías prácticas, ${n.mejores} guías de compra por red eléctrica y páginas para ${n.paises} países de la región, además de un <a href="/comparar">comparador</a> y un <a href="/glosario">glosario</a>. Todo está escrito en español neutro y pensado para las dos redes eléctricas de Latinoamérica: 110–127 V y 220 V.</p>
+
+<h2>Quiénes somos</h2>
+<p>OfertasDomoticas.com es un proyecto pequeño e independiente, hecho desde Latinoamérica. Empezamos a construirlo en marzo de 2026 y firmamos nuestros textos como «Equipo OfertasDomoticas». No somos una tienda: no vendemos productos ni gestionamos pedidos, envíos ni garantías.</p>
+<p>Lo hacemos porque muchas reseñas de domótica en español dan por hecho la red y las tiendas de España o de Estados Unidos. Aquí cada ficha te dice si el producto sirve con la red de tu país y qué versión pedir.</p>
+
+<h2>Cómo verificamos cada dato</h2>
+<ol>
+  <li><strong>Primero, el fabricante.</strong> Voltaje, protocolo, batería, carga máxima y compatibilidad salen de la ficha técnica, el manual o las preguntas frecuentes oficiales. Solo si el fabricante no lo publica usamos tiendas o reseñas serias.</li>
+  <li><strong>Lo que no se confirma no se escribe.</strong> Si una compatibilidad no aparece en ninguna fuente fiable, la ficha dice «sin confirmar» en vez de suponerla.</li>
+  <li><strong>Fuentes a la vista.</strong> Cada pregunta frecuente de una ficha enlaza a su fuente, y las guías y comparativas terminan con la lista de fuentes que usamos.</li>
+  <li><strong>Revisión automática antes de publicar.</strong> El sistema que genera el sitio se niega a publicarlo si una comparativa cita un producto que no está en el catálogo, si hay un enlace interno roto, si una compatibilidad tiene un valor no permitido o si un texto quedó con formato sin convertir.</li>
+  <li><strong>Fecha en cada página.</strong> Las fichas dicen cuándo se actualizaron sus datos, y las guías y comparativas, su fecha de revisión.</li>
+</ol>
+
+<h2>Lo que no hacemos</h2>
 <ul class="verdict">
-  <li><strong>Datos verificados.</strong> Cada especificación (voltaje, protocolo, batería, carga máxima, compatibilidad) sale de fuentes del fabricante o de tiendas serias. Lo que no podemos confirmar lo marcamos como «sin confirmar» en lugar de suponerlo.</li>
-  <li><strong>Pensado para tu red eléctrica.</strong> Indicamos siempre si un producto es para 110–120 V o 220–240 V y qué clavija usa, porque es el error de compra más común en la región.</li>
-  <li><strong>Sin precios inventados.</strong> No mostramos descuentos ni precios exactos: cambian a diario. Solo un rango orientativo y el enlace a la tienda.</li>
-  <li><strong>También los contras.</strong> Cada ficha y comparativa incluye desventajas y para quién no es buena idea.</li>
-  <li><strong>Herramientas de IA, con revisión.</strong> Usamos herramientas de inteligencia artificial para investigar y redactar. Cada publicación se revisa antes de salir y lista las fuentes que se usaron.</li>
+  <li><strong>No decimos que probamos lo que no probamos.</strong> No tenemos un laboratorio: analizamos especificaciones y documentación oficial, y lo decimos así.</li>
+  <li><strong>No inventamos precios.</strong> No mostramos descuentos ni precios exactos, porque cambian a diario: solo un rango orientativo y el enlace a la tienda.</li>
+  <li><strong>No escondemos los contras.</strong> Cada ficha y comparativa incluye desventajas y para quién no es buena idea.</li>
+  <li><strong>No cobramos a las marcas.</strong> Ninguna marca paga por aparecer ni revisa nuestros textos antes de publicarlos.</li>
 </ul>
 
+<h2>Cómo corregimos los errores</h2>
+<p>Cuando encontramos un error, lo corregimos en todas las páginas donde aparece y actualizamos su fecha. Dos ejemplos de diciembre de 2026:</p>
+<ul>
+  <li><strong>Luminosidad del <a href="/productos/tapo-l535e">Tapo L535E</a>.</strong> El catálogo decía 1100 lúmenes y TP-Link indica 1055. Lo cambiamos en la ficha, la portada, una guía, dos comparativas y una guía de compra, y dejamos de presentarlo como el foco más luminoso.</li>
+  <li><strong>Apple Home en los sensores Sonoff.</strong> Las fichas del <a href="/productos/sonoff-snzb-02p">SNZB-02P</a>, el <a href="/productos/sonoff-snzb-03p">SNZB-03P</a> y el <a href="/productos/sonoff-snzb-04p">SNZB-04P</a> decían que no eran compatibles; Sonoff indica que sí lo son con un puente Matter. Corregimos las tres fichas y tres comparativas.</li>
+</ul>
+<p>Si ves un dato mal o un producto que cambió de versión, escríbenos a ${correo} con el enlace de la página y, si puedes, la fuente. Lo revisamos y, si tienes razón, lo corregimos.</p>
+
+<h2>Cómo usamos la inteligencia artificial</h2>
+<p>Usamos herramientas de inteligencia artificial para buscar documentación de los fabricantes, ordenar datos y redactar borradores. Ningún dato se publica sin su fuente, y cada cambio se revisa antes de salir. Las herramientas ayudan a ir más rápido; la regla de no publicar nada sin fuente es la misma.</p>
+
 <h2>Cómo se financia el sitio</h2>
-<p>El sitio es gratuito. Algunos enlaces a tiendas son de afiliado: si compras a través de ellos podemos recibir una pequeña comisión sin coste extra para ti. Ninguna marca paga por aparecer ni revisa nuestros textos antes de publicarlos. Más detalles en el <a href="/aviso-legal">aviso legal</a>.</p>
+<p>El sitio es gratuito. Algunos enlaces a tiendas, como Amazon o AliExpress, son de afiliado: si compras a través de ellos podemos recibir una pequeña comisión, sin coste extra para ti. La comisión no cambia qué recomendamos: en cada ficha y comparativa te decimos también cuándo no conviene comprar algo. Si en el futuro mostramos anuncios, lo indicaremos en la <a href="/privacidad">política de privacidad</a>. Más detalles en el <a href="/aviso-legal">aviso legal</a>.</p>
 
 <h2>Por dónde empezar</h2>
 <div class="links-list">
   <a class="btn" href="/productos/">Ver el catálogo</a>
-  <a class="btn secondary" href="/comparativas/">Leer comparativas</a>
+  <a class="btn secondary" href="/paises/">Elegir tu país</a>
   <a class="btn secondary" href="/articulos-editoriales/que-es-la-domotica-como-empezar-menos-50">Guía para empezar</a>
 </div>
-
-<h2>¿Encontraste un error?</h2>
-<p>Si un dato está mal o un producto cambió de versión, escríbenos a ${correo}. Lo revisamos y lo corregimos.</p>
 </article>`,
   },
 
@@ -168,7 +192,20 @@ const PAGINAS = {
   },
 };
 
+// Cifras del sitio para «Nosotros», leídas de los datos
+function cuentas(root) {
+  const leer = (f) => JSON.parse(fs.readFileSync(path.join(root, 'data', `${f}.json`), 'utf8'));
+  return {
+    productos: leer('productos').productos.length,
+    comparativas: leer('comparativas').comparativas.length,
+    guias: leer('guias').guias.length,
+    mejores: leer('mejores').paginas.length,
+    paises: PAISES.length,
+  };
+}
+
 export function generarPaginas(root) {
+  const n = cuentas(root);
   for (const [slug, p] of Object.entries(PAGINAS)) {
     const html = pagina({
       title: p.title,
@@ -176,7 +213,7 @@ export function generarPaginas(root) {
       canonical: slug === '404' ? '/' : `/${slug}`,
       robots: p.robots,
       breadcrumbs: slug === '404' ? undefined : [['Inicio', '/'], [p.title.replace(/ \| OfertasDomoticas$/, ''), `/${slug}`]],
-      body: p.body + (slug === 'aviso-legal' || slug === 'privacidad' || slug === '404' ? '' : AVISO_AFILIADOS),
+      body: (typeof p.body === 'function' ? p.body(n) : p.body) + (slug === 'aviso-legal' || slug === 'privacidad' || slug === '404' ? '' : AVISO_AFILIADOS),
     });
     fs.writeFileSync(path.join(root, 'public', `${slug}.html`), html, 'utf8');
   }
