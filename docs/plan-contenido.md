@@ -40,7 +40,6 @@ Cómo leer la lista:
 - [ ] T059 Guía de compra: tiras LED inteligentes para tu setup gamer (requiere T058)
 - [ ] T060 Comparativa: Philips Hue vs Govee: ¿vale la pena pagar más por Hue? (requiere T058)
 - [ ] T061 Guía: sincronizar tiras LED con la pantalla del TV (efecto Ambilight)
-- [ ] T062 Guía: cómo automatizar cortinas o persianas paso a paso
 - [ ] T067 Productos nuevos: 3 cerraduras inteligentes que se consigan en Latinoamérica (huella, clave o app) (categoría nueva)
 - [ ] T068 Comparativa: cerraduras inteligentes con huella, clave o app (requiere T067)
 - [ ] T069 Guía: ¿son seguras las cerraduras inteligentes con huella?
@@ -97,6 +96,8 @@ Cómo leer la lista:
 - [ ] T119 Guía: el futuro de la domótica: la IA generativa en la casa
 
 ## Hechos
+
+- [x] (2026-12-23) T062 Guía: automatizar cortinas o persianas (relé de dos canales en modo motor, automatizaciones útiles y qué revisar para motorizar cortinas manuales). Falta en el catálogo un motor de cortina con ficha verificable
 
 - [x] (2026-12-23) T075 Guía: alarma inteligente hecha por ti vs empresa de monitoreo (modos de seguridad y sirena local del ZBBridge-P, antisabotaje y comparación)
 
