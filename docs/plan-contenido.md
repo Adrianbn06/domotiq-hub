@@ -43,8 +43,6 @@ Cómo leer la lista:
 - [ ] T062 Guía: cómo automatizar cortinas o persianas paso a paso
 - [ ] T063 Guía: qué es IFTTT y alternativas para automatizar tu casa
 - [ ] T064 Guía: qué es MQTT y por qué es el rey del IoT local
-- [ ] T065 Guía: lógica digital aplicada a las rutinas del hogar (AND, OR, NOT)
-- [ ] T066 Guía: automatizaciones con condiciones: si pasa X y Y pero no Z (incluye evitar que las luces se enciendan de día)
 - [ ] T067 Productos nuevos: 3 cerraduras inteligentes que se consigan en Latinoamérica (huella, clave o app) (categoría nueva)
 - [ ] T068 Comparativa: cerraduras inteligentes con huella, clave o app (requiere T067)
 - [ ] T069 Guía: ¿son seguras las cerraduras inteligentes con huella?
@@ -106,6 +104,8 @@ Cómo leer la lista:
 - [ ] T119 Guía: el futuro de la domótica: la IA generativa en la casa
 
 ## Hechos
+
+- [x] (2026-12-23) T065 y T066, en una sola guía: automatizaciones con condiciones y lógica Y, O y NO (disparador, condición y acción; evitar luces de día con sol o sensor de luz)
 
 - [x] (2026-12-23) T053 Guía: micrófonos de Alexa y Google (palabra de activación, nube, borrar grabaciones, texto para anuncios en Google y alternativas sin micrófono)
 
