@@ -82,7 +82,6 @@ Cómo leer la lista:
 - [ ] T109 Guía: monitores de calidad del aire interior (CO2 y compuestos orgánicos volátiles)
 - [ ] T110 Guía: purificadores de aire inteligentes: qué aportan a la salud
 - [ ] T111 Guía: riego inteligente y estaciones meteorológicas para el jardín
-- [ ] T112 Guía: ¿se puede automatizar el calentador o termotanque eléctrico? Relés de alta potencia y seguridad (con aviso de electricista)
 - [ ] T113 Guía: ventiladores de techo inteligentes y cómo automatizar el que ya tienes
 - [ ] T114 Guía: integrar la domótica con paneles solares en casa
 - [ ] T116 Guía: domótica en la cocina: los electrodomésticos inteligentes que sí aportan valor
@@ -90,6 +89,8 @@ Cómo leer la lista:
 - [ ] T119 Guía: el futuro de la domótica: la IA generativa en la casa
 
 ## Hechos
+
+- [x] (2026-12-23) T112 Guía: automatizar el calentador o termotanque eléctrico (cálculo de corriente, enchufe solo con margen, relé con contactor y electricista, no tocar duchas eléctricas)
 
 - [x] (2026-12-23) T115 Guía: baño inteligente (sensor de humedad que enciende el extractor, dos umbrales, relé con electricista y protección diferencial). Los espejos antivaho quedan fuera: no hay fichas verificables
 
