@@ -8873,6 +8873,200 @@
           "url": "https://sonoff.tech/products/sonoff-zigbee-bridge-pro"
         }
       ]
+    },
+    {
+      "slug": "enchufes-inteligentes-dudosa-procedencia-riesgo-electrico",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "Enchufes inteligentes de dudosa procedencia: riesgo eléctrico, certificaciones y qué revisar (2026)",
+      "tituloCorto": "Enchufes inteligentes baratos: riesgo eléctrico real",
+      "descripcion": "Qué revisar en un enchufe inteligente para que no se caliente ni haga cortocircuito: corriente máxima, material, sellos de tu país y qué no conectarle.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "Un enchufe inteligente no es un adorno: por él pasa toda la corriente del aparato que conectas. Si está mal hecho o lo sobrecargas, puede **calentarse, derretirse o provocar un cortocircuito**. Y en los modelos baratos sin marca casi nunca sabes con qué componentes se fabricó.",
+        "En esta guía explicamos qué datos revisar antes de comprar (corriente máxima, material, sellos de seguridad de tu país), qué no conectarle nunca y qué ofrecen las marcas que publican sus certificaciones. Es la parte eléctrica; los riesgos digitales los vimos en [dispositivos genéricos sin marca](/articulos-editoriales/riesgos-dispositivos-genericos-sin-marca-red)."
+      ],
+      "secciones": [
+        {
+          "titulo": "Lo que hay que revisar en el anuncio",
+          "bloques": [
+            {
+              "tabla": {
+                "columnas": [
+                  "Dato",
+                  "Qué buscar",
+                  "Por qué"
+                ],
+                "filas": [
+                  [
+                    "Voltaje",
+                    "El de tu red: 110–127 V, 220–240 V o 100–240 V",
+                    "Un aparato de otro voltaje puede quemarse"
+                  ],
+                  [
+                    "Corriente o potencia máxima",
+                    "En amperios (A) o vatios (W), mayor que lo que vas a conectar",
+                    "Pasar el límite calienta el enchufe"
+                  ],
+                  [
+                    "Material de la carcasa",
+                    "Ignífugo (por ejemplo, UL94 V-0)",
+                    "Retarda el fuego si algo falla"
+                  ],
+                  [
+                    "Sellos de seguridad",
+                    "Los que pide tu país",
+                    "Indican que pasó pruebas de seguridad"
+                  ],
+                  [
+                    "Fabricante identificable",
+                    "Marca, modelo y datos de contacto",
+                    "Si falla, hay a quién reclamar"
+                  ]
+                ]
+              }
+            },
+            {
+              "h3": "Ejemplos de lo que publican las marcas"
+            },
+            {
+              "lista": [
+                "**TP-Link Tapo P110:** carcasa de material ignífugo UL94-V0 y certificaciones CE y UKCA, según TP-Link Perú.",
+                "**Kasa EP25:** certificación UL y carcasa ignífuga V-0, según Kasa.",
+                "**Nexxt NHP-S720 (Chile):** protector contra sobretensiones de 200 J y un máximo de 1250 W, según su ficha técnica."
+              ]
+            },
+            {
+              "oferta": "tapo-p110",
+              "motivo": "Para países de 220 V: carcasa ignífuga UL94-V0 y certificaciones CE y UKCA, según TP-Link. Mide el consumo, así que ves cuánto exige cada aparato."
+            },
+            {
+              "oferta": "kasa-ep25",
+              "motivo": "Para países de 110–127 V: certificación UL y carcasa ignífuga V-0, según Kasa, con 15 A de carga máxima."
+            }
+          ]
+        },
+        {
+          "titulo": "Qué no conectarle nunca",
+          "bloques": [
+            {
+              "lista": [
+                "**Una regleta o zapatilla:** Sonoff no recomienda conectar una regleta a un enchufe inteligente. Explica que un enchufe suele aguantar menos carga que una regleta y que es fácil sobrecargarlo sin darse cuenta al sumar aparatos.",
+                "**Aparatos que superan su potencia:** estufas, hervidores, planchas o secadores de pelo suelen exigir mucho. Revisa la etiqueta del aparato y compárala con la del enchufe.",
+                "**Motores sin pensarlo:** Sonoff, por ejemplo, pide no conectar a su relé MINIR4 cargas inductivas, como motores, que superen la potencia nominal.",
+                "**Aparatos con encendido electrónico:** un enchufe inteligente solo corta la corriente. Sonoff indica que funciona con la mayoría de los aparatos que tienen un interruptor mecánico, como lámparas, ventiladores o cafeteras; los que necesitan que alguien apriete un botón para encender no volverán a prenderse solos."
+              ]
+            },
+            {
+              "aviso": "**Señales de alerta:** si el enchufe se calienta mucho, huele a quemado, hace ruido o cambia de color, desconéctalo y no lo vuelvas a usar. Para cargas grandes (calentadores, bombas o duchas eléctricas) usa un relé o contactor adecuado instalado por un electricista."
+            }
+          ]
+        },
+        {
+          "titulo": "Los sellos de seguridad de tu país",
+          "bloques": [
+            {
+              "p": "Cada país tiene su forma de certificar los productos eléctricos. Algunos ejemplos que verificamos en fuentes oficiales:"
+            },
+            {
+              "lista": [
+                "**México:** los productos eléctricos deben cumplir la NOM-003-SCFI-2014, «Productos eléctricos — Especificaciones de seguridad», según la Secretaría de Economía.",
+                "**Chile:** los productos certificados llevan el sello SEC con un código QR que se puede verificar en el sitio de la Superintendencia de Electricidad y Combustibles.",
+                "**Colombia, Uruguay y Brasil:** tienen sus propios reglamentos y sellos (RETIE, Ursea y Anatel)."
+              ]
+            },
+            {
+              "p": "Los detalles de cada uno, con sus fuentes, están en las [páginas por país](/paises/)."
+            },
+            {
+              "oferta": "nexxt-nhp-s720",
+              "motivo": "Versión de Nexxt para Chile, con clavija tipo L, 200–240 V y protección contra sobretensiones. Un máximo de 1250 W: no es para cargas grandes."
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**Con unos pocos datos** (voltaje, corriente, material y sellos) descartas los enchufes más riesgosos.",
+        "**Las marcas serias publican** sus certificaciones y su material.",
+        "**Un enchufe con medición** te muestra cuánto exige cada aparato.",
+        "**Los sellos de tu país** se pueden verificar en fuentes oficiales."
+      ],
+      "desventajas": [
+        "**En los genéricos sin marca** muchas veces no hay datos para revisar.",
+        "**Un enchufe barato sobrecargado** puede calentarse o derretirse.",
+        "**No todos los países** tienen un sello fácil de verificar.",
+        "**Para cargas grandes** hace falta un relé o contactor y un electricista."
+      ],
+      "faq": [
+        {
+          "p": "¿Un enchufe inteligente barato puede provocar un incendio?",
+          "r": "Si está mal fabricado o se sobrecarga, puede calentarse, derretirse o provocar un cortocircuito. Revisa la corriente máxima, el material ignífugo y los sellos de seguridad de tu país."
+        },
+        {
+          "p": "¿Puedo conectar una regleta a un enchufe inteligente?",
+          "r": "Sonoff no lo recomienda: un enchufe suele aguantar menos carga que una regleta, y al sumar aparatos es fácil sobrecargarlo sin darte cuenta."
+        },
+        {
+          "p": "¿Qué significa UL94 V-0?",
+          "r": "Es una clasificación de material ignífugo: retarda el fuego. La usan, por ejemplo, el Tapo P110 y el Kasa EP25, según sus fabricantes."
+        },
+        {
+          "p": "¿Qué aparatos no debo conectar a un enchufe inteligente?",
+          "r": "Los que superan su potencia máxima, como estufas, hervidores o planchas, y regletas con varios aparatos. Para cargas grandes, usa un relé o contactor instalado por un electricista."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: enchufes con datos de seguridad publicados",
+        "intro": "Elige un enchufe que diga su corriente máxima, su material y sus certificaciones:",
+        "perfiles": [
+          {
+            "perfil": "Vivo en un país de 220 V",
+            "texto": "Un enchufe con carcasa ignífuga y medición de consumo.",
+            "producto": "tapo-p110"
+          },
+          {
+            "perfil": "Vivo en un país de 110–127 V",
+            "texto": "Un enchufe con certificación UL y carcasa V-0.",
+            "producto": "kasa-ep25"
+          },
+          {
+            "perfil": "Vivo en Chile",
+            "texto": "Un enchufe con clavija tipo L y protección contra sobretensiones.",
+            "producto": "nexxt-nhp-s720"
+          }
+        ],
+        "alternativa": "si quieres saber cuánto gasta cada aparato antes de decidir, lee [cómo medir el consumo con un enchufe inteligente](/articulos-editoriales/medir-consumo-electrodomesticos-enchufe-inteligente)."
+      },
+      "fuentes": [
+        {
+          "texto": "Sonoff: iPlug S60, preguntas frecuentes (no conectar una regleta)",
+          "url": "https://sonoff.tech/products/sonoff-iplug-wi-fi-smart-plug-s60-series"
+        },
+        {
+          "texto": "Sonoff: MINIR4, preguntas frecuentes (cargas inductivas)",
+          "url": "https://sonoff.tech/products/sonoff-mini-extreme-wi-fi-smart-switch-minir4"
+        },
+        {
+          "texto": "TP-Link Perú: Tapo P110 (material ignífugo UL94-V0, CE y UKCA)",
+          "url": "https://www.tp-link.com/pe/home-networking/smart-plug/tapo-p110/"
+        },
+        {
+          "texto": "Kasa: EP25 (certificación UL y carcasa V-0)",
+          "url": "https://www.kasasmart.com/us/products/smart-plugs/kasa-smart-plug-slim-energy-monitoring-ep25"
+        },
+        {
+          "texto": "Nexxt: ficha técnica del NHP-S720 (sobretensión y potencia máxima)",
+          "url": "https://nexxt-connectivity-frontend.s3.amazonaws.com/media/docs/NHP-S720_DATA_SHEET_SPA.pdf"
+        },
+        {
+          "texto": "ChileAtiende (SEC): verificar la certificación de productos eléctricos",
+          "url": "https://www.chileatiende.gob.cl/fichas/24131-verificar-la-certificacion-de-productos-electricos-y-de-combustibles"
+        },
+        {
+          "texto": "Secretaría de Economía (México): NOM-003-SCFI-2014",
+          "url": "https://platiica.economia.gob.mx/normalizacion/nom-003-scfi-2014/"
+        }
+      ]
     }
   ]
 }
