@@ -88,7 +88,8 @@ function paginaMejores(m, todas, data, comparativas, guias) {
   const porSlug = Object.fromEntries(productos.map((p) => [p.slug, p]));
   validar(m, porSlug, cats);
   const red = RED[m.red];
-  const deCategoria = productos.filter((p) => p.categoria === m.categoria);
+  // Los descatalogados no entran en la tabla de la guía de compra (su ficha sigue publicada con un aviso)
+  const deCategoria = productos.filter((p) => p.categoria === m.categoria && !p.descatalogado);
   const sirven = deCategoria.filter((p) => sirveEnRed(p, m.red));
   const noSirven = deCategoria.filter((p) => !sirveEnRed(p, m.red));
   const elegidos = m.seleccion.map((s) => ({ ...s, p: porSlug[s.producto] }));
