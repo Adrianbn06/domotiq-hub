@@ -26,7 +26,6 @@ Cómo leer la lista:
 
 ### Bloque 2 — Clima, agua, energía y asistentes
 
-- [ ] T040 Guía: tinaco o cisterna inteligente: sensor de nivel de agua y control de la bomba (con aviso de electricista)
 - [ ] T041 Productos nuevos: 3 parlantes con asistente — Amazon Echo Dot (5.ª gen.), Google Nest Mini y Apple HomePod mini (categoría nueva)
 - [ ] T042 Comparativa: Apple HomePod mini vs Echo Dot 5.ª gen. (requiere T041)
 - [ ] T043 Guía: cómo hacer inteligente un televisor viejo
@@ -117,6 +116,8 @@ Cómo leer la lista:
 - [ ] T119 Guía: el futuro de la domótica: la IA generativa en la casa
 
 ## Hechos
+
+- [x] (2026-12-23) T040 Guía: tinaco o cisterna inteligente (flotador, aviso de rebalse, relé de contacto seco con contactor y avisos de electricista). Falta en el catálogo un sensor de nivel con ficha verificable
 
 - [x] (2026-12-23) T039 Guía: SmartThings vs Tuya / Smart Life (hub y ejecución local, Matter, Thread, dongle de los televisores Samsung)
 
