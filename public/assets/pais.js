@@ -49,6 +49,12 @@
       return { tono: 'info', titulo: 'No depende del voltaje', texto: 'Funciona a pilas o se alimenta por USB, así que sirve en ' + p.nombre + '.',
         corto: 'Te sirve', breve: 'Funciona a pilas o por USB.' };
     }
+    // Producto con una sola clavija (data-clavijas) que no es la del país
+    var suyas = (d.clavijas || '').split(' ').filter(Boolean);
+    if (suyas.length && !suyas.some(function (c) { return p.clavijas.split(', ').indexOf(c) >= 0; })) {
+      return { tono: 'no', titulo: 'Otra clavija', texto: 'Este producto solo tiene clavija ' + suyas.join(', ') + ', y en ' + p.nombre + ' se usa la ' + p.clavijas + '.',
+        corto: 'Otra clavija', breve: 'Clavija ' + suyas.join(', ') + '.' };
+    }
     if (d.tipo === 'versiones') {
       return {
         tono: 'si', titulo: 'Hay versión para ' + p.nombre,

@@ -57,6 +57,8 @@ técnico pero fácil de entender, pensado para ayudar al lector a decidir qué c
   Campo opcional `descatalogado`: `{ "fecha", "texto", "sustituto" }` cuando el fabricante deja de venderlo. La ficha
   sigue publicada con un aviso y un enlace al sustituto, y sale de las páginas por país. El build falla si una guía,
   comparativa (veredicto), guía de compra, la portada o el comparador lo recomiendan: usa el sustituto.
+  Campo opcional `clavijas` (por ejemplo `["L"]`): solo para productos que se venden con **una sola clavija**. Así la
+  ficha, «Tu país», el comparador y las páginas por país dicen «Otra clavija» en los países que no la usan.
   Las secciones "¿Funciona en tu país?" y "Qué necesitas para usarlo" de la ficha salen solas de los datos.
   Compatibilidad permitida: `si`, `no`, `via-hub`, `via-matter`, `parcial`, `algunos-modelos`, `sin-confirmar`.
   Categorías existentes: `enchufe`, `bombilla`, `sensor`, `hub`, `interruptor`. Para crear una categoría
