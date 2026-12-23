@@ -26,7 +26,6 @@ Cómo leer la lista:
 
 ### Bloque 2 — Clima, agua, energía y asistentes
 
-- [ ] T037 Guía: cómo bajar la factura de luz con automatización (cuánto se ahorra de verdad, sin promesas exageradas)
 - [ ] T038 Guía: sensores de fuga de agua: el aparato que evita inundaciones (requiere T008)
 - [ ] T039 Guía: SmartThings vs Tuya / Smart Life: comparativa de ecosistemas
 - [ ] T040 Guía: tinaco o cisterna inteligente: sensor de nivel de agua y control de la bomba (con aviso de electricista)
@@ -120,6 +119,8 @@ Cómo leer la lista:
 - [ ] T119 Guía: el futuro de la domótica: la IA generativa en la casa
 
 ## Hechos
+
+- [x] (2026-12-23) T037 Guía: cómo bajar la factura de luz con automatización (cuánto se ahorra de verdad): cuentas con el consumo propio del Tapo P110 y de los focos Hue, Berkeley Lab y ENERGY STAR
 
 - [x] (2026-12-23) Preguntas con fuente en WiZ A19, WiZ A60, Hue A19 y Hue A60; corrección del Hue A60 a 1055 lm (Philips Hue) y Matter del WiZ A60 (EAN 8720169072299); ficha nueva del Nexxt NHP-S720 para Chile (clavija L) y campo `clavijas` para la regla por país
 

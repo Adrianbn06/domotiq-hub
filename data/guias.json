@@ -2865,7 +2865,7 @@
       "tituloCorto": "Cómo medir el consumo eléctrico con un enchufe inteligente",
       "descripcion": "Cuántos vatios y kWh gasta cada aparato, cómo pasarlo a dinero y qué enchufe con medición de consumo sirve en tu país (110 V o 220 V).",
       "publicado": "2026-11-02",
-      "actualizado": "2026-11-02",
+      "actualizado": "2026-12-23",
       "intro": [
         "Llega el recibo de la luz y no sabes qué lo subió: ¿la nevera, el televisor que queda en espera, el calefactor del cuarto? Un **enchufe inteligente con medición de consumo** se conecta entre el tomacorriente y el aparato y te muestra, desde el celular, cuántos vatios usa en cada momento y cuántos kWh acumula.",
         "En esta guía revisamos las páginas oficiales de Sonoff, TP-Link Tapo y Kasa para explicar qué miden estos enchufes, cómo convertir los números en dinero, qué modelo sirve según el voltaje de tu país y qué límites debes respetar."
@@ -3008,7 +3008,7 @@
       "desventajas": [
         "**Mide un solo aparato por enchufe:** para una casa entera necesitas varios enchufes o un medidor de tablero.",
         "**Precisión no publicada:** los fabricantes que revisamos no dan la tolerancia de la medición.",
-        "**El enchufe también consume algo:** al ser un dispositivo WiFi siempre conectado, añade un pequeño gasto propio; no encontramos la cifra oficial, así que no la damos.",
+        "**El enchufe también consume algo:** al ser un dispositivo WiFi siempre conectado, añade un pequeño gasto propio. El Tapo P110, por ejemplo, gasta 0,64 W con el aparato apagado según TP-Link; lo explicamos en [cuánto se ahorra de verdad con domótica](/articulos-editoriales/bajar-factura-luz-automatizacion-cuanto-se-ahorra).",
         "**Dependencia de WiFi 2,4 GHz y de la nube** en varias apps; sin internet, algunas estadísticas no se actualizan.",
         "**Las versiones comunes son de 120 V:** en 220 V debes buscar un modelo específico."
       ],
@@ -4937,6 +4937,227 @@
         {
           "texto": "Zigbee2MQTT: Aqara FP1E",
           "url": "https://www.zigbee2mqtt.io/devices/FP1E.html"
+        }
+      ]
+    },
+    {
+      "slug": "bajar-factura-luz-automatizacion-cuanto-se-ahorra",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "Cómo bajar la factura de luz con domótica: cuánto se ahorra de verdad (2026)",
+      "tituloCorto": "Bajar la factura de luz con domótica: cuánto se ahorra",
+      "descripcion": "Cuánto ahorra de verdad un enchufe, foco o sensor inteligente, cuánto gasta el propio aparato y qué conviene automatizar primero.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "Muchos anuncios prometen que la casa inteligente «baja la factura a la mitad». La realidad es más modesta y más útil: la domótica **no hace que tus aparatos gasten menos**, solo evita que queden encendidos cuando nadie los usa. Y cada enchufe o foco inteligente también consume un poco, todo el día.",
+        "En esta guía hacemos las cuentas con datos publicados: lo que gastan en espera los enchufes y focos de nuestro catálogo según sus fabricantes, lo que dice Berkeley Lab sobre el consumo en espera de una casa y lo que publica ENERGY STAR sobre los focos LED. Así sabrás **dónde sí vale la pena** automatizar y dónde el ahorro es casi cero."
+      ],
+      "secciones": [
+        {
+          "titulo": "De dónde sale el ahorro (y de dónde no)",
+          "bloques": [
+            {
+              "p": "La cuenta es siempre la misma: **ahorro = potencia del aparato × horas que lo apagas ÷ 1000**, en kilovatios-hora (kWh), que es lo que cobra tu compañía eléctrica. A eso hay que **restarle lo que gasta el dispositivo inteligente**, que está conectado las 24 horas para escuchar las órdenes de la app."
+            },
+            {
+              "p": "Ese consumo propio es pequeño, pero no es cero. Según TP-Link, el enchufe Tapo P110 gasta **0,64 W con el aparato apagado** y 1,64 W con el relé encendido. Según Philips Hue, sus focos de color gastan **0,2 W en espera** (A19, EE.UU.) o **0,5 W** (A60, E27). Parece nada, pero 0,64 W durante todo el año son unos 5,6 kWh."
+            },
+            {
+              "h3": "Tres ejemplos con números"
+            },
+            {
+              "p": "Los aparatos de los ejemplos son hipotéticos: mide los tuyos antes de decidir. Para el enchufe usamos los consumos del Tapo P110 (0,64 W apagado y 1,64 W encendido)."
+            },
+            {
+              "tabla": {
+                "columnas": [
+                  "Caso",
+                  "Lo que evitas al año",
+                  "Lo que gasta el enchufe al año",
+                  "Resultado"
+                ],
+                "filas": [
+                  [
+                    "Televisor y decodificador que suman 10 W en espera, apagados 16 horas al día",
+                    "10 W × 16 h × 365 = **58,4 kWh**",
+                    "Unos 8,5 kWh (16 h apagado y 8 h encendido)",
+                    "**Ahorras unos 50 kWh**"
+                  ],
+                  [
+                    "Cargador que gasta 1 W en espera, apagado 16 horas al día",
+                    "1 W × 16 h × 365 = **5,8 kWh**",
+                    "Unos 8,5 kWh",
+                    "**Pierdes unos 2,7 kWh**: el enchufe gasta más de lo que ahorra"
+                  ],
+                  [
+                    "Aire acondicionado de 1000 W que se queda prendido 2 horas de más al día",
+                    "1000 W × 2 h × 365 = **730 kWh**",
+                    "Lo que gaste el control infrarrojo, que funciona con un cargador USB de 5 V",
+                    "**El ahorro más grande, con diferencia**"
+                  ]
+                ]
+              }
+            },
+            {
+              "nota": "La regla práctica: **automatiza lo que gasta mucho o lo que se queda encendido muchas horas sin que nadie lo use**. Poner un enchufe inteligente a un cargador o a una lámpara que ya apagas a mano no ahorra nada."
+            },
+            {
+              "oferta": "tapo-p110",
+              "motivo": "Para países de 220 V: mide el consumo, estima la factura con tu tarifa y TP-Link publica cuánto gasta el propio enchufe (0,64 W apagado)."
+            }
+          ]
+        },
+        {
+          "titulo": "Cómo ahorra la automatización por debajo",
+          "bloques": [
+            {
+              "p": "Hay tres formas de cortar consumo, y cada una funciona distinto:"
+            },
+            {
+              "lista": [
+                "**Horarios:** el enchufe o el foco apaga a una hora fija. En muchos modelos el horario queda guardado en el propio aparato: el Tapo P110, por ejemplo, mantiene sus rutinas aunque se caiga internet, según TP-Link. Es lo más fiable porque no depende de la nube.",
+                "**Sensores:** un sensor de movimiento o de presencia avisa al hub, y el hub apaga la luz cuando la habitación queda vacía. Los sensores Zigbee funcionan a pilas y necesitan un hub o coordinador; la orden viaja por la red Zigbee, no por tu WiFi.",
+                "**Apagado a distancia:** desde el celular apagas lo que quedó encendido al salir. Ahorra solo si te acuerdas de hacerlo, así que conviene combinarlo con un horario."
+              ]
+            },
+            {
+              "h3": "El consumo en espera de toda la casa"
+            },
+            {
+              "p": "En un estudio con casas de Estados Unidos, Berkeley Lab estimó que una vivienda promedio pierde **unos 50 W en espera**, unos 450 kWh al año: cerca del **5 % de su electricidad**. En las casas medidas iba del 5 % al 23 %. Son datos de EE.UU., pero dan una idea: el consumo en espera existe, aunque casi nunca es lo que más pesa en el recibo."
+            },
+            {
+              "p": "Por eso el primer paso no es comprar enchufes para todo, sino **medir**. Con un enchufe que mide el consumo puedes ver cuántos vatios gasta cada aparato apagado y decidir cuál vale la pena cortar. Lo explicamos paso a paso en la guía para [medir el consumo de tus electrodomésticos](/articulos-editoriales/medir-consumo-electrodomesticos-enchufe-inteligente)."
+            },
+            {
+              "oferta": "tapo-p115",
+              "motivo": "Para países de 110–127 V: mide el consumo en vivo y acumulado, y la app estima el costo con tu tarifa. Sirve para encontrar los aparatos que más gastan en espera."
+            }
+          ]
+        },
+        {
+          "titulo": "Qué conviene automatizar primero en Latinoamérica",
+          "bloques": [
+            {
+              "p": "En casi todos los hogares de la región, lo que más mueve el recibo son los aparatos que calientan o enfrían. Ordenados por impacto probable:"
+            },
+            {
+              "lista": [
+                "**El aire acondicionado.** Es el caso de la tabla: un equipo que se queda prendido de más gasta en una hora lo que un enchufe inteligente en muchos meses. Un control infrarrojo WiFi permite apagarlo a distancia y programarlo; lo explicamos en la guía para [controlar el aire acondicionado desde el celular](/articulos-editoriales/controlar-aire-acondicionado-split-celular-ahorrar-energia).",
+                "**El calentador de agua eléctrico (termotanque o calefón eléctrico).** Programar su horario puede tener sentido, pero es una carga muy alta: necesita un relé o contactor con la corriente adecuada y una instalación hecha por un electricista. No lo conectes a un enchufe inteligente común.",
+                "**Las luces que quedan prendidas:** luces de exterior con horario, o pasillos y baños con un sensor que las apague solas.",
+                "**Los aparatos en espera de mucho consumo:** televisor, decodificador, consola o equipo de sonido. Mídelos primero; si suman pocos vatios, no compensa."
+              ]
+            },
+            {
+              "aviso": "**Seguridad eléctrica.** No conectes a un enchufe inteligente aparatos que superen su carga máxima (revísala en la ficha), y para calentadores, duchas eléctricas o bombas de agua usa siempre un relé o contactor adecuado instalado por un electricista."
+            },
+            {
+              "h3": "Y si todavía tienes focos incandescentes"
+            },
+            {
+              "p": "Antes que cualquier automatización, cámbialos por LED. Según ENERGY STAR, la iluminación LED produce luz **hasta un 90 % más eficientemente** que los focos incandescentes, que pierden el 90 % de su energía en calor. Ese cambio ahorra más que cualquier horario; lo inteligente viene después, para no dejarlos encendidos de más."
+            },
+            {
+              "oferta": "sonoff-snzb-03p",
+              "motivo": "Sensor de movimiento Zigbee a pilas para apagar solas las luces de pasillos o baños. Necesita un hub o coordinador Zigbee."
+            }
+          ]
+        },
+        {
+          "titulo": "Un plan en 4 pasos",
+          "bloques": [
+            {
+              "lista": [
+                "**Mide** durante una semana los aparatos que sospechas (con un enchufe que mide el consumo) y anota cuántos vatios gastan apagados y encendidos.",
+                "**Ataca primero lo grande:** el aire acondicionado, las luces que quedan prendidas y los aparatos con muchos vatios en espera.",
+                "**Usa horarios guardados en el aparato** siempre que puedas: funcionan aunque se caiga internet.",
+                "**No automatices lo que ya apagas a mano** ni lo que gasta menos de 1 o 2 W en espera: el dispositivo inteligente puede gastar más de lo que ahorra."
+              ]
+            },
+            {
+              "nota": "Para pasar los kWh a dinero, multiplica por el precio del kWh de tu recibo. Ten en cuenta que muchas tarifas de la región tienen tramos o subsidios: el ahorro real puede ser mayor o menor que la cuenta directa."
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**Evita los olvidos caros:** apagar a distancia o por horario el aire acondicionado o las luces que quedan prendidas.",
+        "**Te da datos:** un enchufe con medición muestra cuánto gasta cada aparato, en lugar de adivinar.",
+        "**Horarios locales:** en muchos modelos funcionan aunque se caiga internet.",
+        "**Sin obras** en el caso de enchufes, focos y controles infrarrojos."
+      ],
+      "desventajas": [
+        "**El dispositivo también consume:** el Tapo P110 gasta 0,64 W apagado, unos 5,6 kWh al año; en aparatos de poco consumo puede gastar más de lo que ahorra.",
+        "**No reduce el consumo del aparato:** solo evita que quede encendido sin necesidad.",
+        "**El ahorro depende de tus hábitos:** si ya apagas todo a mano, no hay mucho que ganar.",
+        "**Las cargas grandes necesitan instalación:** calentadores y bombas de agua requieren un relé o contactor adecuado y un electricista.",
+        "**Más aparatos WiFi** pueden saturar un router básico; los sensores Zigbee necesitan un hub."
+      ],
+      "faq": [
+        {
+          "p": "¿Cuánto ahorro con un enchufe inteligente?",
+          "r": "Lo que gasta el aparato durante las horas que lo apagas, menos lo que consume el propio enchufe. El Tapo P110, por ejemplo, gasta 0,64 W apagado según TP-Link: en un aparato que gasta 1 W en espera, no compensa."
+        },
+        {
+          "p": "¿Los focos inteligentes ahorran luz?",
+          "r": "El ahorro viene sobre todo de que son LED: según ENERGY STAR, la luz LED es hasta un 90 % más eficiente que la incandescente. Lo inteligente ahorra si los apaga cuando no hay nadie, y cada foco gasta un poco en espera (0,2 a 0,5 W en los Philips Hue)."
+        },
+        {
+          "p": "¿Cuánto gasta una casa en modo espera?",
+          "r": "En un estudio con casas de Estados Unidos, Berkeley Lab estimó unos 50 W en promedio, cerca del 5 % de la electricidad de la vivienda. La mejor forma de saber el tuyo es medirlo."
+        },
+        {
+          "p": "¿Qué conviene automatizar primero?",
+          "r": "Lo que gasta mucho o queda encendido muchas horas sin uso: el aire acondicionado, las luces que se quedan prendidas y los aparatos con muchos vatios en espera."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: por dónde empezar según tu caso",
+        "intro": "Empieza por medir y automatiza solo lo que gasta de verdad:",
+        "perfiles": [
+          {
+            "perfil": "Vivo en un país de 110–127 V y quiero saber qué gasta más",
+            "texto": "Un enchufe que mide el consumo y estima la factura.",
+            "producto": "tapo-p115"
+          },
+          {
+            "perfil": "Vivo en un país de 220 V y quiero medir y programar",
+            "texto": "Un enchufe con medición y horarios guardados en el propio aparato.",
+            "producto": "tapo-p110"
+          },
+          {
+            "perfil": "Se me quedan luces prendidas en pasillos o baños",
+            "texto": "Un sensor de movimiento que las apague solas (necesita hub Zigbee).",
+            "producto": "sonoff-snzb-03p"
+          }
+        ],
+        "alternativa": "si lo que más gasta en tu casa es el aire acondicionado, mira cómo [controlarlo desde el celular](/articulos-editoriales/controlar-aire-acondicionado-split-celular-ahorrar-energia) con un control infrarrojo WiFi."
+      },
+      "fuentes": [
+        {
+          "texto": "ENERGY STAR: Learn about LED lighting (eficiencia frente a incandescentes)",
+          "url": "https://www.energystar.gov/products/light_bulbs/learn-about-led-lighting"
+        },
+        {
+          "texto": "Berkeley Lab: consumo en espera de los hogares («Leaking watts»)",
+          "url": "https://www2.lbl.gov/Science-Articles/Archive/leaking-watts.html"
+        },
+        {
+          "texto": "TP-Link Perú: Tapo P110, especificaciones (consumo propio y rutinas sin internet)",
+          "url": "https://www.tp-link.com/pe/home-networking/smart-plug/tapo-p110/"
+        },
+        {
+          "texto": "Philips Hue (EE.UU.): White and color ambiance 75W A19 E26, consumo en espera",
+          "url": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-75w-a19--e26-smart-bulb/046677591168"
+        },
+        {
+          "texto": "Philips Hue (Reino Unido): White and Colour Ambiance A60 E27, consumo en espera",
+          "url": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-a60-e27-smart-bulb-1100/8719514291171"
+        },
+        {
+          "texto": "TP-Link: funciones de monitoreo de energía en Tapo",
+          "url": "https://www.tp-link.com/us/support/faq/3490/"
         }
       ]
     }
