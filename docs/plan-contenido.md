@@ -38,7 +38,6 @@ Cómo leer la lista:
 - [ ] T051 Guía: cómo evitar que hackeen tus cámaras de seguridad WiFi
 - [ ] T052 Guía: activar la verificación en dos pasos (2FA) en tus apps de domótica
 - [ ] T053 Guía: micrófonos de Alexa y Google: qué escuchan realmente y cómo borrar las grabaciones
-- [ ] T054 Guía: los riesgos de usar dispositivos genéricos sin marca en tu red principal
 - [ ] T055 Guía: cómo crear una red (VLAN o red de invitados) para aislar tus dispositivos IoT
 - [ ] T056 Guía: IP fija (reserva DHCP) para tus hubs domóticos: por qué y cómo hacerlo
 - [ ] T057 Guía: simulación de presencia: que tu casa parezca habitada en vacaciones
@@ -112,6 +111,8 @@ Cómo leer la lista:
 - [ ] T119 Guía: el futuro de la domótica: la IA generativa en la casa
 
 ## Hechos
+
+- [x] (2026-12-23) T054 Guía: riesgos de los dispositivos genéricos sin marca (NIST IR 8425, ley británica PSTI, periodos de actualización publicados por WiZ y Hue, red de invitados)
 
 - [x] (2026-12-23) T048 Guía: instalar Home Assistant en una Raspberry Pi para principiantes (hardware, Home Assistant Installer, primer arranque y qué conectar primero)
 
