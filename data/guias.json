@@ -4685,6 +4685,260 @@
           "url": "https://us.switch-bot.com/pages/switchbot-hub-mini"
         }
       ]
+    },
+    {
+      "slug": "sensor-movimiento-vs-presencia-mmwave",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "Sensor de movimiento vs sensor de presencia mmWave: diferencias y cuál comprar",
+      "tituloCorto": "Sensor de movimiento vs presencia mmWave: cuál elegir",
+      "descripcion": "La luz se apaga mientras sigues en el cuarto: sensor de movimiento PIR vs presencia mmWave, cómo funcionan, sus límites y cuál conviene en cada caso.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "Estás sentado en el baño o trabajando en el escritorio, la luz se apaga y tienes que agitar el brazo para que vuelva. Es el síntoma clásico de un **sensor de movimiento** usado donde hace falta un **sensor de presencia**. Parecen lo mismo, pero detectan cosas distintas.",
+        "Analizamos cómo funciona cada tecnología por debajo, qué límites tiene y en qué cuartos conviene cada una, con los datos publicados por Aqara y fuentes técnicas. Si todavía no tienes hub, revisa antes [qué es un hub domótico y cuándo lo necesitas](/articulos-editoriales/que-es-un-hub-domotico-cuando-lo-necesitas)."
+      ],
+      "secciones": [
+        {
+          "titulo": "Cómo funciona un sensor de movimiento (PIR)",
+          "bloques": [
+            {
+              "p": "PIR significa infrarrojo pasivo. El sensor no emite nada: **mide la radiación infrarroja** que llega a su vista y reacciona a los **cambios**. Una lente de plástico divide el campo en zonas sensibles e insensibles, y cuando un cuerpo caliente cruza de una zona a otra la señal sube y baja y se activa el aviso (Wikipedia, Passive infrared sensor)."
+            },
+            {
+              "p": "De ahí sale su gran límite: una señal que cambia despacio se ignora. Una persona que se queda **quieta** no cruza zonas, así que el sensor deja de verla y la luz se apaga aunque estés ahí."
+            },
+            {
+              "h3": "Otros límites de los PIR"
+            },
+            {
+              "lista": [
+                "**Solo movimiento:** detecta que algo se movió, no quién ni qué fue.",
+                "**Fuentes de calor y luz:** faros o el sol directo pueden provocar falsas alarmas, y el aire de un aire acondicionado sobre una ventana también.",
+                "**Vidrio:** el infrarrojo no lo atraviesa bien, así que no \"ve\" a través de una ventana."
+              ]
+            },
+            {
+              "p": "A cambio, un PIR es barato y funciona **a pilas**. Por ejemplo, el Aqara Motion Sensor P1 usa dos pilas CR2450 y ofrece unos 170° de ángulo y hasta unos 7 m de distancia, según Aqara; además lleva sensor de luz para encender solo de noche."
+            },
+            {
+              "oferta": "aqara-motion-sensor-p1",
+              "motivo": "Es un sensor de movimiento Zigbee a pilas con sensor de luz y tiempo de espera ajustable. Va bien en pasillos, entradas y escaleras, donde pasas sin quedarte. Funciona con un hub Aqara."
+            }
+          ]
+        },
+        {
+          "titulo": "Cómo funciona un sensor de presencia mmWave",
+          "bloques": [
+            {
+              "p": "Un sensor de presencia mmWave es un **radar** de ondas milimétricas. A diferencia del PIR, sí emite: los modelos de Aqara que revisamos trabajan en la banda de 60 GHz (60–61 GHz el FP1E y 60–64 GHz el FP2, según sus fichas técnicas). Texas Instruments también ofrece chips de 60 GHz pensados para detectar movimiento, presencia y distancia."
+            },
+            {
+              "p": "Como no depende del calor del cuerpo, Aqara afirma que el FP1E detecta a una persona **en movimiento o quieta**, y el FP2 detecta presencia aunque no te muevas. Por eso es la opción para salas, dormitorios, baños y escritorios, donde pasas mucho tiempo casi sin moverte."
+            },
+            {
+              "h3": "Qué cambia entre un FP1E y un FP2"
+            },
+            {
+              "tabla": {
+                "columnas": [
+                  "Característica",
+                  "Aqara FP1E",
+                  "Aqara FP2"
+                ],
+                "filas": [
+                  [
+                    "Conexión",
+                    "Zigbee (con hub Aqara)",
+                    "WiFi 2,4 GHz y Bluetooth"
+                  ],
+                  [
+                    "Alimentación",
+                    "USB-A, 5 V y 1 A",
+                    "USB-C, 5 V y 1 A"
+                  ],
+                  [
+                    "Alcance indicado",
+                    "Hasta 6 m (reseña de Matter Alpha)",
+                    "Habitación de hasta 40 m² (Aqara)"
+                  ],
+                  [
+                    "Varias personas y zonas",
+                    "No (según Matter Alpha)",
+                    "Hasta 5 personas y 30 zonas (Aqara)"
+                  ],
+                  [
+                    "Sensor de luz",
+                    "No (según Matter Alpha)",
+                    "Sí"
+                  ],
+                  [
+                    "Caídas",
+                    "No",
+                    "Sí, solo montado en el techo"
+                  ]
+                ]
+              }
+            },
+            {
+              "oferta": "aqara-fp1e",
+              "motivo": "Es el sensor de presencia más sencillo de Aqara: Zigbee, sin zonas ni sensor de luz, pero detecta personas quietas. Necesita hub Aqara y un cargador USB-A de 5 V que no viene incluido."
+            }
+          ]
+        },
+        {
+          "titulo": "Latencia, red y protocolo: Zigbee frente a WiFi",
+          "bloques": [
+            {
+              "p": "Un sensor Zigbee forma parte de una **red en malla** de baja potencia con el hub y no ocupa un lugar en el WiFi del router. El FP2 va por WiFi de 2,4 GHz: es un cliente más del router, pero a cambio no necesita hub Aqara para integrarse con otros ecosistemas, según Aqara. Para entender mejor la diferencia, mira [Zigbee vs Z-Wave vs WiFi](/articulos-editoriales/zigbee-vs-zwave-vs-wifi-2026)."
+            },
+            {
+              "p": "Los radares también tienen un compromiso en la **detección de ausencia**: la reseña de Matter Alpha midió unos 30 segundos hasta que el FP1E marcó que la persona se había ido. Es normal que un sensor de presencia espere antes de apagar la luz, para no apagarla con alguien presente."
+            },
+            {
+              "nota": "Si usas el FP2 para varias zonas o varias personas, Aqara indica que debe montarse en pared; para detectar caídas debe ir en el techo. No se pueden usar las dos funciones a la vez con la misma instalación."
+            },
+            {
+              "oferta": "aqara-fp2",
+              "motivo": "Es el sensor de presencia con zonas, hasta 5 personas y sensor de luz. Cuesta más y necesita corriente, pero es el único de la guía que distingue en qué parte del cuarto estás."
+            }
+          ]
+        },
+        {
+          "titulo": "Qué comprar según el cuarto (y qué revisar en Latinoamérica)",
+          "bloques": [
+            {
+              "tabla": {
+                "columnas": [
+                  "Lugar",
+                  "Mejor opción",
+                  "Por qué"
+                ],
+                "filas": [
+                  [
+                    "Pasillo, escalera, entrada",
+                    "Sensor de movimiento (PIR)",
+                    "Pasas sin quedarte y funciona a pilas"
+                  ],
+                  [
+                    "Baño, escritorio, sala",
+                    "Presencia mmWave",
+                    "Te quedas quieto y la luz debe mantenerse"
+                  ],
+                  [
+                    "Dormitorio",
+                    "Presencia mmWave",
+                    "Evita que la luz se apague mientras lees; revisa la sensibilidad para no activarla con tu pareja al lado"
+                  ],
+                  [
+                    "Cuarto con ventanas al sol",
+                    "Presencia mmWave",
+                    "El sol directo puede engañar a un PIR"
+                  ]
+                ]
+              }
+            },
+            {
+              "h3": "Voltaje y clavija"
+            },
+            {
+              "p": "Los sensores de presencia revisados funcionan a **5 V por USB**, así que lo que debes revisar es el **cargador**: que su etiqueta sirva con la red de tu país (110–127 V en México, Centroamérica, Colombia, Ecuador y Venezuela; 220 V en Perú, Chile, Argentina, Bolivia, Uruguay y Paraguay) y que la clavija encaje en tu tomacorriente. El FP1E no trae cargador. Aqara lista modelos distintos por región (PS-S03D y PS-S03E para el FP1E; PS-S02D y PS-S02E para el FP2), así que confirma el tuyo en la tienda."
+            },
+            {
+              "aviso": "El radar de 60 GHz emite ondas. En la ficha del FP2, Aqara indica una potencia máxima de salida de 20 dBm y aclara que esa cifra es para la región de la UE. Si te preocupa, revisa la ficha del modelo que vendan en tu país."
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**Presencia real:** el mmWave mantiene la luz encendida mientras estás quieto.",
+        "**El PIR sigue siendo muy bueno** en pasillos: barato, a pilas y con sensor de luz.",
+        "**Zigbee no carga el WiFi** (FP1E y P1); el FP2 evita comprar un hub Aqara para otros ecosistemas."
+      ],
+      "desventajas": [
+        "**Los de presencia necesitan corriente:** no van a pilas y hay que tener un tomacorriente cerca.",
+        "**Un PIR apaga la luz si te quedas quieto** y puede dispararse con calor o sol directo.",
+        "**Detectar ausencia tarda:** un sensor mmWave espera antes de apagar.",
+        "**El FP2 es el más caro** y sus funciones avanzadas piden montaje distinto (pared o techo)."
+      ],
+      "faq": [
+        {
+          "p": "¿Un sensor de presencia reemplaza a uno de movimiento?",
+          "r": "No siempre. En pasillos y entradas un sensor de movimiento a pilas es más práctico y barato; el de presencia conviene donde te quedas quieto."
+        },
+        {
+          "p": "¿Detecta mascotas el FP1E?",
+          "r": "Aqara dice que filtra la interferencia de mascotas, vidrio, espejos y aparatos eléctricos. Pruébalo en tu casa y ajusta la sensibilidad."
+        },
+        {
+          "p": "¿Necesito hub para un sensor de presencia?",
+          "r": "El FP1E sí: usa Zigbee con un hub Aqara. El FP2 se conecta por WiFi y, según Aqara, no pide hub Aqara para otros ecosistemas."
+        },
+        {
+          "p": "¿Funciona a pilas un sensor de presencia?",
+          "r": "Los dos de Aqara que revisamos, no: se conectan a la corriente por USB."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Qué sensor elegir según tu perfil",
+        "intro": "La regla corta: movimiento (PIR) donde pasas, presencia (mmWave) donde te quedas.",
+        "perfiles": [
+          {
+            "perfil": "Pasillos, escaleras y entradas",
+            "producto": "aqara-motion-sensor-p1",
+            "motivo": "Funciona a pilas, tiene sensor de luz y no necesita enchufe cerca."
+          },
+          {
+            "perfil": "Baño o escritorio con hub Aqara",
+            "producto": "aqara-fp1e",
+            "motivo": "Es la forma más económica de tener presencia real por Zigbee."
+          },
+          {
+            "perfil": "Sala o dormitorio con automatizaciones por zona",
+            "producto": "aqara-fp2",
+            "motivo": "Zonas, varias personas y sensor de luz sin depender de un hub Aqara."
+          }
+        ],
+        "alternativa": "Si no quieres un radar, puedes combinar un sensor de movimiento con un tiempo de espera más largo; la luz seguirá apagándose si te quedas quieto, pero con menos molestia."
+      },
+      "fuentes": [
+        {
+          "texto": "Wikipedia: Passive infrared sensor",
+          "url": "https://en.wikipedia.org/wiki/Passive_infrared_sensor"
+        },
+        {
+          "texto": "Texas Instruments: sensores de radar mmWave",
+          "url": "https://www.ti.com/sensors/mmwave-radar/overview.html"
+        },
+        {
+          "texto": "Aqara: Motion Sensor P1, especificaciones",
+          "url": "https://www.aqara.com/en/product/motion-sensor-p1/specs/"
+        },
+        {
+          "texto": "Aqara: Presence Sensor FP1E",
+          "url": "https://www.aqara.com/en/product/presence-sensor-fp1e/"
+        },
+        {
+          "texto": "Aqara: Presence Sensor FP1E, especificaciones",
+          "url": "https://www.aqara.com/en/product/presence-sensor-fp1e-specs/"
+        },
+        {
+          "texto": "Aqara: Presence Sensor FP2",
+          "url": "https://www.aqara.com/en/product/presence-sensor-fp2/"
+        },
+        {
+          "texto": "Aqara: Presence Sensor FP2, especificaciones",
+          "url": "https://www.aqara.com/en/product/presence-sensor-fp2/specs/"
+        },
+        {
+          "texto": "Matter Alpha: reseña del Aqara FP1E",
+          "url": "https://www.matteralpha.com/review/aqara-fp1e-presence-sensor-review"
+        },
+        {
+          "texto": "Zigbee2MQTT: Aqara FP1E",
+          "url": "https://www.zigbee2mqtt.io/devices/FP1E.html"
+        }
+      ]
     }
   ]
 }
