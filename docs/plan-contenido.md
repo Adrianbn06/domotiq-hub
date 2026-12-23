@@ -26,9 +26,8 @@ Cómo leer la lista:
 
 ### Bloque 2 — Clima, agua, energía y asistentes
 
-- [ ] T041 Productos nuevos: 3 parlantes con asistente — Amazon Echo Dot (5.ª gen.), Google Nest Mini y Apple HomePod mini (categoría nueva)
+- [ ] T041 Productos nuevos: 3 parlantes con asistente (categoría nueva). **Ojo, los modelos cambiaron en 2026** (revisado el 2026-12-23): Apple vende el HomePod mini 2 (adaptador de 100–240 V, Thread, sensor de temperatura y humedad, Siri en español y portugués); Amazon lanzó el Echo Dot (2026) con hub Zigbee, Matter y Thread (el Echo Dot de 5.ª gen. de 2022 no es router de borde Thread según Amazon Developer); Google cambió el Nest Mini por el Google Home Speaker, que Google Store México no vende. Antes de crear las fichas, confirmar qué modelo se vende oficialmente en la región y el voltaje del adaptador de cada uno.
 - [ ] T042 Comparativa: Apple HomePod mini vs Echo Dot 5.ª gen. (requiere T041)
-- [ ] T043 Guía: cómo hacer inteligente un televisor viejo
 - [ ] T044 Productos nuevos: Amazon Echo Show 8 y Google Nest Hub (2.ª gen.) (requiere T041)
 - [ ] T045 Comparativa: Echo Show 8 vs Nest Hub 2.ª gen. (requiere T044)
 - [ ] T046 Guía: domótica para adultos mayores: hacerles la vida más fácil
@@ -116,6 +115,8 @@ Cómo leer la lista:
 - [ ] T119 Guía: el futuro de la domótica: la IA generativa en la casa
 
 ## Hechos
+
+- [x] (2026-12-23) T043 Guía: cómo hacer inteligente un televisor viejo (HDMI-CEC con streaming, control infrarrojo WiFi y enchufe para la espera). T041 se dejó sin hacer: los modelos de parlantes cambiaron en 2026 (ver su nota)
 
 - [x] (2026-12-23) T040 Guía: tinaco o cisterna inteligente (flotador, aviso de rebalse, relé de contacto seco con contactor y avisos de electricista). Falta en el catálogo un sensor de nivel con ficha verificable
 
