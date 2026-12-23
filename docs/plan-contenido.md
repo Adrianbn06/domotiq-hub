@@ -38,7 +38,6 @@ Cómo leer la lista:
 - [ ] T051 Guía: cómo evitar que hackeen tus cámaras de seguridad WiFi
 - [ ] T052 Guía: activar la verificación en dos pasos (2FA) en tus apps de domótica
 - [ ] T053 Guía: micrófonos de Alexa y Google: qué escuchan realmente y cómo borrar las grabaciones
-- [ ] T057 Guía: simulación de presencia: que tu casa parezca habitada en vacaciones
 - [ ] T058 Productos nuevos: 3 tiras LED inteligentes — Tuya / Smart Life WiFi, Govee y Philips Hue Lightstrip (categoría nueva)
 - [ ] T059 Guía de compra: tiras LED inteligentes para tu setup gamer (requiere T058)
 - [ ] T060 Comparativa: Philips Hue vs Govee: ¿vale la pena pagar más por Hue? (requiere T058)
@@ -109,6 +108,8 @@ Cómo leer la lista:
 - [ ] T119 Guía: el futuro de la domótica: la IA generativa en la casa
 
 ## Hechos
+
+- [x] (2026-12-23) T057 Guía: simulación de presencia en vacaciones (modo ausente de Tapo, rutinas sin internet, horarios variables y sensor de apertura)
 
 - [x] (2026-12-23) T055 Guía: red de invitados, red IoT o VLAN para aislar dispositivos (opciones del router, mDNS y alternativas Zigbee y Thread)
 

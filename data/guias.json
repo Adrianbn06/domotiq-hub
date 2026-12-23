@@ -7138,6 +7138,200 @@
           "url": "https://www.aqara.com/en/product/hub-m2/specs/"
         }
       ]
+    },
+    {
+      "slug": "simulacion-presencia-casa-habitada-vacaciones",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "Simulación de presencia: cómo hacer que tu casa parezca habitada en vacaciones (2026)",
+      "tituloCorto": "Simulación de presencia: casa habitada en vacaciones",
+      "descripcion": "Cómo usar el modo ausente, horarios y sensores para que tu casa parezca habitada mientras viajas, y qué hacer para que funcione aunque se caiga internet.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "Una casa con todas las luces apagadas durante una semana entera da una señal clara: no hay nadie. Con unos pocos aparatos inteligentes puedes **encender y apagar luces a horas distintas**, como si alguien estuviera en casa, y **enterarte si se abre una puerta** mientras estás fuera.",
+        "En esta guía explicamos cómo funciona el «modo ausente» de los enchufes inteligentes, cómo armar horarios que no parezcan automáticos, qué hacer para que todo siga funcionando aunque se caiga internet y cómo sumar un aviso de apertura, con datos de TP-Link y Sonoff."
+      ],
+      "secciones": [
+        {
+          "titulo": "Cómo funciona el modo ausente",
+          "bloques": [
+            {
+              "p": "Algunos enchufes inteligentes tienen un **modo ausente**: encienden y apagan lo que tengan conectado, por ejemplo una lámpara, **a horas distintas** cada día, para que parezca que hay alguien en casa. TP-Link lo incluye en el Tapo P115 y en el Tapo P110."
+            },
+            {
+              "p": "La diferencia con un horario fijo es importante: una luz que se enciende todos los días a las 19:00 en punto es fácil de notar para quien observa la casa. El modo ausente, en cambio, los enciende y apaga en momentos distintos, según TP-Link."
+            },
+            {
+              "h3": "Que no dependa de internet"
+            },
+            {
+              "p": "Durante un viaje, un corte de luz o de internet es justo lo que no quieres que arruine la simulación. Según TP-Link, las rutinas y órdenes del Tapo P110 **siguen activas aunque se vaya la luz o se caiga internet**, y cuando vuelve la energía el enchufe puede quedar como estaba, apagado o encendido, según lo que elijas."
+            },
+            {
+              "oferta": "tapo-p115",
+              "motivo": "Para países de 110–127 V: enchufe con modo ausente que enciende y apaga una lámpara a horas distintas, según TP-Link."
+            },
+            {
+              "oferta": "tapo-p110",
+              "motivo": "Para países de 220 V: modo ausente y horarios que, según TP-Link, siguen activos aunque se corte la luz o internet."
+            }
+          ]
+        },
+        {
+          "titulo": "Arma una rutina que parezca real",
+          "bloques": [
+            {
+              "p": "Una buena simulación imita lo que haría una persona. Algunas ideas:"
+            },
+            {
+              "tabla": {
+                "columnas": [
+                  "Qué",
+                  "Cómo",
+                  "Con qué"
+                ],
+                "filas": [
+                  [
+                    "Luz de la sala al anochecer",
+                    "Modo ausente, o un horario que cambies cada pocos días",
+                    "Lámpara en un enchufe inteligente"
+                  ],
+                  [
+                    "Luz del dormitorio más tarde",
+                    "Otro horario, que empiece cuando se apaga la de la sala",
+                    "Segundo enchufe o un foco inteligente"
+                  ],
+                  [
+                    "Luz de entrada o pasillo",
+                    "Encendida al anochecer y apagada a medianoche",
+                    "Relé detrás del interruptor (con electricista)"
+                  ],
+                  [
+                    "Persianas o cortinas",
+                    "Abrir de mañana y cerrar de noche",
+                    "Motor o relé de cortinas"
+                  ]
+                ]
+              }
+            },
+            {
+              "p": "Los focos inteligentes también ayudan: el Tapo L530E, por ejemplo, permite programar horarios y los modos de amanecer y atardecer, según TP-Link. Y si la luz que quieres simular depende del interruptor de pared, un relé como el Sonoff MINIR4 admite temporizadores, cuentas regresivas y horarios en bucle desde la app, según Sonoff."
+            },
+            {
+              "aviso": "Los relés van conectados a la instalación eléctrica de tu casa: si no tienes experiencia, contrata a un electricista. Para la simulación, una lámpara en un enchufe inteligente es lo más simple."
+            },
+            {
+              "nota": "Revisa la **zona horaria** de la app antes de viajar: si está mal configurada, las luces se encenderán a horas raras."
+            }
+          ]
+        },
+        {
+          "titulo": "Sumar un aviso si se abre una puerta",
+          "bloques": [
+            {
+              "p": "Simular presencia ayuda, pero también conviene **enterarte** si pasa algo. Un **sensor de apertura** en la puerta de entrada te avisa en el celular cuando se abre. El Sonoff SNZB-04P funciona con un imán que debe quedar a menos de 20 mm del sensor con la puerta cerrada, y tiene un botón antisabotaje que detecta si alguien lo despega, según Sonoff."
+            },
+            {
+              "p": "Según Sonoff, las escenas locales entre el sensor y otros dispositivos Zigbee siguen funcionando sin internet; lo que necesita internet es la notificación en tu celular. Por eso conviene combinarlo con una sirena o una luz que se encienda en la casa."
+            },
+            {
+              "oferta": "sonoff-snzb-04p",
+              "motivo": "Sensor de apertura Zigbee con botón antisabotaje: avisa si se abre la puerta mientras estás de viaje. Necesita un hub Zigbee."
+            }
+          ]
+        },
+        {
+          "titulo": "Lista para antes de viajar",
+          "bloques": [
+            {
+              "lista": [
+                "**Prueba la rutina un par de días antes** y revisa que las luces se enciendan a las horas esperadas.",
+                "**Revisa la zona horaria** y la hora de la app.",
+                "**Elige qué pasa tras un corte de luz:** en el P110 puedes dejar que el enchufe vuelva a su estado anterior.",
+                "**Cambia las pilas** de los sensores que vas a dejar vigilando.",
+                "**Avisa a alguien de confianza** que pueda revisar la casa si recibes una alerta."
+              ]
+            },
+            {
+              "p": "Si es tu primera automatización, empieza por [tu primera rutina con Alexa](/articulos-editoriales/primera-rutina-alexa-desde-cero) o por los [primeros 5 dispositivos para tu casa inteligente](/articulos-editoriales/primeros-5-dispositivos-casa-inteligente-latinoamerica)."
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**Barato y sin obras:** una lámpara en un enchufe inteligente con modo ausente ya sirve.",
+        "**Horarios variables:** el modo ausente no repite siempre la misma hora.",
+        "**Funciona sin internet** en enchufes que guardan las rutinas, como el Tapo P110.",
+        "**Te enteras si se abre la puerta** con un sensor de apertura."
+      ],
+      "desventajas": [
+        "**No reemplaza a una alarma** ni a una persona que revise la casa.",
+        "**Las notificaciones necesitan internet** en la casa y en tu celular.",
+        "**Un horario fijo es fácil de notar:** conviene variarlo.",
+        "**Los relés de pared** requieren instalación eléctrica."
+      ],
+      "faq": [
+        {
+          "p": "¿Qué es el modo ausente de un enchufe inteligente?",
+          "r": "Una función que enciende y apaga lo que esté conectado, por ejemplo una lámpara, a horas distintas para que parezca que hay alguien en casa. TP-Link la incluye en el Tapo P115 y el P110."
+        },
+        {
+          "p": "¿Funciona si se corta internet mientras estoy de viaje?",
+          "r": "Depende del aparato. Según TP-Link, las rutinas del Tapo P110 siguen activas aunque se caiga internet o se vaya la luz. Lo que no te llegará sin internet son las notificaciones."
+        },
+        {
+          "p": "¿Cuántas luces necesito para simular presencia?",
+          "r": "Con dos alcanza para empezar: una en la sala al anochecer y otra en el dormitorio más tarde, con horarios distintos."
+        },
+        {
+          "p": "¿Cómo me entero si alguien entra?",
+          "r": "Con un sensor de apertura en la puerta que te avise en el celular. El Sonoff SNZB-04P además detecta si alguien lo despega, según Sonoff."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: qué necesitas para tus vacaciones",
+        "intro": "Con dos o tres aparatos tienes una simulación creíble y un aviso:",
+        "perfiles": [
+          {
+            "perfil": "Vivo en un país de 110–127 V",
+            "texto": "Un enchufe con modo ausente para una lámpara.",
+            "producto": "tapo-p115"
+          },
+          {
+            "perfil": "Vivo en un país de 220 V",
+            "texto": "Un enchufe con modo ausente y rutinas que siguen sin internet.",
+            "producto": "tapo-p110"
+          },
+          {
+            "perfil": "Quiero saber si abren la puerta",
+            "texto": "Un sensor de apertura con aviso al celular.",
+            "producto": "sonoff-snzb-04p"
+          }
+        ],
+        "alternativa": "si te preocupa un corte de luz durante el viaje, lee [qué pasa con tus dispositivos inteligentes cuando se corta la luz](/articulos-editoriales/cortes-de-luz-enchufes-focos-reles-inteligentes)."
+      },
+      "fuentes": [
+        {
+          "texto": "TP-Link: Tapo P115 (modo ausente)",
+          "url": "https://www.tp-link.com/us/home-networking/smart-plug/tapo-p115/"
+        },
+        {
+          "texto": "TP-Link Perú: Tapo P110 (modo ausente y rutinas sin internet)",
+          "url": "https://www.tp-link.com/pe/home-networking/smart-plug/tapo-p110/"
+        },
+        {
+          "texto": "Tapo: L530E (horarios y modos de amanecer y atardecer)",
+          "url": "https://www.tapo.com/uk/product/smart-light-bulb/tapo-l530e/"
+        },
+        {
+          "texto": "Sonoff: MINIR4 (temporizadores y horarios en bucle)",
+          "url": "https://sonoff.tech/products/sonoff-mini-extreme-wi-fi-smart-switch-minir4"
+        },
+        {
+          "texto": "Sonoff: SNZB-04P (imán, antisabotaje y escenas locales)",
+          "url": "https://sonoff.tech/products/sonoff-zigbee-door-window-sensor-snzb-04p"
+        }
+      ]
     }
   ]
 }
