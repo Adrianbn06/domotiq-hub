@@ -5558,6 +5558,189 @@
           "url": "https://www.home-assistant.io/integrations/tuya/"
         }
       ]
+    },
+    {
+      "slug": "tinaco-cisterna-inteligente-nivel-agua-bomba",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "Tinaco o cisterna inteligente: nivel de agua y control de la bomba (2026)",
+      "tituloCorto": "Tinaco o cisterna inteligente: nivel de agua y bomba",
+      "descripcion": "Qué puede hacer la domótica con el tinaco, la cisterna y la bomba de agua: avisos de rebalse, control a distancia y por qué siempre va con electricista.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "En muchas casas de la región el agua llega a una **cisterna** y una **bomba** la sube a un **tinaco o tanque elevado**. Cuando algo falla, te enteras tarde: el tinaco rebalsa por la azotea, la bomba trabaja sin agua o te quedas sin agua a mitad de la ducha.",
+        "La domótica puede avisarte y dejarte controlar la bomba desde el celular, pero **no reemplaza al flotador ni a una instalación bien hecha**. En esta guía explicamos qué parte se puede automatizar, con qué aparatos y qué parte tiene que hacer un electricista, con datos de las páginas oficiales de Shelly y Sonoff."
+      ],
+      "secciones": [
+        {
+          "titulo": "Cómo funciona hoy una bomba con flotador",
+          "bloques": [
+            {
+              "p": "La mayoría de las instalaciones usan **interruptores de flotador** (boyas eléctricas): un contacto que se abre o se cierra según la altura del agua. Uno en el tinaco apaga la bomba cuando se llena; otro en la cisterna la detiene cuando queda poca agua, para que no trabaje en seco. Es un sistema sencillo que **funciona sin internet y sin app**, y conviene mantenerlo."
+            },
+            {
+              "p": "Lo que el flotador no hace es **avisarte**: si se traba, si la bomba se queda encendida o si el tinaco rebalsa, nadie se entera hasta que el problema se ve. Ahí es donde la domótica suma."
+            },
+            {
+              "nota": "La regla de esta guía: los aparatos inteligentes **se agregan** a la protección que ya tienes; no se quita el flotador para que la bomba dependa del WiFi."
+            }
+          ]
+        },
+        {
+          "titulo": "Qué agrega la domótica",
+          "bloques": [
+            {
+              "h3": "1. Avisos de rebalse o fuga"
+            },
+            {
+              "p": "Un **sensor de fuga de agua** junto a la base del tinaco, en el punto donde caería el rebalse, o al lado de la bomba, te avisa en el celular apenas se moja el piso. El Sonoff SNZB-05P detecta desde 0,5 mm de agua y tiene protección IP67, según Sonoff. Lo explicamos a fondo en la guía de [sensores de fuga de agua](/articulos-editoriales/sensor-fuga-agua-evitar-inundaciones)."
+            },
+            {
+              "oferta": "sonoff-snzb-05p",
+              "motivo": "Sensor de fuga Zigbee a pilas para la base del tinaco o junto a la bomba: avisa del rebalse o de una fuga en cuanto se moja el piso. Necesita un hub Zigbee."
+            },
+            {
+              "h3": "2. Control a distancia y horarios de la bomba"
+            },
+            {
+              "p": "Para encender o apagar la bomba desde el celular, o programarla, se usa un **relé inteligente que no mueve la bomba directamente, sino un contactor**. El Shelly 1 Gen4 tiene **contactos secos** (libres de potencial): según Shelly, permiten el control mediante contactor, y la marca lo propone para automatizar bombas de riego, con una corriente máxima de conmutación de 16 A. Admite horarios, escenas y acciones locales, así que el horario funciona aunque se caiga internet."
+            },
+            {
+              "p": "Además tiene **una entrada para interruptor o botón**. Un electricista puede usarla para que el relé reciba una señal de la instalación (por ejemplo, un pulsador o un contacto auxiliar) y que la app muestre su estado."
+            },
+            {
+              "oferta": "shelly-1-gen4",
+              "motivo": "Relé de contacto seco de 16 A con WiFi, Zigbee y Matter: manda el contactor de la bomba y mantiene sus horarios sin internet. La instalación la debe hacer un electricista."
+            },
+            {
+              "h3": "3. Medir el nivel del tinaco"
+            },
+            {
+              "p": "Existen **sensores de nivel WiFi** (ultrasónicos o de presión) que muestran en la app cuánta agua queda. Todavía no tenemos en el catálogo un modelo con ficha del fabricante que podamos verificar, así que no recomendamos uno en concreto. Si compras uno, revisa en el anuncio: cómo se alimenta, la protección contra el agua (IP), el rango de medición y que el WiFi llegue hasta la azotea."
+            }
+          ]
+        },
+        {
+          "titulo": "Seguridad: lo que no se debe hacer",
+          "bloques": [
+            {
+              "aviso": "**Contrata a un electricista.** La bomba se conecta a la red eléctrica y trabaja junto al agua. Si no tienes experiencia con instalaciones eléctricas, no intentes cablear el relé, el contactor ni los flotadores por tu cuenta."
+            },
+            {
+              "lista": [
+                "**No conectes la bomba a un enchufe inteligente común.** Un motor es una carga inductiva y exige más que una lámpara: Sonoff, por ejemplo, pide no conectar al MINIR4 cargas inductivas, como motores, que superen su potencia nominal.",
+                "**Usa un contactor dimensionado para la bomba**, y que el relé inteligente solo lo mande. Shelly indica que las cargas inductivas que acepta su relé deben llevar un amortiguador RC.",
+                "**No quites el flotador de la cisterna:** es lo que evita que la bomba trabaje en seco si se corta el WiFi o falla la app.",
+                "**Protege los aparatos del agua:** el relé va dentro de un tablero o una caja cerrada, lejos de salpicaduras."
+              ]
+            },
+            {
+              "tabla": {
+                "columnas": [
+                  "Problema",
+                  "Qué lo resuelve",
+                  "Qué necesitas"
+                ],
+                "filas": [
+                  [
+                    "El tinaco rebalsa y nadie se entera",
+                    "Aviso en el celular",
+                    "Sensor de fuga y hub Zigbee"
+                  ],
+                  [
+                    "Quieres encender la bomba sin subir a la azotea",
+                    "Control a distancia",
+                    "Relé de contacto seco y contactor, instalados por un electricista"
+                  ],
+                  [
+                    "Quieres que la bomba trabaje solo en ciertas horas",
+                    "Horario local en el relé",
+                    "El mismo relé, con horarios guardados en el aparato"
+                  ],
+                  [
+                    "La bomba se queda trabajando sin agua",
+                    "Flotador en la cisterna",
+                    "Una instalación con flotador revisada por un electricista"
+                  ]
+                ]
+              }
+            },
+            {
+              "oferta": "sonoff-zbbridge-p",
+              "motivo": "Hub Zigbee que recibe la alerta del sensor de fuga y puede hacer sonar su alarma con una escena local, aunque se caiga el WiFi."
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**Te enteras a tiempo** de un rebalse o una fuga, aunque no estés en casa.",
+        "**Controlas la bomba sin subir a la azotea** y le pones horarios que funcionan sin internet.",
+        "**Se suma a la protección que ya tienes:** el flotador sigue haciendo su trabajo."
+      ],
+      "desventajas": [
+        "**Necesita electricista:** el relé y el contactor no son de instalar por tu cuenta.",
+        "**Los avisos al celular dependen de internet;** la alarma local del hub, no.",
+        "**El sensor de fuga necesita un hub Zigbee** y que la señal llegue hasta el tinaco.",
+        "**No tenemos todavía un sensor de nivel verificado** en el catálogo: si compras uno, revisa bien el anuncio."
+      ],
+      "faq": [
+        {
+          "p": "¿Puedo conectar la bomba de agua a un enchufe inteligente?",
+          "r": "No es buena idea. Un motor es una carga inductiva: lo correcto es un relé de contacto seco que mande un contactor dimensionado para la bomba, instalado por un electricista."
+        },
+        {
+          "p": "¿Funciona si se cae internet?",
+          "r": "El flotador sí, porque no depende de nada. El Shelly 1 Gen4 mantiene sus horarios y acciones locales, y un hub como el Sonoff ZBBridge-P hace sonar su alarma con una escena local. Lo que no llega sin internet es la notificación al celular."
+        },
+        {
+          "p": "¿Cómo me entero si el tinaco rebalsa?",
+          "r": "Con un sensor de fuga de agua en la base del tinaco o donde caería el agua del rebalse. Te avisa en el celular apenas se moja."
+        },
+        {
+          "p": "¿Puedo quitar el flotador si pongo un relé inteligente?",
+          "r": "No. El flotador de la cisterna evita que la bomba trabaje en seco aunque falle el WiFi; el relé se agrega, no lo reemplaza."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: por dónde empezar",
+        "intro": "Empieza por los avisos y deja la bomba para cuando tengas un electricista:",
+        "perfiles": [
+          {
+            "perfil": "Quiero enterarme si el tinaco rebalsa o hay una fuga",
+            "texto": "Un sensor de fuga en la base del tinaco o junto a la bomba.",
+            "producto": "sonoff-snzb-05p"
+          },
+          {
+            "perfil": "Quiero que suene una alarma aunque no haya internet",
+            "texto": "Un hub Zigbee que ejecute la escena en local.",
+            "producto": "sonoff-zbbridge-p"
+          },
+          {
+            "perfil": "Quiero manejar la bomba desde el celular",
+            "texto": "Un relé de contacto seco que mande un contactor, instalado por un electricista.",
+            "producto": "shelly-1-gen4"
+          }
+        ],
+        "alternativa": "si todavía no sabes si te conviene Zigbee o WiFi, lee [Zigbee vs Z-Wave vs WiFi](/articulos-editoriales/zigbee-vs-zwave-vs-wifi-2026)."
+      },
+      "fuentes": [
+        {
+          "texto": "Shelly: Shelly 1 Gen4 (contacto seco, contactor, bombas, entradas, cargas compatibles y horarios locales)",
+          "url": "https://www.shelly.com/es/products/shelly-1-gen4"
+        },
+        {
+          "texto": "Sonoff: SNZB-05P, sensor de fuga de agua",
+          "url": "https://sonoff.tech/products/sonoff-zigbee-water-leak-sensor-snzb-05p"
+        },
+        {
+          "texto": "Sonoff: Zigbee Bridge Pro (ZBBridge-P), escenas locales y alarma",
+          "url": "https://sonoff.tech/products/sonoff-zigbee-bridge-pro"
+        },
+        {
+          "texto": "Sonoff: MINIR4, preguntas frecuentes (cargas inductivas)",
+          "url": "https://sonoff.tech/products/sonoff-mini-extreme-wi-fi-smart-switch-minir4"
+        }
+      ]
     }
   ]
 }
