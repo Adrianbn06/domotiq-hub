@@ -10168,6 +10168,181 @@
           "url": "https://faq.wizconnected.com/hc/en/7-wiz-v2/faq/643-circadian-rhythm-what-does-it-do/"
         }
       ]
+    },
+    {
+      "slug": "cafetera-encienda-sola-enchufe-inteligente",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "Cómo hacer que tu cafetera de siempre se encienda sola al despertar (2026)",
+      "tituloCorto": "Cafetera que se enciende sola: cuáles sirven",
+      "descripcion": "Qué cafeteras funcionan con un enchufe inteligente y cuáles no, cómo saberlo antes de comprar, cómo programarla y qué cuidar para que sea segura.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "Despertar con el café ya hecho no requiere una cafetera inteligente: muchas veces basta con un **enchufe o tomacorriente inteligente** y un horario. Pero no todas las cafeteras sirven. Algunas arrancan solas al recibir corriente y otras se quedan esperando a que alguien pulse un botón.",
+        "En esta guía explicamos por qué pasa eso, cómo saber si tu cafetera sirve antes de comprar el enchufe, cómo programarla y qué cuidar para que sea segura, con datos de TP-Link y de las fichas de nuestro catálogo."
+      ],
+      "secciones": [
+        {
+          "titulo": "Por qué unas cafeteras sirven y otras no",
+          "bloques": [
+            {
+              "p": "Un enchufe inteligente solo hace una cosa: **dar o cortar la corriente**. No puede pulsar botones. Por eso la cafetera tiene que arrancar sola cuando vuelve la luz. TP-Link lo resume en sus preguntas frecuentes: si el aparato tiene su propio botón físico, hay que dejarlo en posición de **encendido** para que el enchufe pueda controlarlo."
+            },
+            {
+              "tabla": {
+                "columnas": [
+                  "Tipo de cafetera",
+                  "¿Sirve con un enchufe?",
+                  "Por qué"
+                ],
+                "filas": [
+                  [
+                    "De filtro con interruptor de palanca o basculante",
+                    "Sí, normalmente",
+                    "El interruptor queda en encendido y arranca al recibir corriente"
+                  ],
+                  [
+                    "Con botón táctil o electrónico",
+                    "Casi nunca",
+                    "Al volver la corriente queda en espera hasta que pulses el botón"
+                  ],
+                  [
+                    "De cápsulas o espresso automática",
+                    "Casi nunca",
+                    "Suelen necesitar un botón para cada preparación"
+                  ],
+                  [
+                    "Con su propio programador",
+                    "No hace falta el enchufe",
+                    "Ya puede programarse sola; el enchufe podría borrar su hora"
+                  ]
+                ]
+              }
+            },
+            {
+              "h3": "La prueba antes de comprar"
+            },
+            {
+              "lista": [
+                "**Deja el interruptor** de la cafetera en encendido, con agua y café.",
+                "**Desenchúfala** de la pared y vuelve a enchufarla.",
+                "**Si empieza a calentar sola,** sirve con un enchufe inteligente. Si se queda con una luz esperando, no."
+              ]
+            }
+          ]
+        },
+        {
+          "titulo": "Cómo programarla",
+          "bloques": [
+            {
+              "lista": [
+                "**Prepárala la noche anterior:** agua, filtro, café y el interruptor en encendido.",
+                "**Horario de encendido:** unos minutos antes de la hora en que te levantas.",
+                "**Horario de apagado:** programa que el enchufe la apague sola, por ejemplo una hora después, para que no se quede calentando la jarra.",
+                "**Usa el horario de la app del enchufe,** no un temporizador suelto, para que se repita todos los días."
+              ]
+            },
+            {
+              "oferta": "tapo-p115",
+              "motivo": "Para países de 110–127 V: enchufe de 15 A / 1800 W con horarios y medición de consumo; con la medición puedes ver si la cafetera realmente se encendió."
+            },
+            {
+              "oferta": "tapo-p110",
+              "motivo": "La versión de 220 V (Perú, Chile, Argentina y más): horarios y medición, con hasta 16 A / 3680 W en la versión de Perú."
+            },
+            {
+              "oferta": "sonoff-s31",
+              "motivo": "Alternativa de 110–127 V con medición de consumo, que también se puede usar en local con Home Assistant."
+            },
+            {
+              "nota": "La medición de consumo es muy útil aquí: si el enchufe marca unos pocos vatios a la hora del café, la cafetera no arrancó y está en espera. Lo explicamos en [medir el consumo de tus electrodomésticos](/articulos-editoriales/medir-consumo-electrodomesticos-enchufe-inteligente)."
+            }
+          ]
+        },
+        {
+          "titulo": "Seguridad",
+          "bloques": [
+            {
+              "aviso": "Una cafetera **calienta**: revisa que su potencia, que suele venir en la etiqueta de abajo, no pase del límite del enchufe. Nunca la programes sin agua, no la dejes encendida si sales de casa y no conectes el enchufe a una regleta o extensión sobrecargada. Si el enchufe o la cafetera se calientan de forma anormal, desconéctalos."
+            },
+            {
+              "lista": [
+                "**Nada de cafeteras viejas con cables pelados** o enchufes flojos.",
+                "**Pon la cafetera lejos** de cortinas y papeles.",
+                "**Compra un enchufe de marca** con certificaciones; lo vimos en [enchufes de dudosa procedencia](/articulos-editoriales/enchufes-inteligentes-dudosa-procedencia-riesgo-electrico)."
+              ]
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**Barato:** no hace falta cambiar de cafetera si la tuya arranca sola.",
+        "**La medición** te dice si de verdad se encendió.",
+        "**El apagado programado** evita que la jarra quede calentando."
+      ],
+      "desventajas": [
+        "**No sirve con cafeteras de botón táctil** ni con la mayoría de las de cápsulas.",
+        "**Hay que prepararla la noche anterior.**",
+        "**Es un aparato que calienta:** exige respetar la potencia y no dejarla sin agua."
+      ],
+      "faq": [
+        {
+          "p": "¿Cualquier cafetera funciona con un enchufe inteligente?",
+          "r": "No. Solo las que arrancan solas al recibir corriente, normalmente las de filtro con interruptor físico. Las de botón táctil suelen quedarse en espera."
+        },
+        {
+          "p": "¿Cómo sé si la mía sirve?",
+          "r": "Déjala con el interruptor en encendido, desenchúfala y vuelve a enchufarla. Si empieza a calentar sola, sirve."
+        },
+        {
+          "p": "¿Es seguro dejarla programada?",
+          "r": "Si respetas la potencia del enchufe, la dejas con agua y programas también el apagado, es razonable. No la dejes encendida si sales de casa."
+        },
+        {
+          "p": "¿Para qué sirve la medición de consumo?",
+          "r": "Para saber si la cafetera arrancó: si a la hora del café el enchufe marca muy pocos vatios, se quedó en espera."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: el enchufe para tu cafetera",
+        "intro": "Elige según el voltaje de tu país:",
+        "perfiles": [
+          {
+            "perfil": "Vivo en un país de 110–127 V",
+            "texto": "Un enchufe con horarios y medición.",
+            "producto": "tapo-p115"
+          },
+          {
+            "perfil": "Vivo en un país de 220 V",
+            "texto": "La versión de 220 V con medición.",
+            "producto": "tapo-p110"
+          },
+          {
+            "perfil": "Uso Home Assistant",
+            "texto": "Un enchufe con medición que funciona en local.",
+            "producto": "sonoff-s31"
+          }
+        ],
+        "alternativa": "si quieres despertar también con luz, mira el [despertador con luz](/articulos-editoriales/despertador-con-luz-simular-amanecer-focos-inteligentes)."
+      },
+      "fuentes": [
+        {
+          "texto": "Tapo: qué hacer si el enchufe no enciende o apaga el aparato (dejar su botón en encendido)",
+          "url": "https://tapo.com/in/faq/514/"
+        },
+        {
+          "texto": "TP-Link México: solución de problemas de enchufes e interruptores inteligentes",
+          "url": "https://www.tp-link.com/mx/support/faq/2974/"
+        },
+        {
+          "texto": "TP-Link: Tapo P115",
+          "url": "https://www.tp-link.com/us/home-networking/smart-plug/tapo-p115/"
+        },
+        {
+          "texto": "Sonoff: S31",
+          "url": "https://sonoff.tech/products/sonoff-s31-s31-lite-compact-design-smart-plug-with-energy-monitoring-us-type"
+        }
+      ]
     }
   ]
 }
