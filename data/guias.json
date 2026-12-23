@@ -10686,6 +10686,184 @@
           "url": "https://www.tp-link.com/us/home-networking/smart-plug/tapo-p115/"
         }
       ]
+    },
+    {
+      "slug": "iluminacion-circadiana-que-es-como-ayuda-descansar",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "Iluminación circadiana: qué es y cómo configurarla con focos inteligentes (2026)",
+      "tituloCorto": "Iluminación circadiana: qué es y cómo configurarla",
+      "descripcion": "Qué es la iluminación circadiana, cómo la hacen WiZ y Philips Hue con luz fría de día y cálida de noche, qué focos sirven y qué esperar de ella.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "La luz del sol cambia durante el día: en la mañana y al mediodía es más blanca y fría, y al atardecer se vuelve cálida y anaranjada. La **iluminación circadiana** intenta copiar ese cambio dentro de la casa: luz más fría y brillante de día, más cálida y tenue de noche. Los focos inteligentes que regulan el tono de blanco lo hacen solos.",
+        "En esta guía explicamos qué significa la temperatura de color, cómo lo hacen WiZ y Philips Hue según lo que publica cada marca, qué focos sirven y qué es razonable esperar, sin promesas que no podamos respaldar."
+      ],
+      "secciones": [
+        {
+          "titulo": "Qué es la temperatura de color",
+          "bloques": [
+            {
+              "p": "El tono de la luz blanca se mide en **kelvin (K)**: cuanto más bajo el número, más cálida y anaranjada; cuanto más alto, más fría y azulada. Un foco «blanco y color» o «blanco ajustable» puede moverse entre esos extremos, y la app lo cambia automáticamente según la hora."
+            },
+            {
+              "tabla": {
+                "columnas": [
+                  "Momento",
+                  "Tipo de luz",
+                  "Qué sugiere Philips Hue"
+                ],
+                "filas": [
+                  [
+                    "Mañana",
+                    "Fría y cada vez más brillante",
+                    "Luz fría que sube poco a poco, como un amanecer"
+                  ],
+                  [
+                    "Día",
+                    "Neutra o fría, brillante",
+                    "Para estar más despierto en horas de trabajo"
+                  ],
+                  [
+                    "Noche",
+                    "Cálida y tenue",
+                    "Por debajo de 2700 K para preparar el sueño"
+                  ]
+                ]
+              }
+            },
+            {
+              "p": "Philips Hue llama a esto parte de la **iluminación centrada en las personas** (Human Centric Lighting) y la describe como una forma de reproducir los patrones de la luz natural adentro, ajustando el brillo y la temperatura de color a lo largo del día. También aconseja limitar la luz azulada brillante una o dos horas antes de dormir."
+            },
+            {
+              "nota": "Lo que dicen las marcas sobre el ánimo, la energía o el sueño son **afirmaciones del fabricante**. Si tienes problemas para dormir, consulta a un profesional de la salud: un foco no reemplaza un tratamiento."
+            }
+          ]
+        },
+        {
+          "titulo": "Cómo lo hace WiZ",
+          "bloques": [
+            {
+              "p": "Según el centro de ayuda de WiZ, la app crea sola un **ritmo circadiano** que busca replicar los cambios naturales de la luz del sol: el foco sube el brillo poco a poco en la mañana con blanco frío, durante el día pasa a un blanco más neutro y brillante, y al acercarse la noche baja y se vuelve más cálido hasta quedar en modo luz nocturna. Las transiciones son lentas y suaves."
+            },
+            {
+              "lista": [
+                "**Se ajusta la hora** de despertar y de dormir, y el ritmo se adapta solo.",
+                "**Viene de serie y no se puede borrar,** según WiZ.",
+                "**Los ritmos personalizados no tienen transiciones lentas:** cambian de golpe en cada punto. Para un efecto circadiano, usa el ritmo de serie."
+              ]
+            },
+            {
+              "oferta": "wiz-a19-color",
+              "motivo": "Para países de 110–127 V: foco WiFi de color con el ritmo circadiano de WiZ incluido, sin puente."
+            },
+            {
+              "oferta": "wiz-a60-color-e27",
+              "motivo": "Para países de 220 V con rosca E27: el mismo ritmo circadiano de WiZ."
+            }
+          ]
+        },
+        {
+          "titulo": "Cómo lo hace Philips Hue",
+          "bloques": [
+            {
+              "p": "Philips Hue tiene una escena llamada **«Luz natural»** (Natural light) en su app. Según Hue, con esa escena las luces cambian solas a lo largo del día, de un azul frío que imita el mediodía a un ámbar cálido que imita el atardecer. Además, la rutina «Despertar» sube el brillo poco a poco en la mañana; lo explicamos en el [despertador con luz](/articulos-editoriales/despertador-con-luz-simular-amanecer-focos-inteligentes)."
+            },
+            {
+              "oferta": "philips-hue-white-color-a60-e27",
+              "motivo": "Para países de 220 V: foco Hue de color con la escena «Luz natural» que cambia el tono a lo largo del día."
+            },
+            {
+              "aviso": "Para que la iluminación circadiana funcione, el foco tiene que poder **cambiar el tono de blanco**. Un foco de un solo blanco (por ejemplo, solo cálido) puede subir y bajar el brillo, pero no cambiar de luz fría a cálida."
+            }
+          ]
+        },
+        {
+          "titulo": "Consejos para aprovecharla",
+          "bloques": [
+            {
+              "lista": [
+                "**Empieza por los cuartos donde pasas más tiempo:** el dormitorio, la sala o el escritorio.",
+                "**Ajusta las horas** al horario real de tu casa, no al del sol en otro país.",
+                "**No mezcles focos** que no regulen el tono en el mismo cuarto: se nota la diferencia.",
+                "**Combínalo con la noche:** la [rutina de buenas noches](/articulos-editoriales/rutina-buenas-noches-apagar-casa-un-comando) puede dejar el pasillo con luz cálida y tenue."
+              ]
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**Automático:** WiZ lo trae de serie y Hue con una escena.",
+        "**Luz más cálida de noche** sin acordarte de cambiarla.",
+        "**Funciona con focos que ya existen** en el catálogo."
+      ],
+      "desventajas": [
+        "**Los beneficios para la salud** son afirmaciones de los fabricantes.",
+        "**Necesitas focos que cambien el tono de blanco.**",
+        "**Los ritmos personalizados de WiZ** no tienen transiciones suaves."
+      ],
+      "faq": [
+        {
+          "p": "¿Qué es la iluminación circadiana?",
+          "r": "Una luz que cambia su tono y brillo a lo largo del día para imitar la luz del sol: más fría y brillante de día, más cálida y tenue de noche."
+        },
+        {
+          "p": "¿Qué focos sirven?",
+          "r": "Los que regulan el tono de blanco, como los WiZ de color o los Philips Hue White and Color. Un foco de un solo blanco no puede cambiar de frío a cálido."
+        },
+        {
+          "p": "¿Cómo la activo en WiZ?",
+          "r": "Viene de serie como ritmo circadiano en la app de WiZ. Se ajustan las horas de despertar y de dormir."
+        },
+        {
+          "p": "¿Me ayuda a dormir mejor?",
+          "r": "Las marcas lo afirman, pero no reemplaza a un profesional de la salud. Lo que sí está claro es que la luz de la noche queda más cálida y tenue sin tener que cambiarla a mano."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: luz que sigue al sol",
+        "intro": "Elige según tu voltaje y la marca que prefieras:",
+        "perfiles": [
+          {
+            "perfil": "Vivo en un país de 110–127 V y quiero lo más simple",
+            "texto": "Un foco WiZ con su ritmo circadiano.",
+            "producto": "wiz-a19-color"
+          },
+          {
+            "perfil": "Vivo en un país de 220 V y quiero lo más simple",
+            "texto": "El WiZ de 220 V con rosca E27.",
+            "producto": "wiz-a60-color-e27"
+          },
+          {
+            "perfil": "Ya uso Philips Hue",
+            "texto": "Un foco Hue con la escena «Luz natural».",
+            "producto": "philips-hue-white-color-a60-e27"
+          }
+        ],
+        "alternativa": "en 110–127 V con Hue, mira el [Philips Hue White and Color A19](/productos/philips-hue-white-color-a19)."
+      },
+      "fuentes": [
+        {
+          "texto": "WiZ Help Center: Circadian rhythm, what does it do?",
+          "url": "https://faq.wizconnected.com/hc/en/7-wiz-v2/faq/643-circadian-rhythm-what-does-it-do/"
+        },
+        {
+          "texto": "WiZ Help Center: Creating custom rhythms",
+          "url": "https://faq.wizconnected.com/hc/en/3-wiz/faq/226-creating-custom-rhythms/"
+        },
+        {
+          "texto": "Philips Hue: How lighting affects mood (iluminación circadiana)",
+          "url": "https://www.philips-hue.com/en-us/explore-hue/propositions/wellbeing"
+        },
+        {
+          "texto": "Philips Hue: Light solutions for windowless rooms (escena «Luz natural»)",
+          "url": "https://www.philips-hue.com/en-ca/explore-hue/blog/light-solutions-for-windowless-rooms"
+        },
+        {
+          "texto": "Philips Hue: Gentle wake up light ideas (por debajo de 2700 K para dormir)",
+          "url": "https://www.philips-hue.com/en-us/explore-hue/blog/wake-up"
+        }
+      ]
     }
   ]
 }
