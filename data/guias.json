@@ -8323,6 +8323,202 @@
           "url": "https://www.shelly.com/es/products/shelly-1-gen4"
         }
       ]
+    },
+    {
+      "slug": "compartir-control-casa-visitas-sin-acceso-total",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "Cómo compartir el control de tu casa inteligente con visitas sin darles acceso total (2026)",
+      "tituloCorto": "Compartir la casa inteligente sin dar acceso total",
+      "descripcion": "Cómo dar acceso a familiares, visitas o a quien cuida la casa sin entregar tu cuenta: niveles de acceso, compartir dispositivos sueltos, Matter y botones.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "Viene una visita por unos días, alguien cuida tu casa mientras viajas o quieres que tus padres prendan la luz desde su celular. La tentación es darles tu usuario y contraseña. Es justo lo que **no** conviene: con tu cuenta pueden cambiar todo, ver el historial de las cámaras o borrar dispositivos, y quitarles el acceso después significa cambiar tu contraseña.",
+        "En esta guía explicamos las formas correctas de compartir: niveles de acceso en la app de la casa, compartir solo algunos dispositivos, usar Matter para que cada persona use su propia app y, para visitas cortas, botones que no necesitan cuenta. Con datos de las páginas de Google, TP-Link, Sonoff y SmartThings."
+      ],
+      "secciones": [
+        {
+          "titulo": "Regla número uno: nunca compartas tu cuenta",
+          "bloques": [
+            {
+              "lista": [
+                "**Con tu cuenta, la otra persona puede todo:** agregar y borrar dispositivos, cambiar automatizaciones y ver el historial.",
+                "**No sabes quién hizo qué:** todo aparece como si lo hubieras hecho tú.",
+                "**Quitar el acceso es difícil:** tienes que cambiar la contraseña y volver a iniciar sesión en todos tus equipos.",
+                "**Rompe la verificación en dos pasos:** el código llegaría a tu celular cada vez que la otra persona inicie sesión."
+              ]
+            },
+            {
+              "p": "Casi todas las apps de domótica tienen una opción para **invitar a otra persona con su propia cuenta**. Úsala siempre."
+            }
+          ]
+        },
+        {
+          "titulo": "Niveles de acceso: administrador o miembro",
+          "bloques": [
+            {
+              "p": "Google Home lo resuelve con **niveles de acceso**. Según Google, al agregar a una persona a tu casa eliges:"
+            },
+            {
+              "tabla": {
+                "columnas": [
+                  "Nivel",
+                  "Qué puede hacer",
+                  "Para quién"
+                ],
+                "filas": [
+                  [
+                    "Administrador",
+                    "Agregar, administrar y quitar personas, agregar y quitar dispositivos, borrar la casa",
+                    "Tu pareja o quien administra la casa contigo"
+                  ],
+                  [
+                    "Miembro",
+                    "Controlar los dispositivos, con permiso limitado; puedes activar o desactivar su acceso a la Configuración y a la Actividad (como el historial de la cámara)",
+                    "Familiares, quien cuida la casa"
+                  ]
+                ]
+              }
+            },
+            {
+              "p": "Para una visita, lo más prudente es **Miembro sin acceso a la Actividad**: puede prender y apagar cosas, pero no ver el historial de las cámaras ni cambiar la configuración. Cuando se va, lo quitas de la casa."
+            },
+            {
+              "nota": "Google recomienda, si hay más de 6 miembros en la casa, priorizar la configuración de Voice Match para quienes necesitan controles específicos, como niños o invitados."
+            }
+          ]
+        },
+        {
+          "titulo": "Compartir solo algunos dispositivos",
+          "bloques": [
+            {
+              "p": "A veces no hace falta compartir toda la casa: basta con la luz de la habitación de huéspedes o el enchufe del ventilador. Varias apps permiten **compartir dispositivos sueltos**:"
+            },
+            {
+              "lista": [
+                "**Tapo (TP-Link):** desde la app puedes dar permisos a tu familia sobre un dispositivo, como el enchufe Tapo P125M, según TP-Link.",
+                "**eWeLink (Sonoff):** puedes compartir un enchufe, como el Sonoff S31, para que otras personas lo enciendan, lo apaguen y programen horarios, según Sonoff."
+              ]
+            },
+            {
+              "h3": "Con Matter, cada uno con su app"
+            },
+            {
+              "p": "Los dispositivos **Matter** admiten **varios administradores**: el mismo foco puede estar en tu Google Home y en el Apple Home de otra persona, cada uno con su cuenta. TP-Link lo indica en el foco Tapo L535E, y SmartThings lo llama «multi-admin»: permite compartir un dispositivo Matter ya agregado con otras plataformas."
+            },
+            {
+              "oferta": "tapo-p125m",
+              "motivo": "Enchufe Matter para 110–127 V: desde la app Tapo das permisos a tu familia, y con Matter cada persona lo usa desde su propio ecosistema, según TP-Link."
+            },
+            {
+              "oferta": "tapo-l535e",
+              "motivo": "Foco Matter para 110–127 V con varios administradores: lo compartes con otra persona sin darle tu cuenta, según TP-Link."
+            }
+          ]
+        },
+        {
+          "titulo": "Para visitas cortas: botones sin app",
+          "bloques": [
+            {
+              "p": "Para una visita de un fin de semana, a veces lo más simple es que **no necesite app**: un **botón inalámbrico** junto a la cama que encienda o apague la luz de la habitación, o que lance una escena. La persona no necesita cuenta ni celular configurado."
+            },
+            {
+              "p": "El Sonoff SNZB-01P distingue pulsación simple, doble y larga, así que un solo botón puede hacer tres cosas distintas. Necesita un hub Zigbee."
+            },
+            {
+              "oferta": "sonoff-snzb-01p",
+              "motivo": "Botón Zigbee para la habitación de visitas: tres acciones distintas (simple, doble y larga) sin app ni cuenta."
+            },
+            {
+              "h3": "Y el WiFi"
+            },
+            {
+              "p": "Si la visita también necesita internet, conéctala a la **red de invitados** del router, no a la tuya: así su celular no queda en la misma red que tus aparatos. Lo explicamos en [red de invitados o red IoT](/articulos-editoriales/red-invitados-vlan-aislar-dispositivos-iot)."
+            },
+            {
+              "aviso": "Cuando la visita se va, **quita su acceso**: sácala de la casa en la app, deja de compartir los dispositivos y, si le diste la clave de la red principal, cámbiala."
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**Cada persona con su cuenta:** sabes quién hizo qué y quitas el acceso en un minuto.",
+        "**Niveles de acceso:** en Google Home, un miembro puede controlar sin ver el historial de las cámaras.",
+        "**Matter permite varios administradores** con apps distintas.",
+        "**Un botón inalámbrico** sirve para visitas sin app."
+      ],
+      "desventajas": [
+        "**Cada app lo resuelve distinto:** hay que buscar la opción de compartir en cada una.",
+        "**No todas permiten niveles finos** de permisos.",
+        "**Hay que acordarse de quitar el acceso** cuando la visita se va.",
+        "**Los botones Zigbee necesitan un hub.**"
+      ],
+      "faq": [
+        {
+          "p": "¿Puedo darle a una visita mi usuario de la app?",
+          "r": "No conviene: con tu cuenta puede cambiar todo y ver tu historial, y para quitarle el acceso tendrías que cambiar la contraseña. Invítala con su propia cuenta."
+        },
+        {
+          "p": "¿Qué diferencia hay entre administrador y miembro en Google Home?",
+          "r": "Según Google, el administrador puede agregar y quitar personas y dispositivos; el miembro tiene permiso limitado, y puedes activar o desactivar su acceso a la Configuración y a la Actividad."
+        },
+        {
+          "p": "¿Puedo compartir solo un dispositivo?",
+          "r": "Sí, en apps como Tapo o eWeLink: compartes un enchufe o un foco sin dar acceso al resto de la casa."
+        },
+        {
+          "p": "¿Qué hago cuando la visita se va?",
+          "r": "Quítala de la casa en la app, deja de compartir los dispositivos y, si le diste la clave de tu red principal, cámbiala."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: cómo compartir según el caso",
+        "intro": "Invita con cuenta propia, comparte solo lo necesario y quita el acceso al final:",
+        "perfiles": [
+          {
+            "perfil": "Quiero que mi familia maneje un enchufe desde su app",
+            "texto": "Un enchufe Matter que se comparte con permisos.",
+            "producto": "tapo-p125m"
+          },
+          {
+            "perfil": "Quiero compartir una luz con alguien que usa otro ecosistema",
+            "texto": "Un foco Matter con varios administradores.",
+            "producto": "tapo-l535e"
+          },
+          {
+            "perfil": "Viene una visita por pocos días",
+            "texto": "Un botón inalámbrico en su habitación, sin app.",
+            "producto": "sonoff-snzb-01p"
+          }
+        ],
+        "alternativa": "si además quieres proteger tu propia cuenta, activa la [verificación en dos pasos](/articulos-editoriales/verificacion-dos-pasos-2fa-apps-domotica)."
+      },
+      "fuentes": [
+        {
+          "texto": "Google Nest: cómo administrar personas y permisos en la app de Google Home (niveles de acceso)",
+          "url": "https://support.google.com/googlenest/answer/9155535?hl=es-419"
+        },
+        {
+          "texto": "TP-Link: Tapo P125M (permisos para la familia y Matter)",
+          "url": "https://www.tp-link.com/us/home-networking/smart-plug/tapo-p125m/"
+        },
+        {
+          "texto": "TP-Link: Tapo L535E (Matter con varios administradores)",
+          "url": "https://www.tp-link.com/us/home-networking/smart-bulb/tapo-l535e/"
+        },
+        {
+          "texto": "Sonoff: S31 (compartir desde eWeLink)",
+          "url": "https://sonoff.tech/products/sonoff-s31-s31-lite-compact-design-smart-plug-with-energy-monitoring-us-type"
+        },
+        {
+          "texto": "SmartThings: integración Matter (multi-admin)",
+          "url": "https://support.smartthings.com/hc/en-us/articles/11219700390804"
+        },
+        {
+          "texto": "Sonoff: SNZB-01P (pulsación simple, doble y larga)",
+          "url": "https://sonoff.tech/products/sonoff-zigbee-wireless-switch-snzb-01p"
+        }
+      ]
     }
   ]
 }
