@@ -107,7 +107,7 @@ const PAGINAS = {
 <p>Hoy el sitio reúne <strong>${n.productos} fichas de producto</strong>, ${n.comparativas} comparativas, ${n.guias} guías prácticas, ${n.mejores} guías de compra por red eléctrica y páginas para ${n.paises} países de la región, además de un <a href="/comparar">comparador</a> y un <a href="/glosario">glosario</a>. Todo está escrito en español neutro y pensado para las dos redes eléctricas de Latinoamérica: 110–127 V y 220 V.</p>
 
 <h2>Quiénes somos</h2>
-<p>OfertasDomoticas.com es un proyecto pequeño e independiente, hecho desde Latinoamérica. Empezamos a construirlo en marzo de 2026 y firmamos nuestros textos como «Equipo OfertasDomoticas». No somos una tienda: no vendemos productos ni gestionamos pedidos, envíos ni garantías.</p>
+<p>OfertasDomoticas.com es un proyecto pequeño e independiente, hecho desde <a href="/paises/ecuador">Ecuador</a> para toda Latinoamérica. Empezamos a construirlo en marzo de 2026 y firmamos nuestros textos como «Equipo OfertasDomoticas». No somos una tienda: no vendemos productos ni gestionamos pedidos, envíos ni garantías.</p>
 <p>Lo hacemos porque muchas reseñas de domótica en español dan por hecho la red y las tiendas de España o de Estados Unidos. Aquí cada ficha te dice si el producto sirve con la red de tu país y qué versión pedir.</p>
 
 <h2>Cómo verificamos cada dato</h2>
