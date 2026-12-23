@@ -7524,6 +7524,179 @@
           "url": "https://www.evehome.com/en-us/eve-energy"
         }
       ]
+    },
+    {
+      "slug": "microfonos-alexa-google-que-escuchan-borrar-grabaciones",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "Micrófonos de Alexa y Google: qué escuchan realmente y cómo borrar las grabaciones (2026)",
+      "tituloCorto": "Alexa y Google: qué escuchan y cómo borrar grabaciones",
+      "descripcion": "Qué graban los parlantes con Alexa o Google, cuándo envían audio a la nube y cómo ver, borrar o dejar de guardar tus grabaciones de voz.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "La duda es habitual: si el parlante responde cuando dices «Alexa» u «Ok Google», ¿está escuchando todo el día? La respuesta corta: el micrófono está encendido para detectar la palabra de activación, pero según los fabricantes **no guarda ni envía audio hasta que la detecta**. Lo que dices después sí viaja a la nube, y puede quedar guardado.",
+        "En esta guía explicamos cómo funciona por debajo la palabra de activación, qué se guarda en tu cuenta, cómo borrar las grabaciones en Alexa y en Google, y qué alternativas hay para controlar la casa sin micrófonos, con datos de las páginas oficiales de Amazon y Google."
+      ],
+      "secciones": [
+        {
+          "titulo": "Qué escucha el parlante y cuándo envía audio",
+          "bloques": [
+            {
+              "h3": "La palabra de activación se detecta en el aparato"
+            },
+            {
+              "p": "Amazon lo explica en su página de privacidad: los dispositivos Echo están diseñados para detectar **solo la palabra de activación** que elegiste (por ejemplo, Alexa, Amazon, Computer, Echo o Ziggy), reconociendo patrones acústicos. Según Amazon, **no se guarda ni se envía audio a la nube** a menos que el dispositivo detecte esa palabra o actives Alexa con un botón."
+            },
+            {
+              "p": "Cuando la detecta, aparece una señal visual: según Amazon, el anillo de luz del Echo se enciende para indicar que está grabando tu pedido y enviándolo a la nube. Ahí Amazon procesa el pedido y crea una **transcripción en texto** para entenderlo y responder."
+            },
+            {
+              "h3": "Lo que cambió en 2025"
+            },
+            {
+              "p": "Algunos Echo tenían una opción para procesar la voz en el propio aparato, sin enviarla a la nube. Amazon la eliminó el **28 de marzo de 2025**, según The Register: solo existía en el Echo Dot de 4.ª generación y en los Echo Show 10 y 15. Desde entonces, los pedidos de voz a Alexa se procesan en la nube."
+            },
+            {
+              "h3": "Google: qué usa para anuncios"
+            },
+            {
+              "p": "Google aclara en su centro de seguridad de Nest que puede usar el **texto** de lo que le pides al Asistente para personalizar anuncios, pero **no la grabación de audio**. Puedes revisar y desactivar la personalización de anuncios en la configuración de tu cuenta."
+            }
+          ]
+        },
+        {
+          "titulo": "Cómo borrar las grabaciones",
+          "bloques": [
+            {
+              "h3": "En Alexa"
+            },
+            {
+              "lista": [
+                "**En la app de Alexa:** Más > Privacidad de Alexa > Administrar tus datos de Alexa > Pedidos de voz y escritos, y elige cada cuánto se borran tus grabaciones.",
+                "**Con la voz**, si activas el borrado por voz en la app: «Alexa, borra lo que acabo de decir», «borra todo lo que dije hoy» o «borra todo mi historial de voz».",
+                "**Ojo con Alexa+:** Amazon indica que con Alexa+ no se puede borrar el historial por voz; hay que hacerlo desde la app o la configuración de privacidad."
+              ]
+            },
+            {
+              "p": "Amazon advierte que, con el borrado por voz activado, **cualquier persona** con acceso a tus dispositivos puede pedirle a Alexa que borre las grabaciones de tu cuenta."
+            },
+            {
+              "h3": "En Google"
+            },
+            {
+              "lista": [
+                "**Borrar una por una o todas:** desde tu Cuenta de Google, en Datos y privacidad > Actividad web y de aplicaciones, puedes buscar y borrar tus grabaciones de audio.",
+                "**Borrado automático:** se activa en la misma sección. Google aclara que se aplica a **toda** tu Actividad web y de aplicaciones, no solo al audio.",
+                "**Dejar de guardar audio:** si la opción de incluir grabaciones de audio no está activada, no se guardan en tu cuenta las grabaciones de tus interacciones de voz. Google avisa que **desactivarla no borra** el audio guardado antes: hay que borrarlo aparte."
+              ]
+            },
+            {
+              "nota": "Los nombres de los menús y las frases de voz los traducimos al español desde las páginas de ayuda en inglés; en tu app o en tu idioma pueden cambiar un poco."
+            }
+          ]
+        },
+        {
+          "titulo": "Controlar la casa sin micrófonos",
+          "bloques": [
+            {
+              "p": "Si prefieres no tener micrófonos en algunas habitaciones, como el dormitorio, la casa se puede automatizar igual con **botones y sensores**:"
+            },
+            {
+              "lista": [
+                "**Un botón inalámbrico** en la mesa de noche para apagar todo o encender una escena, sin hablar.",
+                "**Sensores de movimiento** que enciendan y apaguen la luz solos.",
+                "**Automatizaciones locales en un hub**, que no pasan por un asistente de voz."
+              ]
+            },
+            {
+              "oferta": "sonoff-snzb-01p",
+              "motivo": "Botón Zigbee sin micrófono: con una pulsación simple, doble o larga lanza escenas distintas, sin hablarle a un asistente."
+            },
+            {
+              "oferta": "sonoff-snzb-03p",
+              "motivo": "Sensor de movimiento Zigbee que enciende y apaga la luz solo, sin voz ni micrófono."
+            },
+            {
+              "oferta": "aqara-hub-m3",
+              "motivo": "Hub con Zigbee, Thread y Matter que ejecuta automatizaciones en local, sin depender de un asistente de voz."
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**La palabra de activación se detecta en el aparato,** según Amazon: no se envía audio antes de oírla.",
+        "**Hay señales visuales** cuando el parlante graba.",
+        "**Puedes borrar las grabaciones** en Alexa y en Google, y programar el borrado automático.",
+        "**La casa se puede automatizar sin micrófonos** con botones, sensores y hubs locales."
+      ],
+      "desventajas": [
+        "**Los pedidos a Alexa se procesan en la nube** desde que Amazon quitó el procesamiento local, en marzo de 2025.",
+        "**Google puede usar el texto de tus pedidos** para personalizar anuncios, si no lo desactivas.",
+        "**Desactivar el guardado de audio en Google no borra** lo guardado antes.",
+        "**El borrado por voz de Alexa** lo puede usar cualquiera con acceso a tus dispositivos."
+      ],
+      "faq": [
+        {
+          "p": "¿Alexa está escuchando todo el tiempo?",
+          "r": "El micrófono está atento a la palabra de activación, pero según Amazon no se guarda ni se envía audio a la nube hasta que la detecta o pulsas el botón de acción."
+        },
+        {
+          "p": "¿Cómo borro mis grabaciones de Alexa?",
+          "r": "En la app de Alexa, en Privacidad de Alexa > Administrar tus datos de Alexa, o con la voz si activas el borrado por voz. Con Alexa+ hay que hacerlo desde la app."
+        },
+        {
+          "p": "¿Cómo dejo de guardar mis grabaciones en Google?",
+          "r": "Desactiva la opción de guardar grabaciones de audio en tu Actividad web y de aplicaciones. Google avisa que eso no borra lo guardado antes: bórralo aparte."
+        },
+        {
+          "p": "¿Google usa mis grabaciones para anuncios?",
+          "r": "Según Google, puede usar el texto de tus pedidos al Asistente para personalizar anuncios, pero no la grabación de audio. Puedes desactivar la personalización de anuncios en tu cuenta."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: cómo reducir lo que escuchan",
+        "intro": "Revisa la configuración de privacidad y, donde prefieras, cambia la voz por botones y sensores:",
+        "perfiles": [
+          {
+            "perfil": "No quiero micrófonos en el dormitorio",
+            "texto": "Un botón inalámbrico para tus escenas.",
+            "producto": "sonoff-snzb-01p"
+          },
+          {
+            "perfil": "Quiero que la luz se maneje sola",
+            "texto": "Un sensor de movimiento que la encienda y apague.",
+            "producto": "sonoff-snzb-03p"
+          },
+          {
+            "perfil": "Quiero automatizar sin depender de un asistente",
+            "texto": "Un hub que ejecute las automatizaciones en local.",
+            "producto": "aqara-hub-m3"
+          }
+        ],
+        "alternativa": "si dudas entre asistentes, compara [Alexa, Google Home y Apple Home](/articulos-editoriales/alexa-vs-google-home-vs-homekit), que también repasa sus diferencias de privacidad."
+      },
+      "fuentes": [
+        {
+          "texto": "Amazon: Alexa, los dispositivos Echo y tu privacidad (palabra de activación, indicador de luz, nube)",
+          "url": "https://digprjsurvey.amazon.com/csad/help/node/GVP69FUJ48X9DK8V"
+        },
+        {
+          "texto": "Amazon: pídele a Alexa que borre tu historial de voz",
+          "url": "https://digprjsurvey.amazon.com/csad/help/node/GYRPHMGANH7M2BNH"
+        },
+        {
+          "texto": "Google: cómo administrar las grabaciones de audio en tu Actividad web y de aplicaciones",
+          "url": "https://support.google.com/websearch/answer/6030020?hl=es-419"
+        },
+        {
+          "texto": "Google Safety Center: compromisos de privacidad de Nest (texto de los pedidos y anuncios)",
+          "url": "https://safety.google/nest/"
+        },
+        {
+          "texto": "The Register: Amazon elimina el procesamiento local de Alexa (28 de marzo de 2025)",
+          "url": "https://www.theregister.com/2025/03/17/amazon_kills_on_device_alexa/"
+        }
+      ]
     }
   ]
 }
