@@ -7332,6 +7332,198 @@
           "url": "https://sonoff.tech/products/sonoff-zigbee-door-window-sensor-snzb-04p"
         }
       ]
+    },
+    {
+      "slug": "verificacion-dos-pasos-2fa-apps-domotica",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "Verificación en dos pasos (2FA) en tus apps de domótica: cómo activarla (2026)",
+      "tituloCorto": "Verificación en dos pasos en tus apps de domótica",
+      "descripcion": "Por qué activar la verificación en dos pasos en las cuentas que manejan tu casa, cómo hacerlo en Tapo, Google, Apple y Amazon, y qué hacer si no existe.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "Quien entra a la cuenta de la app con la que manejas tu casa puede apagar las luces, abrir lo que esté automatizado o ver tus cámaras. Y casi siempre basta con una contraseña: si la usas en otros sitios y se filtra, la cuenta queda expuesta. La **verificación en dos pasos** (también llamada 2FA) agrega un segundo candado: además de la contraseña, un código que llega a tu celular.",
+        "En esta guía explicamos cómo funciona, cómo activarla en las cuentas que más se usan en domótica (Tapo, Google, Apple y Amazon) y qué hacer con las apps que no la ofrecen, con datos de sus páginas de ayuda oficiales."
+      ],
+      "secciones": [
+        {
+          "titulo": "Cómo funciona la verificación en dos pasos",
+          "bloques": [
+            {
+              "p": "Cuando alguien inicia sesión en tu cuenta desde un celular o una computadora nueva, además de la contraseña se le pide un **código temporal** que solo llega a un dispositivo tuyo (por notificación, mensaje, correo o una app de códigos). Sin ese código no puede entrar, aunque tenga tu contraseña."
+            },
+            {
+              "p": "Google lo explica así en su ayuda: la verificación en 2 pasos, también conocida como autenticación de dos factores, agrega un nivel de protección adicional a tu cuenta **en caso de que roben tu contraseña**."
+            },
+            {
+              "nota": "Los dispositivos de confianza (tu celular de siempre) normalmente no te piden el código cada vez. El código aparece cuando alguien intenta entrar desde un equipo nuevo."
+            }
+          ]
+        },
+        {
+          "titulo": "Cómo activarla en las cuentas más usadas",
+          "bloques": [
+            {
+              "tabla": {
+                "columnas": [
+                  "Cuenta",
+                  "Para qué apps",
+                  "Dónde se activa"
+                ],
+                "filas": [
+                  [
+                    "TP-Link (app Tapo)",
+                    "Enchufes, focos y cámaras Tapo",
+                    "En la app Tapo: Yo > Ver cuenta > Seguridad de inicio de sesión (en inglés: Me > View Account > Login Security)"
+                  ],
+                  [
+                    "Cuenta de Google",
+                    "Google Home y Nest",
+                    "En la configuración de seguridad de tu cuenta de Google"
+                  ],
+                  [
+                    "Cuenta de Apple",
+                    "App Casa (Apple Home)",
+                    "Autenticación de dos factores de la cuenta de Apple"
+                  ],
+                  [
+                    "Cuenta de Amazon",
+                    "Alexa",
+                    "En Inicio de sesión y seguridad de tu cuenta de Amazon"
+                  ]
+                ]
+              }
+            },
+            {
+              "h3": "En la app Tapo, paso a paso"
+            },
+            {
+              "p": "Según TP-Link, con la verificación en dos pasos activada, cualquier dispositivo nuevo que inicie sesión con tu cuenta tiene que ingresar un **código temporal**. Se activa así:"
+            },
+            {
+              "lista": [
+                "**Abre la app Tapo** y entra a **Yo** (según la versión, el botón está abajo a la derecha o arriba a la izquierda).",
+                "**Ve a Ver cuenta > Seguridad de inicio de sesión** (en inglés, View Account > Login Security) y activa **Verificación en dos pasos** (Two-Step Verification).",
+                "**El código llega por notificación** de la app a tus dispositivos de confianza; el correo es la alternativa. Para recibir la notificación, el celular tiene que tener activados los permisos de notificaciones.",
+                "**Revisa los dispositivos de confianza** en la misma sección: si quitas uno, se cierra su sesión y tendrá que pedir un código para volver a entrar."
+              ]
+            },
+            {
+              "p": "TP-Link agrega dos consejos: si el correo con el código no llega, revisa la carpeta de spam, y si pediste varios códigos seguidos, solo el último es válido."
+            },
+            {
+              "oferta": "tapo-p115",
+              "motivo": "Para países de 110–127 V: enchufe con medición de consumo que se maneja desde la app Tapo, que tiene verificación en dos pasos, según TP-Link."
+            },
+            {
+              "oferta": "tapo-p110",
+              "motivo": "Para países de 220 V: enchufe con medición de consumo de la misma app Tapo, con verificación en dos pasos disponible."
+            }
+          ]
+        },
+        {
+          "titulo": "Si una app no tiene verificación en dos pasos",
+          "bloques": [
+            {
+              "p": "No todas las apps de domótica la ofrecen. Al cierre de esta guía no encontramos en las páginas oficiales de **eWeLink** (Sonoff) ni de **Smart Life / Tuya** una opción de verificación en dos pasos para la cuenta. Eso no las hace inseguras por sí solas, pero la contraseña es la única protección. Para esas cuentas:"
+            },
+            {
+              "lista": [
+                "**Usa una contraseña única** que no uses en ningún otro sitio, idealmente guardada en un gestor de contraseñas.",
+                "**Protege el correo de esa cuenta** con verificación en dos pasos: es lo que se usa para recuperar la contraseña.",
+                "**No compartas tu usuario:** usa la opción de compartir dispositivos o la casa con otros miembros, para que cada uno tenga su propia cuenta.",
+                "**Revisa la lista de dispositivos y sesiones** de la app de vez en cuando."
+              ]
+            },
+            {
+              "h3": "O evita la cuenta"
+            },
+            {
+              "p": "Otra forma de reducir el riesgo es usar aparatos que no necesiten una cuenta en la nube. El Eve Energy, por ejemplo, no necesita suscripción ni registro y no usa una nube propia, según Eve: funciona por Matter en local."
+            },
+            {
+              "oferta": "eve-energy-matter",
+              "motivo": "Enchufe Matter sobre Thread que no necesita cuenta ni nube de Eve, según el fabricante: no hay contraseña que robar."
+            },
+            {
+              "aviso": "Activa la verificación en dos pasos también en el correo electrónico con el que te registraste en cada app. Si alguien entra a tu correo, puede pedir el cambio de contraseña de todas tus cuentas."
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**Un segundo candado:** aunque roben tu contraseña, sin el código no entran.",
+        "**Se activa en minutos** en Tapo, Google, Apple y Amazon.",
+        "**Tus dispositivos de confianza** no piden el código cada vez.",
+        "**Protege también tus cámaras,** si las manejas desde la misma cuenta."
+      ],
+      "desventajas": [
+        "**No todas las apps la ofrecen:** no la encontramos en eWeLink ni en Smart Life.",
+        "**Si pierdes el celular,** necesitas otro método para recibir el código: configúralo antes.",
+        "**Un paso más** al iniciar sesión en un equipo nuevo."
+      ],
+      "faq": [
+        {
+          "p": "¿Qué es la verificación en dos pasos?",
+          "r": "Un segundo paso al iniciar sesión: además de la contraseña, un código temporal que llega a un dispositivo tuyo. Según Google, agrega protección en caso de que roben tu contraseña."
+        },
+        {
+          "p": "¿Cómo activo la verificación en dos pasos en Tapo?",
+          "r": "En la app Tapo, entra a Yo > Ver cuenta > Seguridad de inicio de sesión y activa Verificación en dos pasos, según TP-Link. El código llega por notificación o por correo."
+        },
+        {
+          "p": "¿eWeLink o Smart Life tienen verificación en dos pasos?",
+          "r": "Al cierre de esta guía no la encontramos en sus páginas oficiales. Usa una contraseña única y protege con verificación en dos pasos el correo de esa cuenta."
+        },
+        {
+          "p": "¿Qué pasa si pierdo el celular?",
+          "r": "Necesitarás otro método para recibir el código, como el correo o un segundo dispositivo de confianza. Configúralo antes de que haga falta."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: cuentas protegidas o aparatos sin cuenta",
+        "intro": "Activa la verificación en dos pasos donde exista y, donde no, reduce lo que depende de una contraseña:",
+        "perfiles": [
+          {
+            "perfil": "Uso la app Tapo en un país de 110–127 V",
+            "texto": "Activa la verificación en dos pasos en la app.",
+            "producto": "tapo-p115"
+          },
+          {
+            "perfil": "Uso la app Tapo en un país de 220 V",
+            "texto": "La misma app, con la misma protección.",
+            "producto": "tapo-p110"
+          },
+          {
+            "perfil": "No quiero depender de ninguna cuenta",
+            "texto": "Un enchufe Matter que funcione en local, sin registro.",
+            "producto": "eve-energy-matter"
+          }
+        ],
+        "alternativa": "si además quieres separar tus aparatos de tu red principal, lee [cómo usar una red de invitados o una red IoT](/articulos-editoriales/red-invitados-vlan-aislar-dispositivos-iot)."
+      },
+      "fuentes": [
+        {
+          "texto": "TP-Link Latinoamérica: verificación en dos pasos en la app Tapo",
+          "url": "https://www.tp-link.com/latam/support/faq/3395/"
+        },
+        {
+          "texto": "Google: cómo activar la Verificación en 2 pasos",
+          "url": "https://support.google.com/accounts/answer/185839?hl=es-419"
+        },
+        {
+          "texto": "Apple: autenticación de dos factores para la cuenta de Apple",
+          "url": "https://support.apple.com/es-lamr/102660"
+        },
+        {
+          "texto": "Amazon Pay: verificación en dos pasos de la cuenta de Amazon",
+          "url": "https://payments.amazon.com/help/5969"
+        },
+        {
+          "texto": "Eve: Eve Energy (sin suscripción, registro ni nube de Eve)",
+          "url": "https://www.evehome.com/en-us/eve-energy"
+        }
+      ]
     }
   ]
 }
