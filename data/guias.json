@@ -8519,6 +8519,190 @@
           "url": "https://sonoff.tech/products/sonoff-zigbee-wireless-switch-snzb-01p"
         }
       ]
+    },
+    {
+      "slug": "actualizar-firmware-dispositivos-iot-seguridad",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "Cómo actualizar el firmware de tus dispositivos inteligentes para corregir fallos de seguridad (2026)",
+      "tituloCorto": "Actualizar el firmware de tus dispositivos inteligentes",
+      "descripcion": "Por qué actualizar el firmware de enchufes, focos y hubs, cómo hacerlo sin riesgo, qué hacer si falla y cómo saber cuántos años recibirá actualizaciones.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "El **firmware** es el programa que viene dentro de cada enchufe, foco, sensor o hub. Como cualquier programa, puede tener errores, y algunos son fallos de seguridad. Las actualizaciones los corrigen, agregan funciones y a veces mejoran la conexión. Pero solo sirven si se instalan.",
+        "En esta guía explicamos por qué importan las actualizaciones, cómo instalarlas sin dejar un aparato inservible, qué hacer si una falla y cómo saber, antes de comprar, cuántos años recibirá actualizaciones un dispositivo, con datos de NIST, del gobierno británico, de Signify y de Sonoff."
+      ],
+      "secciones": [
+        {
+          "titulo": "Por qué importan las actualizaciones",
+          "bloques": [
+            {
+              "p": "Las normas de seguridad para aparatos conectados le dan mucho peso a las actualizaciones. El documento **NIST IR 8425**, del instituto de estándares de Estados Unidos, incluye entre sus criterios básicos que el software del producto **se pueda actualizar con un mecanismo seguro**."
+            },
+            {
+              "p": "En el Reino Unido, desde el **29 de abril de 2024**, los fabricantes de aparatos conectados deben **publicar el periodo mínimo de actualizaciones de seguridad**, según la guía del gobierno británico. Ese dato, cuando existe, es de los más útiles para decidir una compra."
+            },
+            {
+              "h3": "Cuánto tiempo actualizan algunas marcas"
+            },
+            {
+              "tabla": {
+                "columnas": [
+                  "Marca",
+                  "Periodo de actualizaciones",
+                  "Según"
+                ],
+                "filas": [
+                  [
+                    "WiZ",
+                    "Al menos 60 meses desde la compra a un revendedor autorizado",
+                    "Ficha del WiZ A19"
+                  ],
+                  [
+                    "Philips Hue",
+                    "Al menos 60 meses desde la compra a un revendedor autorizado",
+                    "Ficha del Hue A19"
+                  ]
+                ]
+              }
+            },
+            {
+              "nota": "Si un vendedor no publica cuánto tiempo actualizará un producto, asume que no hay compromiso. Lo explicamos en [riesgos de los dispositivos genéricos](/articulos-editoriales/riesgos-dispositivos-genericos-sin-marca-red)."
+            },
+            {
+              "oferta": "wiz-a19-color",
+              "motivo": "Foco de color para 110–127 V con al menos 60 meses de actualizaciones de software, según WiZ."
+            },
+            {
+              "oferta": "philips-hue-white-color-a19",
+              "motivo": "Foco Zigbee para 110–130 V con al menos 60 meses de actualizaciones, según Philips Hue. Funciona sin WiFi."
+            }
+          ]
+        },
+        {
+          "titulo": "Cómo actualizar sin riesgo",
+          "bloques": [
+            {
+              "p": "En casi todas las apps, el aviso aparece solo en el dispositivo o en una sección de actualizaciones. Para que salga bien:"
+            },
+            {
+              "lista": [
+                "**No cortes la corriente** mientras se actualiza: un corte a mitad puede dejar el aparato sin funcionar.",
+                "**Que tenga buena señal:** acerca el hub o el router si el aparato suele desconectarse.",
+                "**Los sensores a pilas,** con pila suficiente: una actualización consume más que el uso normal.",
+                "**Uno a la vez** si tienes muchos dispositivos iguales, para no saturar la red.",
+                "**Activa las actualizaciones automáticas** si la app lo permite, salvo en el hub central, donde conviene elegir el momento."
+              ]
+            },
+            {
+              "h3": "Si la actualización falla"
+            },
+            {
+              "p": "Sonoff da un consejo sencillo para su hub ZBBridge-P: revisa el estado de tu red, **desenchufa el hub 5 minutos**, vuelve a enchufarlo e intenta de nuevo. Es una buena primera prueba para casi cualquier aparato."
+            },
+            {
+              "oferta": "sonoff-zbbridge-p",
+              "motivo": "Hub Zigbee que se actualiza desde la app; si la actualización falla, Sonoff sugiere revisar la red y desenchufarlo 5 minutos antes de reintentar."
+            }
+          ]
+        },
+        {
+          "titulo": "Las actualizaciones también arreglan problemas",
+          "bloques": [
+            {
+              "p": "No todo es seguridad: muchas actualizaciones corrigen fallos de funcionamiento. Un ejemplo documentado: según Sonoff, con el firmware 1.0.2 o posterior su sensor de fuga SNZB-05P **reenvía la alerta cada 10 minutos** mientras siga detectando agua, por si la red estaba inestable. Con un firmware viejo, ese aviso repetido no existe."
+            },
+            {
+              "lista": [
+                "**Antes de reportar un problema,** revisa si hay una actualización pendiente.",
+                "**Lee las notas de la versión** si la app las muestra: a veces explican qué cambió.",
+                "**Si una actualización empeora algo,** escribe al soporte del fabricante con el número de versión."
+              ]
+            },
+            {
+              "aviso": "No instales firmwares de terceros (por ejemplo, para cambiar el sistema de un enchufe) si no sabes lo que haces: puedes dejar el aparato inservible y perder la garantía. En relés e interruptores, cualquier manipulación eléctrica debe hacerla un electricista."
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**Corrigen fallos de seguridad** y de funcionamiento.",
+        "**Agregan funciones** sin cambiar de aparato.",
+        "**Algunas marcas publican** cuánto tiempo actualizarán: WiZ y Hue, al menos 60 meses.",
+        "**Se instalan desde la app** en pocos minutos."
+      ],
+      "desventajas": [
+        "**Un corte de luz a mitad** puede dejar el aparato sin funcionar.",
+        "**Muchos genéricos no publican** cuánto tiempo recibirán actualizaciones.",
+        "**Algunas actualizaciones cambian funciones** o la forma de usar la app.",
+        "**Los sensores a pilas** conviene actualizarlos con la pila en buen estado."
+      ],
+      "faq": [
+        {
+          "p": "¿Por qué actualizar el firmware de un enchufe o foco inteligente?",
+          "r": "Porque las actualizaciones corrigen fallos de seguridad y de funcionamiento. NIST incluye entre sus criterios básicos que el software se pueda actualizar con un mecanismo seguro."
+        },
+        {
+          "p": "¿Cuántos años recibe actualizaciones un dispositivo?",
+          "r": "Depende de la marca. WiZ y Philips Hue indican al menos 60 meses desde la compra a un revendedor autorizado. Si el vendedor no lo publica, asume que no hay compromiso."
+        },
+        {
+          "p": "¿Qué hago si falla una actualización?",
+          "r": "Revisa la red, desenchufa el aparato unos minutos y vuelve a intentarlo. Es lo que Sonoff sugiere para su hub ZBBridge-P, con 5 minutos desenchufado."
+        },
+        {
+          "p": "¿Conviene activar las actualizaciones automáticas?",
+          "r": "Sí, en enchufes, focos y sensores. En el hub central conviene elegir el momento, para no quedarte sin domótica en un mal momento."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: elige aparatos con actualizaciones garantizadas",
+        "intro": "Antes de comprar, busca cuántos años actualizará la marca:",
+        "perfiles": [
+          {
+            "perfil": "Quiero focos WiFi para 110–127 V con soporte claro",
+            "texto": "Una marca que publique su periodo de actualizaciones.",
+            "producto": "wiz-a19-color"
+          },
+          {
+            "perfil": "Quiero focos que no carguen el WiFi",
+            "texto": "Focos Zigbee con al menos 60 meses de actualizaciones.",
+            "producto": "philips-hue-white-color-a19"
+          },
+          {
+            "perfil": "Quiero un hub fácil de actualizar",
+            "texto": "Un hub que se actualice desde la app.",
+            "producto": "sonoff-zbbridge-p"
+          }
+        ],
+        "alternativa": "si quieres reducir el riesgo mientras llegan las actualizaciones, pon tus aparatos en una [red de invitados o red IoT](/articulos-editoriales/red-invitados-vlan-aislar-dispositivos-iot)."
+      },
+      "fuentes": [
+        {
+          "texto": "NIST: hoja informativa de NIST IR 8425 (actualización segura del software)",
+          "url": "https://www.nist.gov/document/consumer-iot-product-cybersecurity-fact-sheet"
+        },
+        {
+          "texto": "GOV.UK: regulación de seguridad de productos conectables (periodo mínimo de actualizaciones)",
+          "url": "https://www.gov.uk/guidance/regulations-consumer-connectable-product-security"
+        },
+        {
+          "texto": "WiZ: Bulb 60W A19 E26 (periodo de actualizaciones)",
+          "url": "https://www.wizconnected.com/en-ca/p/modern-bulb-bulb-60w-a19-e26/046677603441"
+        },
+        {
+          "texto": "Philips Hue: A19 E26 75W (periodo de actualizaciones)",
+          "url": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-75w-a19--e26-smart-bulb/046677591168"
+        },
+        {
+          "texto": "Sonoff: Zigbee Bridge Pro (qué hacer si falla la actualización)",
+          "url": "https://sonoff.tech/products/sonoff-zigbee-bridge-pro"
+        },
+        {
+          "texto": "Sonoff: SNZB-05P (alerta repetida con firmware 1.0.2 o posterior)",
+          "url": "https://sonoff.tech/products/sonoff-zigbee-water-leak-sensor-snzb-05p"
+        }
+      ]
     }
   ]
 }
