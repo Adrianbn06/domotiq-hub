@@ -8117,6 +8117,212 @@
           "url": "https://sonoff.tech/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-e"
         }
       ]
+    },
+    {
+      "slug": "que-es-ifttt-alternativas-automatizar-casa",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "Qué es IFTTT y qué alternativas hay para automatizar tu casa (2026)",
+      "tituloCorto": "Qué es IFTTT y alternativas para automatizar tu casa",
+      "descripcion": "Qué es IFTTT, cómo funcionan sus applets y créditos, sus límites y qué alternativas hay: rutinas de Alexa y Google, Apple Home, hubs y Home Assistant.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "**IFTTT** («If This Then That», «si pasa esto, haz aquello») fue durante años la forma más popular de unir servicios que no se hablaban entre sí: que un correo encienda una luz, o que al llegar a casa se active una escena. Sigue existiendo, pero hoy hay muchas alternativas, y varias funcionan **sin salir de tu casa**.",
+        "En esta guía explicamos cómo funciona IFTTT por debajo, qué incluye su plan gratuito hoy, cuándo conviene y qué alternativas hay para automatizar la casa, desde las rutinas de Alexa y Google hasta un hub local o Home Assistant."
+      ],
+      "secciones": [
+        {
+          "titulo": "Cómo funciona IFTTT",
+          "bloques": [
+            {
+              "p": "IFTTT conecta **servicios en la nube**. Cada automatización se llama **applet** y tiene dos partes: un disparador («si llega un correo», «si se pone el sol») y una acción («enciende la luz», «manda una notificación»). Todo pasa por los servidores de IFTTT, que hablan con la nube de cada marca."
+            },
+            {
+              "h3": "El plan gratuito, hoy"
+            },
+            {
+              "p": "Según su página de planes, IFTTT funciona ahora con **créditos**: el plan gratuito incluye 1000 créditos al mes, todas las funciones, applets ilimitados y todos los servicios. Cada ejecución de un applet, el uso de sus funciones de IA y otras acciones consumen créditos. Los planes de pago dan más créditos y ejecuciones más rápidas."
+            },
+            {
+              "nota": "Como depende de la nube, un applet de IFTTT **no funciona si se cae internet** en tu casa, y suma la demora de pasar por varios servidores."
+            }
+          ]
+        },
+        {
+          "titulo": "Las alternativas, de la más simple a la más completa",
+          "bloques": [
+            {
+              "tabla": {
+                "columnas": [
+                  "Alternativa",
+                  "Dónde corre",
+                  "Para quién"
+                ],
+                "filas": [
+                  [
+                    "Rutinas de Alexa",
+                    "En la nube de Amazon",
+                    "Quien ya usa Alexa"
+                  ],
+                  [
+                    "Rutinas y automatizaciones de Google Home",
+                    "En la nube de Google",
+                    "Quien ya usa Google Home"
+                  ],
+                  [
+                    "Automatizaciones de Apple Home",
+                    "En la central de la casa (HomePod o Apple TV)",
+                    "Quien tiene iPhone"
+                  ],
+                  [
+                    "Escenas de un hub Zigbee",
+                    "En el propio hub, en local",
+                    "Quien usa sensores Zigbee"
+                  ],
+                  [
+                    "Home Assistant",
+                    "En un equipo de tu casa, en local",
+                    "Quien quiere control total"
+                  ]
+                ]
+              }
+            },
+            {
+              "h3": "Rutinas de Google Home y Alexa"
+            },
+            {
+              "p": "Google describe sus rutinas como una serie de acciones para los dispositivos de la casa, con ejemplos como una rutina que encienda la luz de la entrada y lea el clima todos los días al atardecer. Además, Google anuncia un **nuevo editor de automatizaciones** en la app Google Home. Alexa tiene un sistema parecido: lo explicamos en [tu primera rutina con Alexa](/articulos-editoriales/primera-rutina-alexa-desde-cero)."
+            },
+            {
+              "h3": "Apple Home"
+            },
+            {
+              "p": "En Apple Home, según Apple, las automatizaciones necesitan una **central de la casa** (HomePod, HomePod mini o Apple TV), que además permite el control remoto."
+            }
+          ]
+        },
+        {
+          "titulo": "Automatizar en local: hubs y Home Assistant",
+          "bloques": [
+            {
+              "p": "Si quieres que tus automatizaciones funcionen aunque se caiga internet, la opción es ejecutarlas **dentro de tu casa**:"
+            },
+            {
+              "lista": [
+                "**Un hub Zigbee con escenas locales:** el Sonoff ZBBridge-P, por ejemplo, ejecuta horarios y escenas entre dispositivos Zigbee en el propio hub, sin internet, según Sonoff.",
+                "**Un hub con almacenamiento propio:** el Aqara Hub M3 guarda y ejecuta automatizaciones en local.",
+                "**Relés con scripts:** el Shelly 1 Gen4 admite horarios, escenas, acciones locales y scripts, según Shelly.",
+                "**Home Assistant:** automatizaciones con disparadores, condiciones y acciones, en un equipo de tu casa. Lo explicamos en [automatizaciones con condiciones](/articulos-editoriales/automatizaciones-con-condiciones-logica-y-o-no)."
+              ]
+            },
+            {
+              "oferta": "sonoff-zbbridge-p",
+              "motivo": "Hub Zigbee que ejecuta horarios y escenas en local, sin internet: una alternativa simple a IFTTT para sensores y relés Zigbee."
+            },
+            {
+              "oferta": "aqara-hub-m3",
+              "motivo": "Hub con Zigbee, Thread y Matter que ejecuta automatizaciones en local, con almacenamiento propio."
+            },
+            {
+              "oferta": "shelly-1-gen4",
+              "motivo": "Relé con horarios, escenas, acciones locales y scripts, según Shelly. La instalación eléctrica la debe hacer un electricista."
+            }
+          ]
+        },
+        {
+          "titulo": "Cuándo sigue valiendo la pena IFTTT",
+          "bloques": [
+            {
+              "lista": [
+                "**Para unir servicios que no son de domótica:** correo, hojas de cálculo, redes sociales o el clima con un aparato de la casa.",
+                "**Para pocas automatizaciones,** dentro de los créditos del plan gratuito.",
+                "**Cuando no importa** que tarde unos segundos o que dependa de internet."
+              ]
+            },
+            {
+              "aviso": "Para lo importante (seguridad, alarmas, agua o aparatos que se calientan) no dependas de una cadena de servicios en la nube: usa una automatización local y que te avise también por otra vía."
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**IFTTT une servicios muy distintos,** incluidos los que no son de domótica.",
+        "**Tiene plan gratuito** con todas las funciones y applets ilimitados, según IFTTT.",
+        "**Hay alternativas para cada perfil,** desde rutinas de Alexa hasta Home Assistant.",
+        "**Las automatizaciones locales** siguen funcionando sin internet."
+      ],
+      "desventajas": [
+        "**IFTTT depende de la nube:** no funciona sin internet y suma demora.",
+        "**Funciona con créditos:** el plan gratuito tiene un límite mensual.",
+        "**Las rutinas de Alexa y Google** también dependen de sus nubes.",
+        "**Lo local exige un hub o un equipo** que quede encendido."
+      ],
+      "faq": [
+        {
+          "p": "¿Qué es IFTTT?",
+          "r": "Un servicio en la nube que une aplicaciones y dispositivos con automatizaciones llamadas applets: «si pasa esto, haz aquello»."
+        },
+        {
+          "p": "¿IFTTT es gratis?",
+          "r": "Tiene un plan gratuito con 1000 créditos al mes, todas las funciones y applets ilimitados, según IFTTT. Cada ejecución consume créditos; los planes de pago dan más."
+        },
+        {
+          "p": "¿IFTTT funciona sin internet?",
+          "r": "No: todo pasa por sus servidores y por la nube de cada marca. Para automatizaciones sin internet, usa un hub con escenas locales o Home Assistant."
+        },
+        {
+          "p": "¿Qué alternativa a IFTTT conviene para la casa?",
+          "r": "Las rutinas de Alexa o Google si ya usas esos asistentes, Apple Home si tienes iPhone y una central, y un hub local o Home Assistant si quieres que funcione sin internet."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: qué usar en lugar de IFTTT",
+        "intro": "Para la casa, lo local suele ganar; IFTTT queda para unir servicios externos:",
+        "perfiles": [
+          {
+            "perfil": "Uso sensores Zigbee y quiero algo simple",
+            "texto": "Un hub con escenas locales.",
+            "producto": "sonoff-zbbridge-p"
+          },
+          {
+            "perfil": "Quiero Zigbee, Thread y Matter en local",
+            "texto": "Un hub que guarde y ejecute automatizaciones.",
+            "producto": "aqara-hub-m3"
+          },
+          {
+            "perfil": "Quiero automatizar una luz con scripts",
+            "texto": "Un relé con acciones locales, instalado por un electricista.",
+            "producto": "shelly-1-gen4"
+          }
+        ],
+        "alternativa": "si quieres el control más completo, empieza por [qué es MQTT](/articulos-editoriales/que-es-mqtt-iot-local) y Home Assistant."
+      },
+      "fuentes": [
+        {
+          "texto": "IFTTT: planes (créditos, plan gratuito, applets ilimitados)",
+          "url": "https://ifttt.com/plans"
+        },
+        {
+          "texto": "Google Nest: cómo crear y administrar rutinas en Google Home",
+          "url": "https://support.google.com/googlenest/answer/7029585?hl=es-419"
+        },
+        {
+          "texto": "Apple Soporte: configurar una central de la casa",
+          "url": "https://support.apple.com/es-lamr/102557"
+        },
+        {
+          "texto": "Home Assistant: conceptos básicos de las automatizaciones",
+          "url": "https://www.home-assistant.io/docs/automation/basics/"
+        },
+        {
+          "texto": "Sonoff: Zigbee Bridge Pro (escenas locales sin internet)",
+          "url": "https://sonoff.tech/products/sonoff-zigbee-bridge-pro"
+        },
+        {
+          "texto": "Shelly: Shelly 1 Gen4 (horarios, escenas, acciones locales y scripts)",
+          "url": "https://www.shelly.com/es/products/shelly-1-gen4"
+        }
+      ]
     }
   ]
 }
