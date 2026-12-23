@@ -89,6 +89,11 @@
           "motivo": "TP-Link lo vende en su web de Perú en versión de 220–240 V y 16 A, y en la de Brasil en versión bivolt (100–240 V, 10 A). Mide el consumo y mantiene sus horarios aunque se caiga internet. TP-Link no indica la clavija en esas fichas: confírmala en la foto del anuncio."
         },
         {
+          "perfil": "Para Chile, con clavija L",
+          "producto": "nexxt-nhp-s720",
+          "motivo": "Es la versión de Nexxt para Chile: 200–240 V, clavija tipo L y protección contra sobretensiones. No mide el consumo y su máximo es de 1250 W."
+        },
+        {
           "perfil": "Para probar con lo mínimo",
           "producto": "enchufe-tuya-wifi",
           "motivo": "Se encuentran para casi cualquier clavija y voltaje, y muchos modelos miden el consumo. La calidad varía entre vendedores: revisa en el anuncio el voltaje, la clavija y la corriente máxima."
@@ -120,7 +125,7 @@
               [
                 "Chile",
                 "C y L",
-                "Clavija C o L de 220–240 V. TP-Link Chile vende el Tapo P100 (sin medición de consumo) en versión de 220–240 V"
+                "Clavija C o L de 220–240 V. El [Nexxt NHP-S720](/productos/nexxt-nhp-s720) es la versión para Chile, con clavija L. TP-Link Chile vende además el Tapo P100 (sin medición de consumo) de 220–240 V"
               ],
               [
                 "Argentina",
@@ -230,7 +235,7 @@
       "titulo": "Mejores focos inteligentes para 220 V (rosca E27) en 2026",
       "tituloCorto": "Mejores focos inteligentes para 220 V (2026)",
       "descripcion": "Focos o bombillas inteligentes E27 para Perú, Chile, Argentina, Bolivia, Uruguay y Paraguay: el más barato de marca, el más luminoso y cuál tiene Matter.",
-      "actualizado": "2026-11-27",
+      "actualizado": "2026-12-23",
       "intro": [
         "En los países de 220 V los focos inteligentes tienen que ser de **220–240 V con rosca E27**. Los focos pensados para EE.UU., como los de 120 V con rosca E26 de nuestro catálogo, no son para tu red.",
         "Aquí ordenamos los focos de nuestro catálogo que sirven para 220 V según lo que buscas: gastar poco, más luz o Apple Home y Matter. La selección sale de las especificaciones de cada fabricante, no de pruebas propias."
@@ -244,12 +249,12 @@
         {
           "perfil": "Barato, de Signify, con blancos más cálidos",
           "producto": "wiz-a60-color-e27",
-          "motivo": "806 lm, color y blancos de 2200 a 6500 K, sin hub. Lo fabrica Signify, la empresa de Philips Hue. No pudimos confirmar su compatibilidad con Matter y Apple Home en esta versión."
+          "motivo": "806 lm, color y blancos de 2200 a 6500 K, sin hub. Lo fabrica Signify, la empresa de Philips Hue. Según WiZ, el modelo con EAN 8720169072299 tiene Matter, así que también funciona con Apple Home: revisa el código en la caja."
         },
         {
           "perfil": "El más luminoso y completo",
           "producto": "philips-hue-white-color-a60-e27",
-          "motivo": "Hasta 1100 lm, Zigbee (no ocupa el WiFi del router) y, con el Hue Bridge, compatible con Alexa, Google Home, Apple Home y Matter. Es de las opciones más caras."
+          "motivo": "Hasta 1055 lm, Zigbee (no ocupa el WiFi del router) y, con el Hue Bridge, compatible con Alexa, Google Home, Apple Home y Matter. Es de las opciones más caras."
         },
         {
           "perfil": "Para probar con lo mínimo",
@@ -262,7 +267,7 @@
           "titulo": "Qué mirar antes de comprar un foco inteligente para 220 V",
           "parrafos": [
             "**Voltaje y rosca.** Busca 220–240 V (o un rango que lo incluya) y rosca E27. Un foco de 120 V no es para tu red.",
-            "**La luz.** El Tapo L530E y el WiZ A60 dan 806 lm; el Philips Hue A60, hasta 1100 lm con luz blanca fría (en tonos cálidos y de color emite menos).",
+            "**La luz.** El Tapo L530E y el WiZ A60 dan 806 lm; el Philips Hue A60, hasta 1055 lm con luz blanca fría (en tonos cálidos y de color emite menos).",
             "**Si quieres Matter con Tapo.** TP-Link vende en otros mercados una versión de 220–240 V con rosca E27 del Tapo L535E, con Matter y 1055 lm. Todavía no está en nuestro catálogo; si la encuentras, revisa que el empaque diga 220–240 V.",
             "**WiFi o Zigbee.** Los WiFi no necesitan hub, pero muchos focos WiFi pueden saturar un router básico; Hue usa Zigbee. Lo comparamos en [focos WiFi baratos vs Zigbee de marca](/comparativas/focos-wifi-baratos-vs-zigbee-hue)."
           ]
@@ -279,7 +284,7 @@
         },
         {
           "p": "¿Cuál funciona con Apple Home?",
-          "r": "El Philips Hue A60, a través del Hue Bridge. El Tapo L530E no es compatible, y en el WiZ A60 no pudimos confirmarlo para esta versión."
+          "r": "El Philips Hue A60, a través del Hue Bridge. El WiZ A60 también, a través de Matter, en el modelo que lo indica (según WiZ, el de EAN 8720169072299). El Tapo L530E no es compatible."
         },
         {
           "p": "¿Y en Brasil?",

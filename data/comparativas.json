@@ -736,7 +736,7 @@
       "titulo": "Focos WiFi baratos vs focos Zigbee de marca: ¿cuál conviene en tu casa?",
       "tituloCorto": "Focos WiFi baratos vs Zigbee de marca",
       "descripcion": "Foco WiFi genérico Tuya, Tapo L530E y Philips Hue Zigbee: hub, WiFi, nube, Matter y voltaje de 220 V. Cuándo ahorrar y cuándo pagar más.",
-      "actualizado": "2026-11-06",
+      "actualizado": "2026-12-23",
       "productos": [
         "foco-tuya-wifi-220v",
         "tapo-l530e",
@@ -773,7 +773,7 @@
         {
           "titulo": "Luz, color y calidad",
           "parrafos": [
-            "El Tapo L530E declara **806 lúmenes** y 25 000 horas de vida, con color y blancos de 2500 a 6500 K. El Hue A60 llega a **1100 lúmenes** como máximo, con luz blanca fría; en tonos cálidos y de color emite menos.",
+            "El Tapo L530E declara **806 lúmenes** y 25 000 horas de vida, con color y blancos de 2500 a 6500 K. El Hue A60 llega a **1055 lúmenes** como máximo, con luz blanca fría; en tonos cálidos y de color emite menos.",
             "En el foco genérico, los lúmenes anunciados en muchos modelos de 9 W van de 780 a 930, pero los datos reales varían según el vendedor y no los pudimos confirmar en una ficha única de fabricante. Tómalos como orientativos."
           ]
         },

@@ -108,7 +108,7 @@ export function tipoRed(p) {
 }
 
 export function atributosPais(p) {
-  return ` data-red="${esc((p.voltajes || []).join(' '))}" data-tipo="${tipoRed(p)}" data-voltaje="${esc(p.voltaje || '')}"`;
+  return ` data-red="${esc((p.voltajes || []).join(' '))}" data-tipo="${tipoRed(p)}" data-voltaje="${esc(p.voltaje || '')}"${p.clavijas ? ` data-clavijas="${esc(p.clavijas.join(' '))}"` : ''}`;
 }
 
 // Comparaciones frecuentes del comparador (/comparar): [texto del botón, productos]
@@ -502,8 +502,10 @@ export function descripcionProducto(p) {
 
 // ¿Sirve el producto en una red? sirve | version (elegir la del país) | ciudad (Brasil) | no
 // Única regla: la usan la ficha ("¿Funciona en tu país?") y las páginas por país (scripts/paises.js)
-export function veredictoRed(prod, grupo) {
+// clavijasPais: las del país (["C", "L"]). Si el producto tiene una sola clavija ("clavijas") y no es la del país, no sirve
+export function veredictoRed(prod, grupo, clavijasPais) {
   const tipo = tipoRed(prod);
+  if (prod.clavijas && clavijasPais && !prod.clavijas.some((c) => clavijasPais.includes(c))) return 'clavija';
   if (tipo === 'independiente' || tipo === 'universal') return 'sirve';
   if (tipo === 'versiones') return 'version';
   if (grupo === 'br') return 'ciudad';
@@ -515,6 +517,7 @@ const VEREDICTO = {
   version: ['partial', 'Con la versión de tu país'],
   ciudad: ['partial', 'Según el voltaje de tu ciudad'],
   no: ['no', 'No'],
+  clavija: ['no', 'No: otra clavija'],
 };
 
 // "¿Funciona en tu país?": una frase si no depende de la red; si depende, una fila por país
@@ -524,7 +527,7 @@ function seccionPais(p) {
     return `<p>Funciona con pilas o por USB, así que <strong>no depende del voltaje</strong>: sirve igual en los ${PAISES.length} países de <a href="/paises/">nuestra lista</a>.</p>`;
   }
   const filas = PAISES.map(([nombre, , v, clavijas, grupo, slug]) => {
-    const [cls, texto] = VEREDICTO[veredictoRed(p, grupo)];
+    const [cls, texto] = VEREDICTO[veredictoRed(p, grupo, clavijas.split(', '))];
     return `<tr><th scope="row"><a href="/paises/${esc(slug)}">${esc(nombre)}</a></th><td>${esc(v)} V · clavija ${esc(clavijas)}</td><td>${estado(cls, texto)}</td></tr>`;
   }).join('\n');
   // La nota para Latinoamérica ya sale arriba en la ficha: aquí solo la regla de la tabla
@@ -532,7 +535,9 @@ function seccionPais(p) {
     ? `Acepta ${esc(p.voltaje)}: sirve en la red de todos estos países${p.clavija ? ', pero revisa que la clavija sea la de tu tomacorriente' : ''}.`
     : tipo === 'versiones'
       ? 'Se vende en versiones por país: sirve si compras la que corresponde a tu red y a tu clavija.'
-      : `Está hecho para ${esc(p.voltaje)}: sirve en los países con esa red.`;
+      : p.clavijas
+        ? `Está hecho para ${esc(p.voltaje)} y solo tiene clavija ${esc(p.clavijas.join(', '))}: sirve en los países con esa red y esa clavija.`
+        : `Está hecho para ${esc(p.voltaje)}: sirve en los países con esa red.`;
   return `<p>${intro}</p>
 <div class="table-wrap"><table>
 <thead><tr><th scope="col">País</th><th scope="col">Red y clavija habituales</th><th scope="col">¿Sirve?</th></tr></thead>
@@ -735,7 +740,7 @@ export function generarCatalogo(root) {
     productos: data.productos.map((p) => ({
       slug: p.slug, nombre: p.nombre, categoria: p.categoria,
       precio: { corto: PRECIO[p.precio].corto, texto: PRECIO[p.precio].text.replace(/^\S+\s*/, '').replace(/[()]/g, '') },
-      red: (p.voltajes || []).join(' '), tipo: tipoRed(p), voltaje: p.voltaje || '',
+      red: (p.voltajes || []).join(' '), tipo: tipoRed(p), voltaje: p.voltaje || '', clavijas: (p.clavijas || []).join(' '),
       esencial: filas(FILAS_COMUNES, p),
       tecnicas: filas(FILAS_CATEGORIA[p.categoria], p),
       compat: fichaCompat(p),

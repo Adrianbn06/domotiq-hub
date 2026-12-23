@@ -378,6 +378,93 @@
       ]
     },
     {
+      "slug": "nexxt-nhp-s720",
+      "nombre": "Nexxt NHP-S720 (Chile)",
+      "marca": "Nexxt",
+      "categoria": "enchufe",
+      "protocolos": [
+        "WiFi 2.4 GHz"
+      ],
+      "hub": "No necesita",
+      "app": "Nexxt Home",
+      "voltaje": "200–240 V, 50/60 Hz",
+      "voltajes": [
+        "220"
+      ],
+      "clavija": "Tipo L (italiana, CEI 23-50), la de Chile",
+      "cargaMax": "10 A de entrada; 1250 W de salida como máximo",
+      "medicionConsumo": false,
+      "compat": {
+        "alexa": "si",
+        "google": "si",
+        "homekit": "no",
+        "matter": "no",
+        "homeAssistant": "sin-confirmar"
+      },
+      "precio": 1,
+      "resumen": "Enchufe WiFi de Nexxt, una marca que vende en Latinoamérica, en su versión para Chile: 200–240 V y clavija tipo L. Incluye protección contra sobretensiones y se maneja con la app Nexxt Home, Alexa o Google. No mide el consumo.",
+      "pros": [
+        "Versión oficial para Chile, con clavija tipo L",
+        "Protección contra sobretensiones (200 J)",
+        "No necesita hub",
+        "2 años de garantía"
+      ],
+      "contras": [
+        "No mide el consumo eléctrico",
+        "Máximo 1250 W: no sirve para estufas ni hervidores potentes",
+        "Solo WiFi de 2,4 GHz",
+        "Nexxt solo indica Alexa y Google: sin Matter ni Apple Home"
+      ],
+      "idealPara": "Programar lámparas, ventiladores o la cafetera en Chile con una marca que vende en la región.",
+      "notaLatam": "Es la versión para Chile: 200–240 V y clavija tipo L (CEI 23-50). Nexxt vende otros modelos por país, así que compra el de tu país y revisa el código del modelo.",
+      "busqueda": "nexxt nhp-s720",
+      "preguntas": [
+        {
+          "p": "¿Qué clavija tiene?",
+          "r": "La tipo L italiana (norma CEI 23-50), la que se usa en Chile, tanto en la clavija como en el tomacorriente del enchufe. Acepta de 200 a 240 V.",
+          "fuente": {
+            "texto": "Nexxt: ficha técnica del NHP-S720 (Chile)",
+            "url": "https://nexxt-connectivity-frontend.s3.amazonaws.com/media/docs/NHP-S720_DATA_SHEET_SPA.pdf"
+          }
+        },
+        {
+          "p": "¿Cuánta potencia aguanta?",
+          "r": "Según Nexxt, 10 A de entrada y hasta 1250 W en la salida. Sirve para lámparas, ventiladores o un televisor, no para estufas ni hervidores potentes.",
+          "fuente": {
+            "texto": "Nexxt: ficha técnica del NHP-S720 (Chile)",
+            "url": "https://nexxt-connectivity-frontend.s3.amazonaws.com/media/docs/NHP-S720_DATA_SHEET_SPA.pdf"
+          }
+        },
+        {
+          "p": "¿Protege contra sobretensiones?",
+          "r": "Sí: Nexxt lo vende como protector de sobretensión inteligente, con 200 J de protección y un voltaje de protección de 600 V a 50 A.",
+          "fuente": {
+            "texto": "Nexxt: ficha técnica del NHP-S720 (Chile)",
+            "url": "https://nexxt-connectivity-frontend.s3.amazonaws.com/media/docs/NHP-S720_DATA_SHEET_SPA.pdf"
+          }
+        },
+        {
+          "p": "¿Funciona con WiFi de 5 GHz?",
+          "r": "No: solo con redes de 2,4 GHz. Si tu router mezcla las dos bandas, mira [qué hacer si el enchufe no conecta](/articulos-editoriales/enchufe-foco-inteligente-no-conecta-wifi).",
+          "fuente": {
+            "texto": "Nexxt: ficha técnica del NHP-S720 (Chile)",
+            "url": "https://nexxt-connectivity-frontend.s3.amazonaws.com/media/docs/NHP-S720_DATA_SHEET_SPA.pdf"
+          }
+        },
+        {
+          "p": "¿Se puede programar y compartir?",
+          "r": "Sí: la app Nexxt Home permite horarios, varios temporizadores y compartir el acceso con otras personas de la casa.",
+          "fuente": {
+            "texto": "Nexxt: Smart Wi-Fi surge protector 220V - Chile (NHP-S720)",
+            "url": "https://www.nexxtsolutions.com/connectivity/internal-products/NHP-S720"
+          }
+        }
+      ],
+      "clavijas": [
+        "L"
+      ]
+    },
+    {
       "slug": "aqara-smart-plug",
       "nombre": "Aqara Smart Plug (EE.UU.)",
       "marca": "Aqara",
@@ -525,7 +612,41 @@
       ],
       "idealPara": "Iluminación de color sin hub y a buen precio en países de 110–120 V.",
       "notaLatam": "Rosca E26 y 120 V. Para 220 V busca la versión E27 de 220–240 V de WiZ.",
-      "busqueda": "wiz a19 color smart bulb"
+      "busqueda": "wiz a19 color smart bulb",
+      "preguntas": [
+        {
+          "p": "¿Necesita un hub?",
+          "r": "No: se conecta directo a tu WiFi. Además del celular y la voz, puedes usar el interruptor de pared de siempre para alternar entre dos modos de luz favoritos.",
+          "fuente": {
+            "texto": "WiZ: Bulb 60W A19 E26 (color), ficha y especificaciones",
+            "url": "https://www.wizconnected.com/en-ca/p/modern-bulb-bulb-60w-a19-e26/046677603441"
+          }
+        },
+        {
+          "p": "¿Qué luz da?",
+          "r": "Hasta 800 lúmenes, con 16 millones de colores y blancos de 2200 a 6500 K. Su índice de reproducción cromática (CRI) es de 90 o más, y consume 8,8 W.",
+          "fuente": {
+            "texto": "WiZ: Bulb 60W A19 E26 (color), ficha y especificaciones",
+            "url": "https://www.wizconnected.com/en-ca/p/modern-bulb-bulb-60w-a19-e26/046677603441"
+          }
+        },
+        {
+          "p": "¿Cuánto dura?",
+          "r": "WiZ indica 25 000 horas de vida (unos 25 años a 2,7 horas al día) y 50 000 encendidos.",
+          "fuente": {
+            "texto": "WiZ: Bulb 60W A19 E26 (color), ficha y especificaciones",
+            "url": "https://www.wizconnected.com/en-ca/p/modern-bulb-bulb-60w-a19-e26/046677603441"
+          }
+        },
+        {
+          "p": "¿Hasta cuándo recibe actualizaciones?",
+          "r": "Como mínimo 60 meses desde la compra a un revendedor autorizado. La garantía es de 3 años.",
+          "fuente": {
+            "texto": "WiZ: Bulb 60W A19 E26 (color), ficha y especificaciones",
+            "url": "https://www.wizconnected.com/en-ca/p/modern-bulb-bulb-60w-a19-e26/046677603441"
+          }
+        }
+      ]
     },
     {
       "slug": "philips-hue-white-color-a19",
@@ -566,7 +687,49 @@
       ],
       "idealPara": "Quien quiere iluminación fiable a largo plazo y no le importa pagar más.",
       "notaLatam": "La versión A19 E26 es de 120 V. En países de 220 V busca la versión europea (A60 E27).",
-      "busqueda": "philips hue white and color ambiance a19"
+      "busqueda": "philips hue white and color ambiance a19",
+      "preguntas": [
+        {
+          "p": "¿Puedo usarla con Alexa o Google sin el Hue Bridge?",
+          "r": "No: según Philips Hue, los asistentes de voz (Alexa, Google, Apple Home, SmartThings) necesitan el Hue Bridge. Sin él, la controlas por Bluetooth desde la app Hue.",
+          "fuente": {
+            "texto": "Philips Hue (EE.UU.): White and color ambiance 75W A19 E26, especificaciones",
+            "url": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-75w-a19--e26-smart-bulb/046677591168"
+          }
+        },
+        {
+          "p": "¿Necesita WiFi?",
+          "r": "No: usa Bluetooth y Zigbee, así que no ocupa el WiFi de tu router.",
+          "fuente": {
+            "texto": "Philips Hue (EE.UU.): White and color ambiance 75W A19 E26, especificaciones",
+            "url": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-75w-a19--e26-smart-bulb/046677591168"
+          }
+        },
+        {
+          "p": "¿Sirve en redes de 110–127 V?",
+          "r": "Sí: la versión de EE.UU. acepta de 110 a 130 V y usa rosca E26. Da hasta 1100 lúmenes a 4000 K.",
+          "fuente": {
+            "texto": "Philips Hue (EE.UU.): White and color ambiance 75W A19 E26, especificaciones",
+            "url": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-75w-a19--e26-smart-bulb/046677591168"
+          }
+        },
+        {
+          "p": "¿Cuánto consume?",
+          "r": "Según Philips Hue, 9,5 W encendida y 0,2 W en espera.",
+          "fuente": {
+            "texto": "Philips Hue (EE.UU.): White and color ambiance 75W A19 E26, especificaciones",
+            "url": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-75w-a19--e26-smart-bulb/046677591168"
+          }
+        },
+        {
+          "p": "¿Hasta cuándo recibe actualizaciones?",
+          "r": "Como mínimo 60 meses desde la compra a un revendedor autorizado.",
+          "fuente": {
+            "texto": "Philips Hue (EE.UU.): White and color ambiance 75W A19 E26, especificaciones",
+            "url": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-75w-a19--e26-smart-bulb/046677591168"
+          }
+        }
+      ]
     },
     {
       "slug": "tapo-l535e",
@@ -745,8 +908,8 @@
       "compat": {
         "alexa": "si",
         "google": "si",
-        "homekit": "sin-confirmar",
-        "matter": "sin-confirmar",
+        "homekit": "via-matter",
+        "matter": "si",
         "homeAssistant": "si"
       },
       "notaHA": "Integración WiZ.",
@@ -760,12 +923,47 @@
       ],
       "contras": [
         "Depende del WiFi del hogar: muchas bombillas WiFi pueden saturar un router básico",
-        "Su compatibilidad con Matter y Apple Home depende del modelo y no pudimos confirmarla para esta versión",
+        "Matter solo en los modelos que lo indican: según WiZ, el de EAN 8720169072299 lo tiene; revisa el código en la caja",
         "No sirve en redes de 110–120 V"
       ],
       "idealPara": "Perú, Chile, Argentina, Bolivia, Uruguay y Paraguay: iluminación de color sin hub y a buen precio.",
       "notaLatam": "Es de 220–240 V con rosca E27. En México, Centroamérica, Colombia, Ecuador y Venezuela (110–127 V, rosca E26) usa la versión A19 de la ficha de WiZ A19 Color. En Brasil (127/220 V) confirma que el voltaje del empaque coincida con el de tu red.",
-      "busqueda": "wiz a60 e27 color smart bulb"
+      "busqueda": "wiz a60 e27 color smart bulb",
+      "preguntas": [
+        {
+          "p": "¿Cómo sé si mi WiZ E27 tiene Matter?",
+          "r": "Mira el código EAN de la caja. Según WiZ, el modelo de color 60W A60 E27 con EAN 8720169072299 tiene Matter por WiFi a través de un controlador de otra marca, y también funciona con Alexa, Google Home, SmartThings y Atajos de Siri.",
+          "fuente": {
+            "texto": "WiZ: Bulb 60W A60 E27 (color, EAN 8720169072299), especificaciones",
+            "url": "https://www.wizconnected.com/en-nz/p/modern-bulb-bulb-60w-a60-e27/8720169072299"
+          }
+        },
+        {
+          "p": "¿Qué luz da?",
+          "r": "Hasta 806 lúmenes, con color y blancos de 2200 a 6500 K. Su CRI es de 80 o más, y consume 8,5 W.",
+          "fuente": {
+            "texto": "WiZ: Bulb 60W A60 E27 (color, EAN 8720169072299), especificaciones",
+            "url": "https://www.wizconnected.com/en-nz/p/modern-bulb-bulb-60w-a60-e27/8720169072299"
+          }
+        },
+        {
+          "p": "¿Cuánto dura?",
+          "r": "WiZ indica 25 000 horas de vida (unos 25 años a 2,7 horas al día) y 50 000 encendidos.",
+          "fuente": {
+            "texto": "WiZ: Bulb 60W A60 E27 (color, EAN 8720169072299), especificaciones",
+            "url": "https://www.wizconnected.com/en-nz/p/modern-bulb-bulb-60w-a60-e27/8720169072299"
+          }
+        },
+        {
+          "p": "¿Hasta cuándo recibe actualizaciones?",
+          "r": "Como mínimo 60 meses desde la compra a un revendedor autorizado.",
+          "fuente": {
+            "texto": "WiZ: Bulb 60W A60 E27 (color, EAN 8720169072299), especificaciones",
+            "url": "https://www.wizconnected.com/en-nz/p/modern-bulb-bulb-60w-a60-e27/8720169072299"
+          }
+        }
+      ],
+      "notaMatter": "Según WiZ, el modelo con EAN 8720169072299 tiene Matter por WiFi a través de un controlador de otra marca. Revisa el código en la caja."
     },
     {
       "slug": "philips-hue-white-color-a60-e27",
@@ -783,7 +981,7 @@
         "220"
       ],
       "rosca": "E27",
-      "lumenes": "Hasta 1100 lm (75 W equivalentes)",
+      "lumenes": "Hasta 1055 lm (a 4000 K)",
       "color": "Color + blancos regulables",
       "compat": {
         "alexa": "si",
@@ -798,7 +996,7 @@
       "pros": [
         "Pensada para redes de 220–240 V",
         "Zigbee: no ocupa WiFi del router",
-        "Hasta 1100 lm, muy luminosa",
+        "Hasta 1055 lm, muy luminosa",
         "Compatible con Alexa, Google, Apple Home y Matter (con Hue Bridge)"
       ],
       "contras": [
@@ -807,8 +1005,42 @@
         "No sirve en redes de 110–120 V"
       ],
       "idealPara": "Quien vive en un país de 220 V y quiere una iluminación fiable y duradera, y no le importa pagar más.",
-      "notaLatam": "Es de 220–240 V con rosca E27. Para países de 110–127 V usa la versión A19 (E26). Los 1100 lm son el máximo (con luz blanca fría); en tonos cálidos y de color emite menos.",
-      "busqueda": "philips hue white and color ambiance a60 e27"
+      "notaLatam": "Es de 220–240 V con rosca E27. Para países de 110–127 V usa la versión A19 (E26). Los 1055 lm son el máximo (con luz blanca fría, a 4000 K); en tonos cálidos y de color emite menos.",
+      "busqueda": "philips hue white and color ambiance a60 e27",
+      "preguntas": [
+        {
+          "p": "¿Cuánta luz da?",
+          "r": "Hasta 1055 lúmenes, con luz blanca fría (4000 K); en tonos cálidos y de color emite menos. Va de 2000 a 6500 K y su CRI es de 80 o más.",
+          "fuente": {
+            "texto": "Philips Hue (Reino Unido): White and Colour Ambiance A60 E27 1100, especificaciones",
+            "url": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-a60-e27-smart-bulb-1100/8719514291171"
+          }
+        },
+        {
+          "p": "¿Puedo usarla con Alexa o Google sin el Hue Bridge?",
+          "r": "No: según Philips Hue, los asistentes de voz y Matter necesitan el Hue Bridge. Sin él, la controlas por Bluetooth desde la app Hue.",
+          "fuente": {
+            "texto": "Philips Hue (Reino Unido): White and Colour Ambiance A60 E27 1100, especificaciones",
+            "url": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-a60-e27-smart-bulb-1100/8719514291171"
+          }
+        },
+        {
+          "p": "¿Ayuda a extender la red Zigbee?",
+          "r": "Sí: Philips Hue indica que funciona como repetidor Zigbee, así que reenvía la señal a otros dispositivos Hue.",
+          "fuente": {
+            "texto": "Philips Hue (Reino Unido): White and Colour Ambiance A60 E27 1100, especificaciones",
+            "url": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-a60-e27-smart-bulb-1100/8719514291171"
+          }
+        },
+        {
+          "p": "¿Cuánto consume?",
+          "r": "Según Philips Hue, 11 W encendida y 0,5 W en espera.",
+          "fuente": {
+            "texto": "Philips Hue (Reino Unido): White and Colour Ambiance A60 E27 1100, especificaciones",
+            "url": "https://www.philips-hue.com/en-gb/p/hue-white-and-colour-ambiance-a60-e27-smart-bulb-1100/8719514291171"
+          }
+        }
+      ]
     },
     {
       "slug": "foco-tuya-wifi-220v",

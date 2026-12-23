@@ -140,7 +140,7 @@ const redDe = (p) => (p.grupo === 'br' ? '127 V o 220 V, según la ciudad' : p.g
 const rosca = (p) => (p.grupo === '110' ? 'E26' : p.grupo === '220' ? 'E27' : null);
 
 // Misma regla que la ficha de cada producto (veredictoRed en scripts/catalogo.js)
-const veredicto = (prod, p) => veredictoRed(prod, p.grupo);
+const veredicto = (prod, p) => veredictoRed(prod, p.grupo, p.clavijas);
 
 const datos = (filas) => `<dl class="group datos">
 ${filas.map(([dt, dd]) => `<div class="dato"><dt>${esc(dt)}</dt><dd>${esc(dd)}</dd></div>`).join('\n')}

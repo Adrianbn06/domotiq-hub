@@ -121,6 +121,8 @@ Cómo leer la lista:
 
 ## Hechos
 
+- [x] (2026-12-23) Preguntas con fuente en WiZ A19, WiZ A60, Hue A19 y Hue A60; corrección del Hue A60 a 1055 lm (Philips Hue) y Matter del WiZ A60 (EAN 8720169072299); ficha nueva del Nexxt NHP-S720 para Chile (clavija L) y campo `clavijas` para la regla por país
+
 - [x] (2026-12-23) Sonoff S26R2 descatalogado: ficha nueva del Tapo P110 (220–240 V en TP-Link Perú, bivolt en TP-Link Brasil) como sustituto en 5 guías, la comparativa Sonoff vs Tuya, las 2 guías de compra de enchufes y la portada; aviso en la ficha del S26R2 y campo `descatalogado` que el build comprueba
 
 - [x] (2026-12-23) T036 Guía: sensores de movimiento vs sensores de presencia (mmWave): diferencias y cuándo usar cada uno (con fichas nuevas del Aqara FP1E y FP2)
