@@ -122,6 +122,8 @@ Cómo leer la lista:
 
 ## Hechos
 
+- [x] (2026-12-22) «Quiénes somos» ampliado (261 → 707 palabras): qué hay en el sitio (cifras que salen de los datos), cómo verificamos cada dato, qué no hacemos, política de correcciones con dos ejemplos reales, uso de la IA y financiación. Sin nombre propio (decisión del dueño)
+
 - [x] (2026-12-22) Páginas por país con datos propios: aduana oficial de cada país (10 de 12), tienda Amazon local (México y Brasil) y el sello de seguridad que hay que buscar (México NOM, Colombia RETIE, Chile SEC, Uruguay Ursea, Brasil Anatel), y hasta 2 preguntas frecuentes más por país
 
 - [x] (2026-12-22) Fichas más completas, parte 3: preguntas con fuente del fabricante en 10 fichas de hubs, relés y controles IR (Sonoff ZBBridge-P, ZBDongle-E, MINIR4, MINIR4M, ZBMINI-L2 y DUALR3 Lite; Aqara Hub M2 y M3; Shelly 1 Gen4; SwitchBot Hub Mini)
