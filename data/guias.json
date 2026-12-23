@@ -10343,6 +10343,173 @@
           "url": "https://sonoff.tech/products/sonoff-s31-s31-lite-compact-design-smart-plug-with-energy-monitoring-us-type"
         }
       ]
+    },
+    {
+      "slug": "bano-inteligente-sensor-humedad-extractor",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "Baño inteligente: un sensor de humedad que enciende el extractor solo (2026)",
+      "tituloCorto": "Baño inteligente: extractor que se enciende solo",
+      "descripcion": "Cómo hacer que el extractor del baño se encienda solo cuando sube la humedad y se apague al bajar, con un sensor Zigbee y un relé, y qué cuidar.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "Después de una ducha caliente, el baño se llena de vapor. Si el extractor se queda apagado, o alguien lo apaga demasiado pronto, la humedad se queda en las paredes y aparecen manchas y hongos. Con un **sensor de humedad** y un **relé** detrás del interruptor, el extractor se enciende solo cuando sube la humedad y se apaga cuando baja.",
+        "En esta guía explicamos cómo funciona por debajo esta automatización, qué piezas necesitas, cómo ajustar los valores para que no se encienda y apague sin parar, y qué cuidar en un lugar con agua, con datos de Sonoff y de Home Assistant."
+      ],
+      "secciones": [
+        {
+          "titulo": "Cómo funciona",
+          "bloques": [
+            {
+              "tabla": {
+                "columnas": [
+                  "Pieza",
+                  "Qué hace",
+                  "Ejemplo del catálogo"
+                ],
+                "filas": [
+                  [
+                    "Sensor de humedad",
+                    "Mide la humedad del baño y avisa al hub",
+                    "Sonoff SNZB-02P"
+                  ],
+                  [
+                    "Hub Zigbee",
+                    "Recibe la lectura y ejecuta la escena",
+                    "Sonoff ZB Bridge Pro"
+                  ],
+                  [
+                    "Relé detrás del interruptor",
+                    "Enciende y apaga el extractor",
+                    "Sonoff MINIR4"
+                  ]
+                ]
+              }
+            },
+            {
+              "p": "Según Sonoff, el SNZB-02P mide la humedad con una precisión de **±2 % HR** y actualiza los datos en tan solo **5 segundos** cuando la temperatura o la humedad cambian. Sonoff propone justamente crear escenas que controlen ventiladores según la humedad."
+            },
+            {
+              "oferta": "sonoff-snzb-02p",
+              "motivo": "Sensor de humedad Zigbee con ±2 % HR de precisión y actualización en unos 5 segundos, según Sonoff; a pilas, para pegar en la pared del baño."
+            }
+          ]
+        },
+        {
+          "titulo": "Cómo ajustar los valores",
+          "bloques": [
+            {
+              "p": "La regla clave es usar **dos umbrales distintos**, uno para encender y otro para apagar. Si usas el mismo valor, el extractor se prende y se apaga sin parar cuando la humedad ronda ese número."
+            },
+            {
+              "lista": [
+                "**Mide primero:** mira en la app la humedad normal de tu baño durante unos días. Cambia mucho entre la costa y la sierra.",
+                "**Encender:** cuando la humedad suba claramente por encima de lo normal, por ejemplo 15 puntos más.",
+                "**Apagar:** cuando vuelva cerca de lo normal, o como respaldo después de un tiempo máximo, por ejemplo 30 minutos.",
+                "**Respeta el interruptor:** que se pueda encender a mano igual."
+              ]
+            },
+            {
+              "p": "En Home Assistant esto se hace con un disparador de **estado numérico** («por encima de» y «por debajo de»), que puede exigir que el valor se mantenga unos minutos antes de actuar. En eWeLink se crea una escena con la condición de humedad del sensor."
+            },
+            {
+              "oferta": "sonoff-zbbridge-p",
+              "motivo": "Hub Zigbee de Sonoff para el sensor: en la app eWeLink se crea la escena «si la humedad sube, enciende el extractor»."
+            }
+          ]
+        },
+        {
+          "titulo": "El relé del extractor y la seguridad",
+          "bloques": [
+            {
+              "p": "El extractor suele tener su propio interruptor de pared. Un relé como el Sonoff MINIR4 se instala dentro de esa caja y permite encenderlo desde la app sin quitar el interruptor. Según Sonoff, acepta de 100 a 240 V, así que sirve en cualquier país de la región, pero **necesita cable neutro** en la caja."
+            },
+            {
+              "oferta": "sonoff-minir4",
+              "motivo": "Relé WiFi de 100–240 V que va detrás del interruptor del extractor. Necesita neutro y lo debe instalar un electricista."
+            },
+            {
+              "aviso": "El baño es una zona con agua: **contrata a un electricista**. El relé debe ir en una caja cerrada, fuera del alcance de salpicaduras, y el circuito debería tener protección diferencial. Nunca instales un relé ni un enchufe cerca de la ducha."
+            },
+            {
+              "nota": "El SNZB-02P no anuncia protección contra el agua. Pégalo lejos de la ducha y de salpicaduras directas. Sonoff vende otros modelos con protección IP65 que todavía no están en nuestro catálogo."
+            },
+            {
+              "p": "El sensor es Zigbee y el MINIR4 es WiFi: en eWeLink, una escena entre los dos suele pasar por la **nube**. Si quieres que todo funcione sin internet, usa un relé Zigbee o Home Assistant. Lo explicamos en [automatizaciones con condiciones](/articulos-editoriales/automatizaciones-con-condiciones-logica-y-o-no)."
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**Se enciende solo** cuando hace falta y no depende de que alguien se acuerde.",
+        "**Ayuda a evitar la humedad** acumulada en paredes y techo.",
+        "**El sensor es económico** y va a pilas.",
+        "**Se sigue pudiendo usar el interruptor** de la pared."
+      ],
+      "desventajas": [
+        "**Requiere instalación eléctrica** en una zona con agua: electricista obligatorio.",
+        "**El relé MINIR4 necesita neutro** en la caja.",
+        "**Sensor Zigbee con relé WiFi** suele depender de la nube.",
+        "**Hay que ajustar los umbrales** a la humedad normal de tu casa."
+      ],
+      "faq": [
+        {
+          "p": "¿Cómo hago que el extractor del baño se encienda solo?",
+          "r": "Con un sensor de humedad, un hub y un relé detrás del interruptor del extractor: cuando la humedad sube, la escena lo enciende, y cuando baja, lo apaga."
+        },
+        {
+          "p": "¿Qué humedad debo usar para encenderlo?",
+          "r": "Depende de tu baño: mide unos días la humedad normal y usa un valor claramente más alto para encender y uno cercano al normal para apagar."
+        },
+        {
+          "p": "¿Por qué se prende y apaga sin parar?",
+          "r": "Porque usas el mismo valor para encender y apagar. Pon dos umbrales distintos y un tiempo mínimo."
+        },
+        {
+          "p": "¿Puedo instalarlo yo?",
+          "r": "El sensor sí, se pega con cinta. El relé va en la instalación eléctrica de una zona con agua: hazlo con un electricista."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: las piezas para tu baño",
+        "intro": "Con tres aparatos el extractor trabaja solo:",
+        "perfiles": [
+          {
+            "perfil": "Quiero medir la humedad del baño",
+            "texto": "Un sensor Zigbee de humedad.",
+            "producto": "sonoff-snzb-02p"
+          },
+          {
+            "perfil": "Necesito el hub para el sensor",
+            "texto": "El hub Zigbee de Sonoff.",
+            "producto": "sonoff-zbbridge-p"
+          },
+          {
+            "perfil": "Quiero controlar el extractor",
+            "texto": "Un relé detrás del interruptor, con electricista.",
+            "producto": "sonoff-minir4"
+          }
+        ],
+        "alternativa": "si la caja del interruptor no tiene neutro, lee [cómo instalar un relé con o sin neutro](/articulos-editoriales/instalar-rele-interruptor-inteligente-con-sin-neutro)."
+      },
+      "fuentes": [
+        {
+          "texto": "Sonoff: SNZB-02P (precisión, actualización y escenas con ventiladores)",
+          "url": "https://sonoff.tech/products/sonoff-zigbee-temperature-and-humidity-sensor-snzb-02p"
+        },
+        {
+          "texto": "Sonoff: MINIR4",
+          "url": "https://sonoff.tech/products/sonoff-mini-extreme-wi-fi-smart-switch-minir4"
+        },
+        {
+          "texto": "Sonoff: Zigbee Bridge Pro",
+          "url": "https://sonoff.tech/products/sonoff-zigbee-bridge-pro"
+        },
+        {
+          "texto": "Home Assistant: disparador de estado numérico",
+          "url": "https://www.home-assistant.io/docs/automation/trigger/#numeric-state-trigger"
+        }
+      ]
     }
   ]
 }
