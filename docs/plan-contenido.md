@@ -51,7 +51,6 @@ Cómo leer la lista:
 - [ ] T080 Guía: cámaras con reconocimiento facial local vs procesamiento en la nube
 - [ ] T081 Guía: privacidad con cámaras interiores: modelos con obturador o modo privado físico
 - [ ] T082 Guía: proteger tu privacidad con Apple HomeKit (Video seguro de HomeKit)
-- [ ] T083 Guía: cómo desactivar funciones innecesarias de tu Smart TV para evitar el rastreo
 - [ ] T084 Guía: cerraduras invisibles para puertas blindadas: ¿valen la pena?
 
 ### Bloque 4 — Redes, robots y tutoriales avanzados
@@ -96,6 +95,8 @@ Cómo leer la lista:
 - [ ] T119 Guía: el futuro de la domótica: la IA generativa en la casa
 
 ## Hechos
+
+- [x] (2026-12-23) T083 Guía: desactivar el rastreo del Smart TV (qué es el ACR y qué recoge según Samsung y LG, cómo retirar el consentimiento y usar el televisor sin internet)
 
 - [x] (2026-12-23) T062 Guía: automatizar cortinas o persianas (relé de dos canales en modo motor, automatizaciones útiles y qué revisar para motorizar cortinas manuales). Falta en el catálogo un motor de cortina con ficha verificable
 
