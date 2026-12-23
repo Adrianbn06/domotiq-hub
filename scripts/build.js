@@ -109,6 +109,26 @@ function comprobarEnlaces() {
   if (malos.length) throw new Error(`Enlaces internos rotos o con redirección:\n  ${[...new Set(malos)].join('\n  ')}`);
 }
 
+// Ninguna recomendación (oferta de una guía, veredicto o selección) puede apuntar a un producto descatalogado
+function comprobarDescatalogados() {
+  const leer = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', `${f}.json`), 'utf8'));
+  const fuera = new Set(leer('productos').productos.filter((p) => p.descatalogado).map((p) => p.slug));
+  const malos = [];
+  const mirar = (o, donde) => {
+    if (Array.isArray(o)) return o.forEach((v) => mirar(v, donde));
+    if (!o || typeof o !== 'object') return;
+    for (const [k, v] of Object.entries(o)) {
+      if ((k === 'oferta' || k === 'producto') && fuera.has(v)) malos.push(`${donde}: ${v}`);
+      else mirar(v, donde);
+    }
+  };
+  for (const g of leer('guias').guias) mirar(g, `guía ${g.slug}`);
+  for (const c of leer('comparativas').comparativas) mirar(c.veredicto, `comparativa ${c.slug}`);
+  for (const m of leer('mejores').paginas) mirar(m, `guía de compra ${m.slug}`);
+  if (malos.length) throw new Error(`Recomendaciones de productos descatalogados (cámbialas por su sustituto):\n  ${malos.join('\n  ')}`);
+}
+
+comprobarDescatalogados();
 generarCatalogo(ROOT);
 generarComparativas(ROOT);
 generarGuias(ROOT);

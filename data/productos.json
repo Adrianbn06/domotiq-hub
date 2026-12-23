@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-23",
   "categorias": {
     "enchufe": {
       "nombre": "Enchufes inteligentes",
@@ -139,12 +139,18 @@
         "Muy barato"
       ],
       "contras": [
+        "Descatalogado: Sonoff ya no lo vende en su tienda oficial",
         "No mide consumo eléctrico",
         "Hay que comprar exactamente la versión de tu país"
       ],
       "idealPara": "Automatizar lámparas, ventiladores o el router con el menor gasto posible.",
       "notaLatam": "Antes de comprar, revisa el código del modelo: TPB es de 120 V (estilo EE.UU.); TPN, TPI y TPL son de 250 V con las clavijas de Brasil, Argentina y Chile.",
-      "busqueda": "sonoff s26r2"
+      "busqueda": "sonoff s26r2",
+      "descatalogado": {
+        "fecha": "2026-12-23",
+        "texto": "Sonoff ya no lo vende en su tienda oficial (lo comprobamos el 23 de diciembre de 2026) y ningún enchufe actual de Sonoff tiene versión con las clavijas de Argentina, Chile o Brasil. Puede quedar en algunas tiendas.",
+        "sustituto": "tapo-p110"
+      }
     },
     {
       "slug": "kasa-ep25",
@@ -283,6 +289,90 @@
           "fuente": {
             "texto": "TP-Link: Tapo P115",
             "url": "https://www.tp-link.com/us/home-networking/smart-plug/tapo-p115/"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "tapo-p110",
+      "nombre": "TP-Link Tapo P110",
+      "marca": "TP-Link Tapo",
+      "categoria": "enchufe",
+      "protocolos": [
+        "WiFi 2.4 GHz"
+      ],
+      "hub": "No necesita",
+      "app": "Tapo",
+      "voltaje": "220–240 V, 50/60 Hz (versión de TP-Link Perú); la de TP-Link Brasil es bivolt, 100–240 V",
+      "voltajes": [
+        "220"
+      ],
+      "clavija": "TP-Link no la indica en sus fichas: compra la versión que vende TP-Link en tu país y confirma la clavija en la foto del anuncio",
+      "cargaMax": "16 A / 3680 W (versión de Perú); 10 A / 2400 W (versión de Brasil)",
+      "medicionConsumo": true,
+      "compat": {
+        "alexa": "si",
+        "google": "si",
+        "homekit": "no",
+        "matter": "no",
+        "homeAssistant": "si"
+      },
+      "notaHA": "Integración oficial TP-Link de Home Assistant (lista el P110).",
+      "precio": 1,
+      "resumen": "Mini enchufe WiFi de TP-Link que mide el consumo, pensado para redes de 220–240 V. TP-Link lo vende en sus webs oficiales de Perú y de Brasil (en Brasil, en versión bivolt). Es el equivalente para 220 V del Tapo P115.",
+      "pros": [
+        "Mide el consumo y estima la factura con tu tarifa",
+        "Se vende en las webs oficiales de TP-Link de Perú y Brasil",
+        "Mantiene sus horarios aunque se caiga internet",
+        "Muy compacto: no tapa el tomacorriente de al lado"
+      ],
+      "contras": [
+        "No es compatible con Matter ni Apple Home",
+        "TP-Link no indica la clavija en sus fichas: hay que confirmarla en el anuncio",
+        "Solo WiFi de 2,4 GHz"
+      ],
+      "idealPara": "Medir el consumo y programar aparatos en países de 220 V, con una marca que vende en la región.",
+      "notaLatam": "Para países de 220 V. TP-Link Perú lo vende en versión de 220–240 V y 16 A; TP-Link Brasil, en versión bivolt (100–240 V, 10 A), que sirve en ciudades de 127 V y de 220 V. Compra la versión que vende TP-Link en tu país y confirma la clavija. En países de 110–120 V, el equivalente es el Tapo P115.",
+      "busqueda": "tapo p110",
+      "preguntas": [
+        {
+          "p": "¿Qué pasa si se corta la luz o se cae internet?",
+          "r": "Según TP-Link, sus rutinas y órdenes siguen activas aunque se vaya la luz o se caiga internet. Cuando vuelve la energía puede quedarse como estaba (lo predeterminado), apagado o encendido: tú eliges.",
+          "fuente": {
+            "texto": "TP-Link Perú: Tapo P110, descripción y especificaciones",
+            "url": "https://www.tp-link.com/pe/home-networking/smart-plug/tapo-p110/"
+          }
+        },
+        {
+          "p": "¿Puede estimar lo que me cuesta la luz?",
+          "r": "Sí: muestra el consumo en tiempo real y permite escribir tu tarifa eléctrica para estimar la factura. Cómo pasar esos números a dinero lo explicamos en la guía para [medir el consumo](/articulos-editoriales/medir-consumo-electrodomesticos-enchufe-inteligente).",
+          "fuente": {
+            "texto": "TP-Link Perú: Tapo P110, descripción y especificaciones",
+            "url": "https://www.tp-link.com/pe/home-networking/smart-plug/tapo-p110/"
+          }
+        },
+        {
+          "p": "¿Se apaga solo?",
+          "r": "Sí: con el apagado automático corta la corriente cuando un aparato lleva encendido el tiempo que tú fijes, por ejemplo un cargador a las 2 horas. También tiene horarios, temporizador y modo ausente, que enciende y apaga a horas distintas para que parezca que hay alguien en casa.",
+          "fuente": {
+            "texto": "TP-Link Perú: Tapo P110, descripción y especificaciones",
+            "url": "https://www.tp-link.com/pe/home-networking/smart-plug/tapo-p110/"
+          }
+        },
+        {
+          "p": "¿Sirve en las dos redes de Brasil?",
+          "r": "La versión que vende TP-Link Brasil es bivolt: acepta de 100 a 240 V, con una carga máxima de 2400 W (10 A). Sirve tanto en ciudades de 127 V como de 220 V.",
+          "fuente": {
+            "texto": "TP-Link Brasil: Tapo P110, especificaciones",
+            "url": "https://www.tp-link.com/br/home-networking/smart-plug/tapo-p110/"
+          }
+        },
+        {
+          "p": "¿Cuánto consume el propio enchufe?",
+          "r": "Según TP-Link, 1,64 W con el relé encendido y 0,64 W en espera.",
+          "fuente": {
+            "texto": "TP-Link Perú: Tapo P110, descripción y especificaciones",
+            "url": "https://www.tp-link.com/pe/home-networking/smart-plug/tapo-p110/"
           }
         }
       ]

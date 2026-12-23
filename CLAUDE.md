@@ -54,6 +54,9 @@ técnico pero fácil de entender, pensado para ayudar al lector a decidir qué c
   Campo opcional `preguntas`: lista de `{ "p", "r", "fuente": { "texto", "url" } }` con preguntas propias del producto
   (3–5), sacadas de la web o el manual del fabricante; la ficha las muestra con sus fuentes y como datos para Google.
   El build falla si una pregunta no tiene fuente `https://`. Lo que no se pueda confirmar no se escribe.
+  Campo opcional `descatalogado`: `{ "fecha", "texto", "sustituto" }` cuando el fabricante deja de venderlo. La ficha
+  sigue publicada con un aviso y un enlace al sustituto, y sale de las páginas por país. El build falla si una guía,
+  comparativa (veredicto), guía de compra, la portada o el comparador lo recomiendan: usa el sustituto.
   Las secciones "¿Funciona en tu país?" y "Qué necesitas para usarlo" de la ficha salen solas de los datos.
   Compatibilidad permitida: `si`, `no`, `via-hub`, `via-matter`, `parcial`, `algunos-modelos`, `sin-confirmar`.
   Categorías existentes: `enchufe`, `bombilla`, `sensor`, `hub`, `interruptor`. Para crear una categoría

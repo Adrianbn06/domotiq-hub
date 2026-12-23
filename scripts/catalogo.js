@@ -118,7 +118,7 @@ export const PRESETS_COMPARADOR = [
   ['Sensores de puerta', ['aqara-sensor-puerta-t1', 'sonoff-snzb-04p']],
   ['¿Qué hub Zigbee?', ['sonoff-zbbridge-p', 'aqara-hub-m2', 'aqara-hub-m3']],
   ['Relés con o sin neutro', ['sonoff-minir4', 'sonoff-zbmini-l2', 'shelly-1-gen4']],
-  ['Sonoff vs Tuya', ['sonoff-s26r2', 'sonoff-s31', 'enchufe-tuya-wifi']],
+  ['Sonoff vs Tuya', ['sonoff-s31', 'enchufe-tuya-wifi']],
 ];
 
 export function icono(nombre, clase = '') {
@@ -600,6 +600,7 @@ ${tiendasP.map((e, i) => `      ${boton(e, i)}`).join('\n')}
 </div>
 <div class="ficha-cuerpo">
 ${p.categoria === 'interruptor' ? `<div class="callout warn">${icono('alerta')}<p><strong>Instalación eléctrica.</strong> Se conecta a la red eléctrica de tu casa: si no tienes experiencia, contrata a un electricista.</p></div>` : ''}
+${p.descatalogado ? `<div class="callout warn">${icono('alerta')}<p><strong>Descatalogado.</strong> ${esc(p.descatalogado.texto)} Si buscas uno nuevo, mira el <a href="/productos/${esc(p.descatalogado.sustituto)}">${esc(data.productos.find((x) => x.slug === p.descatalogado.sustituto).nombre)}</a>.</p></div>` : ''}
 ${p.generico ? `<div class="callout warn">${icono('alerta')}<p><strong>Producto genérico:</strong> lo venden muchos fabricantes con la misma app. Las especificaciones son las habituales, pero pueden variar: compruébalas en el anuncio antes de comprar.</p></div>` : ''}
 <div class="callout info">${icono('globo')}<p><strong>Para Latinoamérica:</strong> ${esc(p.notaLatam)}</p></div>
 <h2>Ficha técnica</h2>
@@ -705,9 +706,16 @@ export function generarCatalogo(root) {
   }
   for (const [texto, slugs] of PRESETS_COMPARADOR) {
     for (const s of slugs) if (!data.productos.some((p) => p.slug === s)) throw new Error(`Comparador: "${texto}" usa el producto "${s}", que no existe (PRESETS_COMPARADOR)`);
+    for (const s of slugs) if (data.productos.find((p) => p.slug === s).descatalogado) throw new Error(`Comparador: "${texto}" usa "${s}", que está descatalogado (PRESETS_COMPARADOR)`);
   }
   for (const p of data.productos) {
     if (!data.categorias[p.categoria]) throw new Error(`Categoría desconocida en ${p.slug}: ${p.categoria}`);
+    if (p.descatalogado) {
+      const d = p.descatalogado;
+      const sus = data.productos.find((x) => x.slug === d.sustituto);
+      if (!d.texto || !/^\d{4}-\d{2}-\d{2}$/.test(d.fecha || '')) throw new Error(`${p.slug}: "descatalogado" necesita "texto" y "fecha" (AAAA-MM-DD)`);
+      if (!sus || sus.descatalogado) throw new Error(`${p.slug}: el sustituto "${d.sustituto}" no existe o también está descatalogado`);
+    }
     for (const key of FILAS_COMPAT.map(([, k]) => k)) {
       if (!COMPAT[p.compat?.[key]]) throw new Error(`Compatibilidad "${key}" inválida en ${p.slug}`);
     }

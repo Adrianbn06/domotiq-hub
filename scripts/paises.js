@@ -320,7 +320,9 @@ ${AVISO_AFILIADOS}`;
 }
 
 export function generarPaises(root) {
-  const data = JSON.parse(fs.readFileSync(path.join(root, 'data', 'productos.json'), 'utf8'));
+  const leido = JSON.parse(fs.readFileSync(path.join(root, 'data', 'productos.json'), 'utf8'));
+  // Los descatalogados no se recomiendan por país (su ficha sigue publicada con un aviso)
+  const data = { ...leido, productos: leido.productos.filter((x) => !x.descatalogado) };
   const fComp = path.join(root, 'data', 'comparativas.json');
   const comparativas = fs.existsSync(fComp) ? JSON.parse(fs.readFileSync(fComp, 'utf8')).comparativas : [];
   const todos = PAISES.map(pais);
