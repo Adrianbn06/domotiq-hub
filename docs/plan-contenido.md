@@ -44,7 +44,6 @@ Cómo leer la lista:
 - [ ] T067 Productos nuevos: 3 cerraduras inteligentes que se consigan en Latinoamérica (huella, clave o app) (categoría nueva)
 - [ ] T068 Comparativa: cerraduras inteligentes con huella, clave o app (requiere T067)
 - [ ] T069 Guía: ¿son seguras las cerraduras inteligentes con huella?
-- [ ] T073 Guía: el riesgo de los enchufes inteligentes de dudosa procedencia (cortocircuitos y certificaciones)
 - [ ] T074 Guía: detectores de humo y monóxido de carbono inteligentes
 - [ ] T075 Guía: alarma inteligente hecha por ti vs empresa de monitoreo
 - [ ] T076 Productos nuevos: 3 timbres con video — Ring, TP-Link Tapo y Ezviz (categoría nueva)
@@ -99,6 +98,8 @@ Cómo leer la lista:
 - [ ] T119 Guía: el futuro de la domótica: la IA generativa en la casa
 
 ## Hechos
+
+- [x] (2026-12-23) T073 Guía: riesgo eléctrico de los enchufes de dudosa procedencia (qué revisar, qué no conectarles, material ignífugo y sellos por país)
 
 - [x] (2026-12-23) T070 Guía: qué hacer si te roban el celular con el que controlas la casa (Modo perdido de Apple, Localizador y salir de dispositivos en Google, dispositivos de confianza en Tapo)
 
