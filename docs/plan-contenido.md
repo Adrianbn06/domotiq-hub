@@ -85,12 +85,13 @@ Cómo leer la lista:
 - [ ] T112 Guía: ¿se puede automatizar el calentador o termotanque eléctrico? Relés de alta potencia y seguridad (con aviso de electricista)
 - [ ] T113 Guía: ventiladores de techo inteligentes y cómo automatizar el que ya tienes
 - [ ] T114 Guía: integrar la domótica con paneles solares en casa
-- [ ] T115 Guía: baño inteligente: sensor de humedad para el extractor y espejos antivaho
 - [ ] T116 Guía: domótica en la cocina: los electrodomésticos inteligentes que sí aportan valor
 - [ ] T117 Guía: escenas de "fiesta" o "cena" con un solo botón
 - [ ] T119 Guía: el futuro de la domótica: la IA generativa en la casa
 
 ## Hechos
+
+- [x] (2026-12-23) T115 Guía: baño inteligente (sensor de humedad que enciende el extractor, dos umbrales, relé con electricista y protección diferencial). Los espejos antivaho quedan fuera: no hay fichas verificables
 
 - [x] (2026-12-23) T108 Guía: cafetera que se enciende sola (cuáles sirven con un enchufe y cuáles no, prueba antes de comprar, horarios y seguridad)
 
