@@ -9290,6 +9290,208 @@
           "url": "https://digprjsurvey.amazon.com/csad/help/node/GVP69FUJ48X9DK8V"
         }
       ]
+    },
+    {
+      "slug": "automatizar-cortinas-persianas-paso-a-paso",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "Cómo automatizar cortinas o persianas paso a paso (2026)",
+      "tituloCorto": "Cómo automatizar cortinas o persianas paso a paso",
+      "descripcion": "Cómo automatizar cortinas y persianas: con un relé en modo motor si ya son eléctricas, qué hacer si son manuales y qué automatizaciones valen la pena.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "Abrir las cortinas al amanecer, cerrarlas cuando el sol pega fuerte en la tarde o bajarlas todas con una sola orden al salir de casa: automatizar las cortinas y persianas es de lo más cómodo que hay, y además ayuda a que la casa no se caliente.",
+        "En esta guía explicamos los dos caminos según lo que ya tengas (cortinas eléctricas o manuales), cómo funciona por debajo un relé en modo motor, qué automatizaciones valen la pena y qué cuidar en la instalación, con datos de Sonoff y de Home Assistant."
+      ],
+      "secciones": [
+        {
+          "titulo": "Primero: ¿tus cortinas ya son eléctricas?",
+          "bloques": [
+            {
+              "tabla": {
+                "columnas": [
+                  "Lo que tienes",
+                  "Camino",
+                  "Instalación"
+                ],
+                "filas": [
+                  [
+                    "Cortina o persiana con motor y un interruptor de subir y bajar",
+                    "Un relé de dos canales en modo motor",
+                    "Detrás del interruptor, con un electricista"
+                  ],
+                  [
+                    "Cortina o persiana manual",
+                    "Un motor nuevo (de riel o de tubo), o un accesorio que mueva la cortina",
+                    "Según el modelo: algunos van a pilas y se colocan sin obras"
+                  ]
+                ]
+              }
+            },
+            {
+              "p": "Si ya tienes un motor, automatizarlo es lo más barato: solo hace falta reemplazar el control del interruptor por un relé inteligente. Si son manuales, primero hay que motorizarlas."
+            }
+          ]
+        },
+        {
+          "titulo": "Cortinas eléctricas: un relé en modo motor",
+          "bloques": [
+            {
+              "p": "Un motor de cortina suele tener **dos cables de fase**: uno para subir y otro para bajar. Un relé inteligente de **dos canales** puede manejar los dos. El Sonoff DUALR3 y el DUALR3 Lite tienen un **modo motor** pensado para eso: según Sonoff, convierte cortinas, persianas o estores eléctricos en inteligentes, para manejarlos desde la app, por voz o con automatizaciones."
+            },
+            {
+              "lista": [
+                "**Potencia del motor:** en modo motor, Sonoff indica que admite motores de 10 a 240 W (1 A). Revisa la etiqueta de tu motor.",
+                "**Interruptor de pared:** el DUALR3 es compatible con varios tipos de interruptor (basculante, de pulsador o conmutador), así que puedes seguir usando el de siempre.",
+                "**Medición:** el DUALR3 mide el consumo por canal; el DUALR3 Lite no."
+              ]
+            },
+            {
+              "oferta": "sonoff-dualr3-lite",
+              "motivo": "Relé WiFi de dos canales con modo motor para cortinas o persianas eléctricas de 10 a 240 W, según Sonoff. Lo debe instalar un electricista."
+            },
+            {
+              "aviso": "El relé va dentro de la caja del interruptor, conectado a la instalación eléctrica y al motor. **Si no tienes experiencia, contrata a un electricista**, y verifica que el motor esté dentro de la potencia que admite el relé."
+            }
+          ]
+        },
+        {
+          "titulo": "Las automatizaciones que valen la pena",
+          "bloques": [
+            {
+              "tabla": {
+                "columnas": [
+                  "Automatización",
+                  "Cómo",
+                  "Qué necesitas"
+                ],
+                "filas": [
+                  [
+                    "Abrir al amanecer",
+                    "Horario o condición de sol",
+                    "Solo el relé"
+                  ],
+                  [
+                    "Cerrar si hace calor",
+                    "Si la temperatura del cuarto pasa de un valor",
+                    "Un sensor de temperatura y un hub"
+                  ],
+                  [
+                    "Cerrar todo al salir",
+                    "Una escena «Salgo de casa»",
+                    "El relé y la app o el asistente"
+                  ],
+                  [
+                    "Simular presencia",
+                    "Abrir de mañana y cerrar de noche mientras viajas",
+                    "El relé con horarios"
+                  ]
+                ]
+              }
+            },
+            {
+              "p": "Para la del calor, un sensor de temperatura y humedad como el Sonoff SNZB-02P da la lectura, y el hub ejecuta la escena. Home Assistant tiene también una **condición de sol** que permite, por ejemplo, abrir solo después del amanecer. Lo explicamos en [automatizaciones con condiciones](/articulos-editoriales/automatizaciones-con-condiciones-logica-y-o-no)."
+            },
+            {
+              "oferta": "sonoff-snzb-02p",
+              "motivo": "Sensor de temperatura y humedad Zigbee para cerrar las cortinas cuando el cuarto se calienta. Necesita un hub Zigbee."
+            },
+            {
+              "oferta": "sonoff-zbbridge-p",
+              "motivo": "Hub Zigbee de Sonoff para el sensor de temperatura; desde la app eWeLink se combina con el relé de las cortinas en una escena."
+            },
+            {
+              "nota": "Si vas a viajar, las cortinas suman mucho a una [simulación de presencia](/articulos-editoriales/simulacion-presencia-casa-habitada-vacaciones): una casa con las cortinas cerradas todo el día parece vacía."
+            }
+          ]
+        },
+        {
+          "titulo": "Cortinas manuales: motorizarlas primero",
+          "bloques": [
+            {
+              "p": "Si tus cortinas son manuales, hay que agregarles un motor. Los hay de dos tipos: los que reemplazan el riel o el tubo de la cortina (más trabajo, pero más integrados) y los accesorios que se enganchan al riel o a la cadena y mueven la cortina sin obras, a pilas. Todavía no tenemos en el catálogo un modelo de estos con ficha del fabricante verificada, así que no recomendamos uno en concreto."
+            },
+            {
+              "lista": [
+                "**Mide el riel o el tubo** antes de comprar: cada motor sirve para ciertos tipos y tamaños.",
+                "**Revisa el peso** que puede mover el motor, sobre todo en cortinas gruesas.",
+                "**Mira cómo se alimenta:** a pilas, con cargador o conectado a la corriente.",
+                "**Confirma el protocolo** (WiFi, Zigbee, Bluetooth o Matter) y que funcione con tu hub o asistente."
+              ]
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**Barato si ya son eléctricas:** solo cambias el control por un relé.",
+        "**Sigue funcionando el interruptor** de la pared.",
+        "**Ayuda a que la casa no se caliente** cerrando con el sol fuerte.",
+        "**Suma a la simulación de presencia** cuando viajas."
+      ],
+      "desventajas": [
+        "**El relé necesita instalación eléctrica:** un electricista, si no tienes experiencia.",
+        "**Hay que respetar la potencia del motor** que admite el relé.",
+        "**Las cortinas manuales** requieren comprar e instalar un motor.",
+        "**Las escenas entre aparatos de distinto tipo** (Zigbee y WiFi) suelen pasar por la nube de la app."
+      ],
+      "faq": [
+        {
+          "p": "¿Puedo automatizar mis cortinas eléctricas?",
+          "r": "Sí, con un relé de dos canales en modo motor, como el Sonoff DUALR3, que según Sonoff maneja cortinas, persianas o estores eléctricos de 10 a 240 W."
+        },
+        {
+          "p": "¿Sigo pudiendo usar el interruptor de la pared?",
+          "r": "Sí: el DUALR3 es compatible con interruptores basculantes, de pulsador y conmutadores, según Sonoff."
+        },
+        {
+          "p": "¿Cómo cierro las cortinas cuando hace calor?",
+          "r": "Con un sensor de temperatura en el cuarto y una automatización: si pasa de cierto valor, se cierran. Necesitas un hub para el sensor."
+        },
+        {
+          "p": "¿Y si mis cortinas son manuales?",
+          "r": "Primero hay que motorizarlas, con un motor de riel o de tubo, o con un accesorio que mueva la cortina. Revisa medidas, peso, alimentación y protocolo antes de comprar."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: cómo empezar con tus cortinas",
+        "intro": "Si ya son eléctricas, empieza por el relé; después suma sensores:",
+        "perfiles": [
+          {
+            "perfil": "Mis cortinas ya tienen motor",
+            "texto": "Un relé de dos canales en modo motor, instalado por un electricista.",
+            "producto": "sonoff-dualr3-lite"
+          },
+          {
+            "perfil": "Quiero que se cierren cuando hace calor",
+            "texto": "Un sensor de temperatura y humedad Zigbee.",
+            "producto": "sonoff-snzb-02p"
+          },
+          {
+            "perfil": "Necesito un hub para el sensor",
+            "texto": "Un hub Zigbee que se combine con el relé en la app.",
+            "producto": "sonoff-zbbridge-p"
+          }
+        ],
+        "alternativa": "si tu caja de interruptor no tiene neutro, lee antes [cómo instalar un relé con o sin neutro](/articulos-editoriales/instalar-rele-interruptor-inteligente-con-sin-neutro)."
+      },
+      "fuentes": [
+        {
+          "texto": "Sonoff: DUALR3 / DUALR3 Lite (modo motor, potencia del motor e interruptores compatibles)",
+          "url": "https://sonoff.tech/products/sonoff-dualr3-dualr3-lite-dual-relay-two-way-power-metering-smart-switch"
+        },
+        {
+          "texto": "Sonoff: SNZB-02P, sensor de temperatura y humedad",
+          "url": "https://sonoff.tech/products/sonoff-zigbee-temperature-and-humidity-sensor-snzb-02p"
+        },
+        {
+          "texto": "Sonoff: Zigbee Bridge Pro",
+          "url": "https://sonoff.tech/products/sonoff-zigbee-bridge-pro"
+        },
+        {
+          "texto": "Home Assistant: lista de condiciones (sol y horario)",
+          "url": "https://www.home-assistant.io/docs/scripts/conditions/"
+        }
+      ]
     }
   ]
 }
