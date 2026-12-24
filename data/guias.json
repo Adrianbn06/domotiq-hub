@@ -9996,6 +9996,178 @@
           "url": "https://www.home-assistant.io/integrations/zha/"
         }
       ]
+    },
+    {
+      "slug": "rutina-buenas-noches-apagar-casa-un-comando",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "Rutina de «buenas noches»: apaga toda la casa con un solo comando (2026)",
+      "tituloCorto": "Rutina de buenas noches: apaga la casa con un comando",
+      "descripcion": "Cómo crear una rutina de buenas noches con Google Home o Alexa, o con un botón, que apague luces y aparatos de un golpe, y qué no conviene incluir.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "Ir de cuarto en cuarto apagando luces, el televisor y el ventilador antes de dormir es la tarea perfecta para automatizar. Una **rutina de buenas noches** lo hace todo con una frase o un botón: apaga las luces, deja encendida la del pasillo, corta la espera del televisor y silencia los parlantes.",
+        "En esta guía explicamos cómo funcionan las rutinas por debajo, cómo crearlas en Google Home y en Alexa según lo que publica cada marca, cómo dispararlas sin voz y qué no conviene meter en una rutina."
+      ],
+      "secciones": [
+        {
+          "titulo": "Cómo funciona una rutina",
+          "bloques": [
+            {
+              "p": "Una rutina tiene dos partes: un **inicio** (una frase, una hora, la puesta del sol, un botón) y una lista de **acciones** que se ejecutan en orden. Google la describe así: una serie de acciones para los aparatos de tu casa que te ayudan a automatizar tareas a lo largo del día."
+            },
+            {
+              "tabla": {
+                "columnas": [
+                  "Inicio",
+                  "Ejemplo",
+                  "Ventaja"
+                ],
+                "filas": [
+                  [
+                    "Frase al asistente",
+                    "«Hey Google, a dormir»",
+                    "Sin levantarte"
+                  ],
+                  [
+                    "Hora fija",
+                    "Todos los días a las 23:30",
+                    "No tienes que acordarte"
+                  ],
+                  [
+                    "Botón",
+                    "Doble pulsación en la mesita",
+                    "Sin hablar; sirve para toda la familia"
+                  ]
+                ]
+              }
+            },
+            {
+              "nota": "Casi todas las rutinas de Google Home y Alexa se ejecutan **en la nube**: si se cae internet, pueden no funcionar. Las escenas de un hub Zigbee como el Sonoff ZB Bridge Pro, en cambio, pueden ejecutarse en local."
+            }
+          ]
+        },
+        {
+          "titulo": "Crearla en Google Home y en Alexa",
+          "bloques": [
+            {
+              "h3": "Google Home"
+            },
+            {
+              "p": "Google pone de ejemplo una rutina personal que empieza al decir «Hey Google, bedtime» (hora de dormir) y que pone una alarma, apaga las luces y reproduce sonidos para dormir. Se crea en la app, en **Automatizaciones**: puedes hacerla **personal** (para ti) o **del hogar** (para todos). Un consejo de Google: si añades primero el inicio por voz, la frase se convierte en el nombre de la rutina."
+            },
+            {
+              "aviso": "Google advierte que las automatizaciones son solo por comodidad, no para usos críticos de seguridad, y que dependen de internet, del WiFi y de que el servicio esté disponible. No dependas de una rutina para cerrar el gas o algo parecido."
+            },
+            {
+              "h3": "Alexa"
+            },
+            {
+              "p": "Con Alexa+, Amazon tiene un **modo noche**: al decir «Good night» (buenas noches) o «cambia a modo noche», puede apagar las luces de adentro, encender la del patio, poner los Echo en No molestar, cerrar las cerraduras o armar la alarma. Amazon indica que requiere configurar antes los modos En casa y Fuera. Si no usas Alexa+, puedes crear una rutina normal con tu propia frase."
+            }
+          ]
+        },
+        {
+          "titulo": "Qué incluir y qué no",
+          "bloques": [
+            {
+              "lista": [
+                "**Sí:** apagar las luces de la sala y la cocina, dejar la del pasillo al 10 %, cortar la espera del televisor y del decodificador con un enchufe, silenciar los parlantes.",
+                "**Sí, con cuidado:** apagar un ventilador o el aire acondicionado, si no hace falta de noche.",
+                "**No:** cortar con un enchufe la corriente del refrigerador, del módem que usa la alarma o de cualquier aparato que deba quedar encendido."
+              ]
+            },
+            {
+              "oferta": "tapo-p115",
+              "motivo": "Para países de 110–127 V: enchufe con medición para cortar la espera del televisor y del decodificador en la rutina de la noche (en 220 V, el [Tapo P110](/productos/tapo-p110))."
+            },
+            {
+              "oferta": "wiz-a19-color",
+              "motivo": "Foco WiFi de 110–127 V que puede quedar encendido muy tenue en el pasillo; su ritmo circadiano además baja y calienta la luz por la noche, según WiZ."
+            },
+            {
+              "h3": "Sin voz: con un botón"
+            },
+            {
+              "p": "Si en tu casa no todos le hablan al asistente, un botón en la mesita de noche dispara la misma rutina. El Sonoff SNZB-01P reconoce una, dos y pulsación larga: por ejemplo, doble pulsación para «buenas noches». Lo explicamos en [botones inteligentes](/articulos-editoriales/botones-inteligentes-sin-hablarle-asistente)."
+            },
+            {
+              "oferta": "sonoff-snzb-01p",
+              "motivo": "Botón Zigbee para la mesita de noche: con doble pulsación lanza la rutina de buenas noches sin hablar. Necesita un hub Zigbee."
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**Todo con un comando:** frase, hora o botón.",
+        "**Ahorra la espera** de televisores y decodificadores.",
+        "**Google y Alexa lo traen** en sus apps sin costo extra.",
+        "**Un botón** sirve para quien no usa asistentes."
+      ],
+      "desventajas": [
+        "**Las rutinas de Google y Alexa dependen de internet.**",
+        "**No sirven para seguridad crítica**, como advierte Google.",
+        "**El modo noche de Alexa** es de Alexa+ y requiere configurar antes los modos En casa y Fuera.",
+        "**Un enchufe mal elegido** puede apagar algo que debía quedar encendido."
+      ],
+      "faq": [
+        {
+          "p": "¿Cómo apago toda la casa con un solo comando?",
+          "r": "Con una rutina en Google Home o Alexa que se inicie con una frase, una hora o un botón, y que tenga como acciones apagar luces y enchufes."
+        },
+        {
+          "p": "¿Qué hace el modo noche de Alexa?",
+          "r": "Con Alexa+, al decir «buenas noches» puede apagar las luces de adentro, encender la del patio, poner los Echo en No molestar, cerrar cerraduras o armar la alarma, según Amazon."
+        },
+        {
+          "p": "¿La rutina funciona sin internet?",
+          "r": "Las de Google Home y Alexa normalmente no. Las escenas de un hub Zigbee con ejecución local sí pueden funcionar."
+        },
+        {
+          "p": "¿Puedo usarla sin hablar?",
+          "r": "Sí, con un botón inteligente en la mesita de noche o con un horario fijo."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: tu rutina de buenas noches",
+        "intro": "Tres piezas que suman mucho a la rutina:",
+        "perfiles": [
+          {
+            "perfil": "Quiero cortar la espera del televisor",
+            "texto": "Un enchufe con medición.",
+            "producto": "tapo-p115"
+          },
+          {
+            "perfil": "Quiero una luz tenue en el pasillo",
+            "texto": "Un foco WiFi regulable.",
+            "producto": "wiz-a19-color"
+          },
+          {
+            "perfil": "No quiero hablarle al asistente",
+            "texto": "Un botón en la mesita de noche.",
+            "producto": "sonoff-snzb-01p"
+          }
+        ],
+        "alternativa": "para la mañana, mira cómo [despertar con luz que simula el amanecer](/articulos-editoriales/despertador-con-luz-simular-amanecer-focos-inteligentes)."
+      },
+      "fuentes": [
+        {
+          "texto": "Google Home: crear y administrar rutinas",
+          "url": "https://support.google.com/googlehome/answer/7029585?hl=en"
+        },
+        {
+          "texto": "Amazon: usar el modo noche o vacaciones con Alexa+",
+          "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TKZNujdg5sLQKpb5mn"
+        },
+        {
+          "texto": "Sonoff: SNZB-01P",
+          "url": "https://sonoff.tech/products/sonoff-zigbee-wireless-switch-snzb-01p"
+        },
+        {
+          "texto": "WiZ Help Center: ritmo circadiano",
+          "url": "https://faq.wizconnected.com/hc/en/7-wiz-v2/faq/643-circadian-rhythm-what-does-it-do/"
+        }
+      ]
     }
   ]
 }

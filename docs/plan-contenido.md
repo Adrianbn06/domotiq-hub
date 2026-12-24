@@ -76,7 +76,6 @@ Cómo leer la lista:
 - [ ] T100 Guía: iluminación exterior inteligente: solar vs cableada
 - [ ] T101 Guía: domótica para mascotas: comederos, cámaras y juguetes conectados
 - [ ] T102 Guía: cuánto cuesta realmente mantener una casa inteligente (suscripciones, consumo, reemplazos)
-- [ ] T103 Guía: rutina de "buenas noches": apagar toda la casa con un solo comando
 - [ ] T105 Guía: iluminación circadiana: qué es y cómo puede ayudarte a descansar
 - [ ] T106 Guía: el ambiente perfecto para hacer home office con domótica
 - [ ] T107 Guía: domótica en el cuarto de los niños (luces nocturnas y control parental)
@@ -93,6 +92,8 @@ Cómo leer la lista:
 - [ ] T119 Guía: el futuro de la domótica: la IA generativa en la casa
 
 ## Hechos
+
+- [x] (2026-12-23) T103 Guía: rutina de buenas noches (rutinas de Google Home, modo noche de Alexa+, qué incluir y qué no, y con botón)
 
 - [x] (2026-12-23) T118 Guía: botones inteligentes (tres pulsaciones del SNZB-01P, qué hub necesita, Matter solo pulsación simple fuera de Apple Home, dónde ponerlos)
 
