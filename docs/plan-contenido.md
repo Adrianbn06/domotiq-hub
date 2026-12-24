@@ -79,7 +79,6 @@ Cómo leer la lista:
 - [ ] T105 Guía: iluminación circadiana: qué es y cómo puede ayudarte a descansar
 - [ ] T106 Guía: el ambiente perfecto para hacer home office con domótica
 - [ ] T107 Guía: domótica en el cuarto de los niños (luces nocturnas y control parental)
-- [ ] T108 Guía: cómo hacer que tu cafetera de siempre se encienda sola al despertar (cuáles sirven y cuáles no)
 - [ ] T109 Guía: monitores de calidad del aire interior (CO2 y compuestos orgánicos volátiles)
 - [ ] T110 Guía: purificadores de aire inteligentes: qué aportan a la salud
 - [ ] T111 Guía: riego inteligente y estaciones meteorológicas para el jardín
@@ -92,6 +91,8 @@ Cómo leer la lista:
 - [ ] T119 Guía: el futuro de la domótica: la IA generativa en la casa
 
 ## Hechos
+
+- [x] (2026-12-23) T108 Guía: cafetera que se enciende sola (cuáles sirven con un enchufe y cuáles no, prueba antes de comprar, horarios y seguridad)
 
 - [x] (2026-12-23) T103 Guía: rutina de buenas noches (rutinas de Google Home, modo noche de Alexa+, qué incluir y qué no, y con botón)
 
