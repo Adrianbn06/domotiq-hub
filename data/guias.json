@@ -10510,6 +10510,182 @@
           "url": "https://www.home-assistant.io/docs/automation/trigger/#numeric-state-trigger"
         }
       ]
+    },
+    {
+      "slug": "automatizar-calentador-termotanque-electrico-reles-alta-potencia",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "¿Se puede automatizar el calentador o termotanque eléctrico? Relés de alta potencia (2026)",
+      "tituloCorto": "Automatizar el calentador eléctrico: qué relé usar",
+      "descripcion": "Cuándo un calentador o termotanque eléctrico se puede automatizar con un enchufe o un relé, cuándo hace falta un contactor y por qué con electricista.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "El calentador o termotanque eléctrico (también llamado termo o boiler) es uno de los aparatos que más energía usa en una casa. Por eso es tentador programarlo para que caliente el agua solo antes de la ducha, y no todo el día. Se puede, pero es el caso en que **más cuidado** hay que tener: mueve mucha corriente durante mucho tiempo.",
+        "En esta guía explicamos cómo calcular si tu calentador cabe en un enchufe o en un relé, cuándo hace falta un **contactor**, qué automatizaciones tienen sentido y qué no se debe hacer, con datos de Shelly y de las fichas de TP-Link."
+      ],
+      "secciones": [
+        {
+          "titulo": "Primero: cuánta corriente usa tu calentador",
+          "bloques": [
+            {
+              "p": "Busca en la etiqueta del calentador su **potencia en vatios (W)** y divídela por el voltaje de tu red para saber los amperios. Luego compárala con el límite del enchufe o relé que piensas usar:"
+            },
+            {
+              "tabla": {
+                "columnas": [
+                  "Aparato",
+                  "Límite",
+                  "Equivale a (aprox.)"
+                ],
+                "filas": [
+                  [
+                    "Tapo P115 (110–127 V)",
+                    "15 A / 1800 W",
+                    "Termos pequeños con enchufe"
+                  ],
+                  [
+                    "Tapo P110 (220 V, versión de Perú)",
+                    "16 A / 3680 W",
+                    "Termos con enchufe dentro del límite"
+                  ],
+                  [
+                    "Shelly 1 Gen4 (contacto directo)",
+                    "16 A en cargas resistivas",
+                    "Unos 1900 W a 120 V o 3500 W a 220 V"
+                  ],
+                  [
+                    "Más que eso",
+                    "Contactor",
+                    "El relé solo da la orden; el contactor mueve la corriente"
+                  ]
+                ]
+              }
+            },
+            {
+              "aviso": "Un calentador trabaja **muchos minutos seguidos cerca de su potencia máxima**. Deja siempre un buen margen por debajo del límite del enchufe o relé, y no lo conectes a una extensión o regleta. Si el enchufe, el cable o la toma se calientan, desconéctalo y llama a un electricista."
+            }
+          ]
+        },
+        {
+          "titulo": "Las dos formas de hacerlo",
+          "bloques": [
+            {
+              "h3": "Termos con enchufe: un enchufe inteligente"
+            },
+            {
+              "p": "Si tu termotanque tiene su propio enchufe y su potencia está claramente por debajo del límite, un enchufe inteligente con **medición de consumo** es lo más simple: programas horarios y ves cuánto gasta. Su termostato interno sigue controlando la temperatura del agua."
+            },
+            {
+              "oferta": "tapo-p110",
+              "motivo": "Para países de 220 V: enchufe de hasta 16 A / 3680 W (versión de Perú) con medición, para termos con enchufe que estén claramente por debajo del límite."
+            },
+            {
+              "oferta": "tapo-p115",
+              "motivo": "Para países de 110–127 V: enchufe de 15 A / 1800 W con medición, solo para termos pequeños con enchufe y con margen."
+            },
+            {
+              "h3": "Calentadores conectados directo a la instalación: un relé con contactor"
+            },
+            {
+              "p": "La mayoría de los calentadores grandes van conectados directo a la instalación, sin enchufe. Ahí se usa un relé con **contactos secos**, como el Shelly 1 Gen4. Según Shelly, los contactos secos están completamente aislados de la alimentación del propio relé y permiten el **control mediante contactor**: el relé solo enciende la bobina del contactor, y es el contactor el que conmuta la corriente del calentador. Shelly indica hasta 16 A para cargas resistivas, como los aparatos de calefacción."
+            },
+            {
+              "oferta": "shelly-1-gen4",
+              "motivo": "Relé con contactos secos que puede mandar un contactor para calentadores grandes; funciona en local con WiFi, Zigbee o Matter. Instalación solo con electricista."
+            },
+            {
+              "aviso": "**Esto lo tiene que hacer un electricista.** El contactor, los cables y la protección del tablero deben ser de la medida del calentador. No intentes conectar un calentador grande directo a un relé pequeño."
+            }
+          ]
+        },
+        {
+          "titulo": "Qué automatizar y qué no",
+          "bloques": [
+            {
+              "lista": [
+                "**Sí:** encenderlo un rato antes de la hora habitual de la ducha y apagarlo después.",
+                "**Sí:** apagarlo cuando no hay nadie, por ejemplo en vacaciones.",
+                "**Sí:** mirar la medición para saber cuánto gasta.",
+                "**No:** desactivar o puentear el termostato o las protecciones del calentador.",
+                "**No:** automatizar duchas eléctricas, que tienen la resistencia en el propio cabezal: déjalas como vienen."
+              ]
+            },
+            {
+              "nota": "Si el agua sale fría, revisa los horarios: un termotanque tarda en calentar, y si se apaga muy pronto no llega a la temperatura. Ajusta la hora de encendido por prueba y error."
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**Calienta solo cuando hace falta,** en lugar de todo el día.",
+        "**La medición** te dice cuánto consume.",
+        "**El termostato del calentador** sigue funcionando.",
+        "**Con contactor** se puede controlar cualquier tamaño."
+      ],
+      "desventajas": [
+        "**Es la automatización con más riesgo eléctrico** de la casa.",
+        "**Los calentadores grandes** necesitan contactor e instalación profesional.",
+        "**Hay que calcular bien la potencia** y dejar margen.",
+        "**Si se apaga muy pronto,** el agua no llega a calentarse."
+      ],
+      "faq": [
+        {
+          "p": "¿Puedo conectar el termotanque a un enchufe inteligente?",
+          "r": "Solo si tiene enchufe propio y su potencia está claramente por debajo del límite del enchufe, por ejemplo 15 A / 1800 W en el Tapo P115 o 16 A / 3680 W en el Tapo P110 de Perú."
+        },
+        {
+          "p": "¿Qué es un contactor?",
+          "r": "Un interruptor de potencia que se activa con una pequeña señal. El relé inteligente da la orden y el contactor mueve la corriente grande del calentador."
+        },
+        {
+          "p": "¿El Shelly 1 Gen4 sirve para un calentador?",
+          "r": "Shelly indica hasta 16 A para cargas resistivas y que sus contactos secos permiten el control mediante contactor. Para calentadores grandes, úsalo con un contactor instalado por un electricista."
+        },
+        {
+          "p": "¿Puedo automatizar una ducha eléctrica?",
+          "r": "No lo recomendamos: tienen la resistencia en el cabezal y mucha potencia. Déjalas como vienen."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: según cómo esté conectado",
+        "intro": "Elige según tu calentador y tu red:",
+        "perfiles": [
+          {
+            "perfil": "Mi termo tiene enchufe y vivo en un país de 220 V",
+            "texto": "Un enchufe con medición, dentro del límite.",
+            "producto": "tapo-p110"
+          },
+          {
+            "perfil": "Mi termo es pequeño, con enchufe, y vivo en un país de 110–127 V",
+            "texto": "Un enchufe con medición, con margen.",
+            "producto": "tapo-p115"
+          },
+          {
+            "perfil": "Mi calentador va conectado directo a la instalación",
+            "texto": "Un relé de contactos secos con contactor, instalado por un electricista.",
+            "producto": "shelly-1-gen4"
+          }
+        ],
+        "alternativa": "para el resto de la casa, mira [cómo medir el consumo de tus electrodomésticos](/articulos-editoriales/medir-consumo-electrodomesticos-enchufe-inteligente)."
+      },
+      "fuentes": [
+        {
+          "texto": "Shelly: Shelly 1 Gen4 (contactos secos, control mediante contactor y 16 A para cargas resistivas)",
+          "url": "https://www.shelly.com/es/products/shelly-1-gen4"
+        },
+        {
+          "texto": "Shelly: qué significa «contactos secos»",
+          "url": "https://support.shelly.cloud/en/support/solutions/articles/103000043988-what-does-dry-contacts-mean-on-the-shelly-1-shelly-plus-1-"
+        },
+        {
+          "texto": "TP-Link Perú: Tapo P110",
+          "url": "https://www.tp-link.com/pe/home-networking/smart-plug/tapo-p110/"
+        },
+        {
+          "texto": "TP-Link: Tapo P115",
+          "url": "https://www.tp-link.com/us/home-networking/smart-plug/tapo-p115/"
+        }
+      ]
     }
   ]
 }
