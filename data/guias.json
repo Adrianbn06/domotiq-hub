@@ -9492,6 +9492,164 @@
           "url": "https://www.home-assistant.io/docs/scripts/conditions/"
         }
       ]
+    },
+    {
+      "slug": "smart-tv-desactivar-rastreo-acr-privacidad",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "Smart TV: cómo desactivar las funciones que rastrean lo que ves (ACR) (2026)",
+      "tituloCorto": "Smart TV: cómo desactivar el rastreo de lo que ves",
+      "descripcion": "Qué es el ACR de los Smart TV, qué datos recoge según Samsung y LG, cómo desactivarlo y qué más revisar para cuidar tu privacidad frente al televisor.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "Muchos televisores inteligentes pueden reconocer lo que estás viendo y enviar esa información al fabricante. La tecnología se llama **ACR** (reconocimiento automático de contenido) y se usa, entre otras cosas, para recomendaciones y publicidad.",
+        "En esta guía explicamos qué es el ACR por debajo, qué datos recoge según lo que publican Samsung y LG, cómo desactivarlo y qué otras opciones conviene revisar, como la publicidad personalizada y el reconocimiento de voz. También, qué hacer si prefieres no conectar el televisor a internet."
+      ],
+      "secciones": [
+        {
+          "titulo": "Qué es el ACR y qué datos recoge",
+          "bloques": [
+            {
+              "p": "El ACR genera una especie de «huella» de lo que aparece en pantalla y la compara con una base de datos para saber qué estás viendo. Los fabricantes lo describen así:"
+            },
+            {
+              "lista": [
+                "**Samsung:** si activaste el ACR al aceptar los Servicios de información de visualización durante la configuración, la tecnología genera firmas únicas que permiten captar información como tu **historial de visualización** (programas y tiempo que los ves), identificadores del televisor y tu **dirección IP**. Samsung aclara que no graba ni mira el contenido de tu pantalla.",
+                "**LG:** indica que su ACR usa una **huella de audio** con el procesador de audio interno del televisor y que no recoge capturas de pantalla, grabaciones de video ni de voz. La información puede usarse para segmentar audiencias y analizar tendencias."
+              ]
+            },
+            {
+              "nota": "Los dos fabricantes dicen que el ACR es **opcional**. LG indica además que no viene activado de fábrica; en Samsung se activa si lo aceptaste al configurar el televisor. Si no recuerdas qué aceptaste, revísalo."
+            }
+          ]
+        },
+        {
+          "titulo": "Cómo desactivarlo",
+          "bloques": [
+            {
+              "p": "Los dos fabricantes confirman que puedes retirar el permiso en cualquier momento desde la configuración del televisor:"
+            },
+            {
+              "lista": [
+                "**Samsung:** según Samsung, puedes dejar de participar en el ACR y en la recopilación de tu historial cuando quieras, desde el menú de **Configuración** del televisor, ajustando tus preferencias. El aviso de privacidad de los Servicios de información de visualización está en ese mismo menú.",
+                "**LG:** según LG, el ACR, el reconocimiento de voz y la publicidad basada en intereses son opcionales, y puedes **administrar o retirar el consentimiento** desde la configuración del televisor."
+              ]
+            },
+            {
+              "p": "Los nombres de los menús cambian según el modelo, el año y el idioma. Busca en Configuración las secciones de **privacidad**, **términos** o **acuerdos de usuario**."
+            },
+            {
+              "h3": "Qué más revisar en el mismo menú"
+            },
+            {
+              "lista": [
+                "**Publicidad personalizada o basada en intereses:** LG indica que requiere un consentimiento aparte.",
+                "**Reconocimiento de voz:** si no usas la voz con el televisor, desactívalo.",
+                "**Cuentas:** si no necesitas la cuenta del fabricante, no inicies sesión en ella."
+              ]
+            },
+            {
+              "aviso": "Después de una actualización del televisor, revisa de nuevo estas opciones: los menús pueden cambiar de lugar."
+            }
+          ]
+        },
+        {
+          "titulo": "Si prefieres no conectar el televisor",
+          "bloques": [
+            {
+              "p": "Otra opción es **no conectar el Smart TV a internet** y ver las apps desde un dispositivo de streaming aparte. Para no perder la comodidad de encenderlo con la voz o desde el celular:"
+            },
+            {
+              "lista": [
+                "**Un control infrarrojo WiFi** que copie tu control remoto: enciende y apaga el televisor sin que el televisor tenga internet. Lo explicamos en [cómo hacer inteligente un televisor viejo](/articulos-editoriales/hacer-inteligente-televisor-viejo).",
+                "**Una red aparte** para el televisor, si lo conectas: la red de invitados lo separa de tus otros equipos. Lo vimos en [red de invitados o red IoT](/articulos-editoriales/red-invitados-vlan-aislar-dispositivos-iot).",
+                "**Un enchufe inteligente** para cortar la espera del televisor y del decodificador de noche."
+              ]
+            },
+            {
+              "oferta": "switchbot-hub-mini",
+              "motivo": "Control infrarrojo WiFi que aprende tu control remoto en unos 5 segundos, según SwitchBot: enciende el televisor por voz sin conectarlo a internet."
+            },
+            {
+              "oferta": "broadlink-rm4-mini",
+              "motivo": "Otro control infrarrojo WiFi, bien integrado con Home Assistant, para manejar el televisor sin sus funciones en línea."
+            },
+            {
+              "oferta": "tapo-p115",
+              "motivo": "Para países de 110–127 V: enchufe con medición y horarios para cortar la espera del televisor de noche (en 220 V, el [Tapo P110](/productos/tapo-p110))."
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**El ACR es opcional** según Samsung y LG, y se puede desactivar en la configuración.",
+        "**Hay más opciones de privacidad** en el mismo menú: publicidad y voz.",
+        "**Un control infrarrojo** permite usar el televisor sin conectarlo.",
+        "**Una red aparte** reduce el riesgo si lo conectas."
+      ],
+      "desventajas": [
+        "**Los menús cambian** según el modelo, el año y el idioma.",
+        "**Algunas funciones** del televisor pueden dejar de estar disponibles sin internet.",
+        "**Hay que revisar tras las actualizaciones** que todo siga desactivado."
+      ],
+      "faq": [
+        {
+          "p": "¿Qué es el ACR de un Smart TV?",
+          "r": "El reconocimiento automático de contenido: el televisor identifica lo que ves y puede enviar esa información al fabricante. Samsung indica que puede incluir tu historial de visualización, identificadores del televisor y tu dirección IP."
+        },
+        {
+          "p": "¿Mi televisor graba lo que veo?",
+          "r": "Samsung aclara que no graba ni mira el contenido de la pantalla, y LG que su ACR usa una huella de audio y no recoge capturas ni grabaciones. Lo que se envía es información sobre lo que ves."
+        },
+        {
+          "p": "¿Cómo desactivo el ACR?",
+          "r": "Desde la configuración del televisor, en la sección de privacidad o de acuerdos de usuario. Samsung y LG indican que puedes retirar el consentimiento en cualquier momento."
+        },
+        {
+          "p": "¿Puedo usar el televisor sin internet?",
+          "r": "Sí. Para las apps, usa un dispositivo de streaming, y para encenderlo por voz, un control infrarrojo WiFi que copie tu control remoto."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: menos datos, misma comodidad",
+        "intro": "Desactiva el ACR y, si prefieres, deja el televisor sin internet:",
+        "perfiles": [
+          {
+            "perfil": "Quiero encender el televisor por voz sin conectarlo",
+            "texto": "Un control infrarrojo WiFi.",
+            "producto": "switchbot-hub-mini"
+          },
+          {
+            "perfil": "Uso Home Assistant",
+            "texto": "Un control infrarrojo bien integrado.",
+            "producto": "broadlink-rm4-mini"
+          },
+          {
+            "perfil": "Quiero cortar la espera de noche",
+            "texto": "Un enchufe con medición y horarios.",
+            "producto": "tapo-p115"
+          }
+        ],
+        "alternativa": "si además usas parlantes con asistente, revisa [qué escuchan Alexa y Google y cómo borrar las grabaciones](/articulos-editoriales/microfonos-alexa-google-que-escuchan-borrar-grabaciones)."
+      },
+      "fuentes": [
+        {
+          "texto": "Samsung: función de reconocimiento automático de contenido (ACR) en los Smart TV",
+          "url": "https://www.samsung.com/us/support/answer/ANS10010616/"
+        },
+        {
+          "texto": "LG: declaración sobre la privacidad en los Smart TV de LG",
+          "url": "https://www.lg.com/global/newsroom/news/statements/statement-understanding-privacy-on-lg-smart-tvs/"
+        },
+        {
+          "texto": "SwitchBot: Hub Mini",
+          "url": "https://www.switch-bot.com/products/switchbot-hub-mini"
+        },
+        {
+          "texto": "TP-Link: Tapo P115",
+          "url": "https://www.tp-link.com/us/home-networking/smart-plug/tapo-p115/"
+        }
+      ]
     }
   ]
 }
