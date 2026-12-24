@@ -9650,6 +9650,188 @@
           "url": "https://www.tp-link.com/us/home-networking/smart-plug/tapo-p115/"
         }
       ]
+    },
+    {
+      "slug": "despertador-con-luz-simular-amanecer-focos-inteligentes",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "Despertador con luz: cómo simular el amanecer con focos inteligentes (2026)",
+      "tituloCorto": "Despertador con luz: simula el amanecer con focos",
+      "descripcion": "Cómo hacer que tus focos o bombillas inteligentes se enciendan poco a poco antes de la alarma, con WiZ o Philips Hue, y qué ajustes recomienda cada marca.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "Despertar con una alarma a oscuras es de lo más brusco que hay. Un **despertador con luz** hace lo contrario: unos minutos antes de la hora, el foco o bombilla del cuarto se enciende muy tenue y va subiendo, como si amaneciera. No hace falta comprar una lámpara especial: muchos focos inteligentes ya lo hacen desde su app.",
+        "En esta guía explicamos cómo funciona por debajo un encendido gradual, cómo configurarlo con WiZ y con Philips Hue según lo que publica cada marca, qué ajustes conviene probar y qué límites tiene."
+      ],
+      "secciones": [
+        {
+          "titulo": "Cómo funciona un amanecer simulado",
+          "bloques": [
+            {
+              "p": "El foco recibe una orden con una **transición**: en lugar de pasar de apagado a encendido de golpe, sube el brillo en pasos pequeños durante el tiempo que elijas. Lo ideal es que además cambie el tono: de una luz **cálida y tenue** al principio a una luz **más fría y brillante** al final. Philips Hue lo describe así: para despertar, una luz fría que aumenta poco a poco e imita el amanecer; para dormir, una luz cálida y baja, por debajo de 2700 K."
+            },
+            {
+              "tabla": {
+                "columnas": [
+                  "Marca",
+                  "Función",
+                  "Qué hace",
+                  "Detalle a tener en cuenta"
+                ],
+                "filas": [
+                  [
+                    "WiZ",
+                    "Ritmo circadiano",
+                    "Sube el brillo poco a poco en la mañana con luz blanca fría",
+                    "Se ajusta la hora de despertar; los ritmos personalizados no tienen transiciones lentas"
+                  ],
+                  [
+                    "Philips Hue",
+                    "Rutina «Despertar» (Wake up)",
+                    "Enciende y sube el brillo durante el tiempo que elijas",
+                    "El nombre del menú puede cambiar según la versión de la app"
+                  ]
+                ]
+              }
+            },
+            {
+              "nota": "La transición la ejecuta el propio foco o el puente de la marca a partir de un horario. Si la orden llega desde la nube y se cae internet, puede no ejecutarse: revisa que el horario quede guardado en el foco o en el puente."
+            }
+          ]
+        },
+        {
+          "titulo": "Configurarlo con WiZ",
+          "bloques": [
+            {
+              "p": "Según el centro de ayuda de WiZ, la app crea sola un **ritmo circadiano** que imita los cambios de la luz del sol a lo largo del día: en la mañana el foco **sube el brillo poco a poco con luz blanca fría**, durante el día pasa a un blanco más neutro y en la noche baja y se vuelve más cálido hasta quedar en modo luz nocturna. Las transiciones son lentas y suaves."
+            },
+            {
+              "lista": [
+                "**Ajusta la hora de despertar:** WiZ indica que se cambia desde el botón «...» junto al título del ritmo circadiano, y el ritmo se adapta solo.",
+                "**Cuidado con los ritmos personalizados:** WiZ aclara que no tienen transiciones lentas; el foco cambia de golpe en cada punto. Para el amanecer, usa el ritmo circadiano.",
+                "**Encendido gradual en el día a día:** WiZ tiene un ajuste de encendido y apagado progresivo (Fade-in y Fade-out) para cuando usas la app o el control WiZmote."
+              ]
+            },
+            {
+              "oferta": "wiz-a19-color",
+              "motivo": "Para países de 110–127 V: foco WiFi de color con el ritmo circadiano de WiZ, que sube el brillo poco a poco en la mañana sin necesitar puente."
+            },
+            {
+              "oferta": "wiz-a60-color-e27",
+              "motivo": "La versión de 220 V con rosca E27 (Perú, Chile, Argentina y más): el mismo ritmo circadiano de WiZ para despertar con luz."
+            }
+          ]
+        },
+        {
+          "titulo": "Configurarlo con Philips Hue",
+          "bloques": [
+            {
+              "p": "Philips Hue tiene una rutina llamada **«Despertar»** (Wake up en inglés) que enciende las luces y sube el brillo durante el tiempo que elijas. En su blog describe los pasos: en la app, crear una rutina nueva, elegir «Despertar» y escoger el foco o la lámpara."
+            },
+            {
+              "h3": "Los ajustes que sugiere Philips Hue"
+            },
+            {
+              "lista": [
+                "**Hora de inicio:** de 20 a 30 minutos antes de tu alarma.",
+                "**Brillo:** empezar cerca del 5 % y llegar a alrededor del 50 % a la hora de despertar.",
+                "**Prueba la duración** (15, 20 o 30 minutos) y el tono de la luz hasta encontrar lo que te resulte más suave.",
+                "**Para dormir:** un apagado progresivo, por ejemplo bajar al 10 % en 15 minutos y luego apagar."
+              ]
+            },
+            {
+              "oferta": "philips-hue-white-color-a19",
+              "motivo": "Para países de 110–127 V: foco de color con la rutina «Despertar» de la app Hue para encender y subir el brillo poco a poco antes de la alarma."
+            },
+            {
+              "aviso": "Las cifras de Philips Hue (5 %, 50 %, 20–30 minutos) son sugerencias de su blog, no valores fijos de la app. Ajusta según cómo te sientas."
+            }
+          ]
+        },
+        {
+          "titulo": "Consejos para que funcione",
+          "bloques": [
+            {
+              "lista": [
+                "**Pon el foco donde te dé la luz:** una lámpara de mesa de noche o el foco del techo del cuarto.",
+                "**No reemplaces la alarma con sonido** al principio: úsalos juntos hasta que confíes en que la rutina se ejecuta todos los días.",
+                "**Combínalo con la noche:** la misma app puede bajar las luces antes de dormir. Para afinarlo, mira [automatizaciones con condiciones](/articulos-editoriales/automatizaciones-con-condiciones-logica-y-o-no).",
+                "**Desactívalo los fines de semana** si no quieres despertar a la misma hora."
+              ]
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**No necesitas una lámpara especial:** muchos focos inteligentes ya lo hacen.",
+        "**WiZ lo trae de serie** con el ritmo circadiano, sin puente.",
+        "**Hue tiene una rutina específica** con la duración que elijas.",
+        "**Se combina con la noche:** apagado progresivo antes de dormir."
+      ],
+      "desventajas": [
+        "**Los menús cambian** según la versión de la app.",
+        "**Los ritmos personalizados de WiZ** no tienen transiciones lentas.",
+        "**Si el horario depende de la nube,** puede fallar sin internet.",
+        "**No reemplaza a la alarma con sonido** si tienes el sueño pesado."
+      ],
+      "faq": [
+        {
+          "p": "¿Puedo despertar con luz usando un foco inteligente?",
+          "r": "Sí. WiZ tiene un ritmo circadiano que sube el brillo poco a poco en la mañana, y Philips Hue una rutina «Despertar» que enciende y aumenta el brillo durante el tiempo que elijas."
+        },
+        {
+          "p": "¿Cuántos minutos antes de la alarma conviene empezar?",
+          "r": "Philips Hue sugiere empezar de 20 a 30 minutos antes de la alarma, desde un brillo cercano al 5 % hasta alrededor del 50 %."
+        },
+        {
+          "p": "¿Por qué en WiZ la luz cambia de golpe?",
+          "r": "Si usas un ritmo personalizado: WiZ aclara que no tiene transiciones lentas. Para un amanecer suave, usa el ritmo circadiano y ajusta su hora de despertar."
+        },
+        {
+          "p": "¿Necesito un puente o hub?",
+          "r": "Los focos WiZ funcionan por WiFi sin puente. En Philips Hue, revisa en la app qué rutinas tienes disponibles con tu forma de conexión."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: el foco que te despierta",
+        "intro": "Elige según tu voltaje y la marca que ya uses:",
+        "perfiles": [
+          {
+            "perfil": "Vivo en un país de 110–127 V y quiero lo más simple",
+            "texto": "Un foco WiZ con su ritmo circadiano.",
+            "producto": "wiz-a19-color"
+          },
+          {
+            "perfil": "Vivo en un país de 220 V",
+            "texto": "La versión WiZ de 220 V con rosca E27.",
+            "producto": "wiz-a60-color-e27"
+          },
+          {
+            "perfil": "Quiero elegir la duración exacta",
+            "texto": "Un foco Hue con la rutina «Despertar».",
+            "producto": "philips-hue-white-color-a19"
+          }
+        ],
+        "alternativa": "en 220 V con Hue, mira la ficha del [Philips Hue White and Color A60](/productos/philips-hue-white-color-a60-e27)."
+      },
+      "fuentes": [
+        {
+          "texto": "Philips Hue: Gentle wake up light ideas (rutina «Despertar» y ajustes sugeridos)",
+          "url": "https://www.philips-hue.com/en-us/explore-hue/blog/wake-up"
+        },
+        {
+          "texto": "WiZ Help Center: Circadian rhythm, what does it do?",
+          "url": "https://faq.wizconnected.com/hc/en/7-wiz-v2/faq/643-circadian-rhythm-what-does-it-do/"
+        },
+        {
+          "texto": "WiZ Help Center: Creating custom rhythms (sin transiciones lentas)",
+          "url": "https://faq.wizconnected.com/hc/en/3-wiz/faq/226-creating-custom-rhythms/"
+        },
+        {
+          "texto": "WiZ Help Center: Fade-in & Fade-out",
+          "url": "https://faq.wizconnected.com/hc/en/3-wiz/faq/169-fade-in-fade-out-changing-how-long-it-takes-for-lights-to-turn-on-off-when-used-with-the-app-or-the-wizmote/"
+        }
+      ]
     }
   ]
 }
