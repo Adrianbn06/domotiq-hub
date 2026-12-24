@@ -90,10 +90,11 @@ Cómo leer la lista:
 - [ ] T115 Guía: baño inteligente: sensor de humedad para el extractor y espejos antivaho
 - [ ] T116 Guía: domótica en la cocina: los electrodomésticos inteligentes que sí aportan valor
 - [ ] T117 Guía: escenas de "fiesta" o "cena" con un solo botón
-- [ ] T118 Guía: botones inteligentes para quienes no quieren hablarle a un asistente
 - [ ] T119 Guía: el futuro de la domótica: la IA generativa en la casa
 
 ## Hechos
+
+- [x] (2026-12-23) T118 Guía: botones inteligentes (tres pulsaciones del SNZB-01P, qué hub necesita, Matter solo pulsación simple fuera de Apple Home, dónde ponerlos)
 
 - [x] (2026-12-23) T104 Guía: despertador con luz (ritmo circadiano de WiZ y rutina «Despertar» de Philips Hue, con los ajustes que sugiere cada marca)
 

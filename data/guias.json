@@ -9832,6 +9832,170 @@
           "url": "https://faq.wizconnected.com/hc/en/3-wiz/faq/169-fade-in-fade-out-changing-how-long-it-takes-for-lights-to-turn-on-off-when-used-with-the-app-or-the-wizmote/"
         }
       ]
+    },
+    {
+      "slug": "botones-inteligentes-sin-hablarle-asistente",
+      "etiqueta": "🧭 Guía práctica",
+      "titulo": "Botones inteligentes: controla tu casa sin hablarle a un asistente (2026)",
+      "tituloCorto": "Botones inteligentes: tu casa sin hablarle a Alexa",
+      "descripcion": "Cómo funcionan los botones inteligentes Zigbee, qué se puede hacer con una, dos o una pulsación larga, dónde ponerlos y qué hub necesitas.",
+      "publicado": "2026-12-23",
+      "actualizado": "2026-12-23",
+      "intro": [
+        "No a todos les gusta hablarle a un parlante, y no siempre es práctico: de noche, con visitas o cuando alguien de la casa no se lleva bien con la tecnología. Un **botón inteligente** resuelve eso: lo pegas en la pared o lo dejas en la mesita de noche, y al pulsarlo se ejecuta una escena completa, como apagar todo, encender la luz del pasillo o avisar a la familia.",
+        "En esta guía explicamos cómo funciona un botón inteligente por debajo, cuántas acciones puede lanzar, qué hub necesita, dónde conviene ponerlo y qué límites tiene, con datos de Sonoff y Home Assistant."
+      ],
+      "secciones": [
+        {
+          "titulo": "Cómo funciona un botón inteligente",
+          "bloques": [
+            {
+              "p": "Un botón Zigbee no está conectado a ningún foco ni enchufe: solo **envía un mensaje** al hub cuando lo pulsas. El hub recibe el tipo de pulsación y ejecuta la escena que le asignaste. Por eso un mismo botón puede apagar cinco luces de distintas marcas, o hacer algo que no tiene nada que ver con la luz."
+            },
+            {
+              "tabla": {
+                "columnas": [
+                  "Pulsación",
+                  "Ejemplo de uso"
+                ],
+                "filas": [
+                  [
+                    "Una pulsación",
+                    "Encender o apagar la luz del cuarto"
+                  ],
+                  [
+                    "Doble pulsación",
+                    "Escena «Buenas noches»: apagar todo menos el pasillo"
+                  ],
+                  [
+                    "Pulsación larga",
+                    "Avisar a la familia (botón de ayuda)"
+                  ]
+                ]
+              }
+            },
+            {
+              "p": "El Sonoff SNZB-01P reconoce las tres pulsaciones. Según Sonoff, aguanta unas **100.000 pulsaciones** y funciona con una pila CR2477 que dura hasta 5 años. Para la doble pulsación hay que tocar dos veces con menos de medio segundo entre toques."
+            },
+            {
+              "oferta": "sonoff-snzb-01p",
+              "motivo": "Botón Zigbee con una, dos y pulsación larga, cada una con su propia acción; a pilas y para pegar en cualquier lugar."
+            }
+          ]
+        },
+        {
+          "titulo": "Qué hub necesitas",
+          "bloques": [
+            {
+              "p": "Como el botón es Zigbee, necesita un **coordinador Zigbee 3.0**. Sonoff menciona el ZB Bridge Pro, el NSPanel Pro y el ZBDongle-E, y la mayoría de los hubs que siguen el estándar Zigbee 3.0."
+            },
+            {
+              "lista": [
+                "**Con la app eWeLink:** el ZB Bridge Pro de Sonoff. Las escenas entre aparatos Zigbee se ejecutan en el propio hub, sin depender de internet, según Sonoff.",
+                "**Con Home Assistant:** un adaptador USB como el ZBDongle-E con la integración ZHA o Zigbee2MQTT, todo local.",
+                "**Con Matter:** si el botón llega a otra plataforma a través de un puente Matter, Sonoff indica que las tres pulsaciones solo funcionan en Apple Home; en las demás, solo la pulsación simple."
+              ]
+            },
+            {
+              "oferta": "sonoff-zbbridge-p",
+              "motivo": "Hub Zigbee de Sonoff para usar el botón con la app eWeLink; ejecuta las escenas Zigbee en local aunque se caiga internet."
+            },
+            {
+              "oferta": "sonoff-zbdongle-e",
+              "motivo": "Adaptador Zigbee USB para Home Assistant: el botón funciona en local con ZHA o Zigbee2MQTT, con sus tres pulsaciones."
+            }
+          ]
+        },
+        {
+          "titulo": "Dónde ponerlos y para qué",
+          "bloques": [
+            {
+              "lista": [
+                "**En la mesita de noche:** apagar toda la casa al acostarte, sin levantarte.",
+                "**Junto a la puerta de salida:** la escena «Salgo de casa», que apaga todo y activa la alarma.",
+                "**En el cuarto de una persona mayor:** como botón de ayuda. Sonoff indica que al pulsarlo puede enviar una notificación de alerta a los celulares de la familia. Lo explicamos en [domótica para adultos mayores](/articulos-editoriales/domotica-adultos-mayores-vida-mas-facil).",
+                "**En la sala:** una escena de película o de cena con un toque."
+              ]
+            },
+            {
+              "aviso": "Un botón de ayuda conectado a una app **no reemplaza** a un servicio de emergencias ni a un sistema de teleasistencia: depende de que el hub, internet y los celulares funcionen, y de que alguien vea el aviso."
+            },
+            {
+              "nota": "Si alguien de la casa usa el interruptor de pared y apaga un foco inteligente, el botón deja de poder encenderlo. Para esos casos, mira cómo instalar un [relé detrás del interruptor](/articulos-editoriales/instalar-rele-interruptor-inteligente-con-sin-neutro)."
+            }
+          ]
+        }
+      ],
+      "ventajas": [
+        "**Sin hablar:** útil de noche, con visitas o para quien no usa asistentes.",
+        "**Tres acciones por botón** (una, dos y pulsación larga).",
+        "**A pilas y sin cables:** se pega donde quieras.",
+        "**Funciona en local** con un hub Zigbee, sin depender de internet."
+      ],
+      "desventajas": [
+        "**Necesita un hub Zigbee.**",
+        "**Con Matter fuera de Apple Home** solo funciona la pulsación simple.",
+        "**La doble pulsación** exige tocar rápido (menos de medio segundo).",
+        "**Si se apaga el foco desde la pared,** el botón no puede encenderlo."
+      ],
+      "faq": [
+        {
+          "p": "¿Qué es un botón inteligente?",
+          "r": "Un botón inalámbrico que, al pulsarlo, avisa al hub para que ejecute una escena: encender luces, apagar toda la casa o enviar un aviso."
+        },
+        {
+          "p": "¿Cuántas acciones puede tener un botón?",
+          "r": "El Sonoff SNZB-01P reconoce tres: una pulsación, doble pulsación y pulsación larga, cada una con su acción."
+        },
+        {
+          "p": "¿Necesito internet para usarlo?",
+          "r": "No para las escenas entre aparatos Zigbee si las ejecuta el hub en local, como con el ZB Bridge Pro o Home Assistant. Las notificaciones al celular sí necesitan internet."
+        },
+        {
+          "p": "¿Cuánto dura la pila?",
+          "r": "Hasta 5 años con una pila CR2477, según Sonoff."
+        }
+      ],
+      "veredicto": {
+        "titulo": "Veredicto: un botón y un hub",
+        "intro": "Con dos piezas ya tienes el control sin voz:",
+        "perfiles": [
+          {
+            "perfil": "Quiero un botón para escenas",
+            "texto": "Un botón Zigbee con tres pulsaciones.",
+            "producto": "sonoff-snzb-01p"
+          },
+          {
+            "perfil": "Uso la app eWeLink",
+            "texto": "El hub Zigbee de Sonoff, con escenas locales.",
+            "producto": "sonoff-zbbridge-p"
+          },
+          {
+            "perfil": "Uso Home Assistant",
+            "texto": "Un adaptador Zigbee USB.",
+            "producto": "sonoff-zbdongle-e"
+          }
+        ],
+        "alternativa": "si prefieres la voz, revisa antes [qué escuchan Alexa y Google](/articulos-editoriales/microfonos-alexa-google-que-escuchan-borrar-grabaciones)."
+      },
+      "fuentes": [
+        {
+          "texto": "Sonoff: SNZB-01P (pulsaciones, pila, hubs compatibles y Matter)",
+          "url": "https://sonoff.tech/products/sonoff-zigbee-wireless-switch-snzb-01p"
+        },
+        {
+          "texto": "Sonoff: Zigbee Bridge Pro (escenas locales)",
+          "url": "https://sonoff.tech/products/sonoff-zigbee-bridge-pro"
+        },
+        {
+          "texto": "Sonoff: ZBDongle-E",
+          "url": "https://sonoff.tech/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-e"
+        },
+        {
+          "texto": "Home Assistant: integración ZHA",
+          "url": "https://www.home-assistant.io/integrations/zha/"
+        }
+      ]
     }
   ]
 }
