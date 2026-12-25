@@ -826,7 +826,7 @@
       "titulo": "Shelly 1 Gen4 vs Sonoff MINIR4: ¿qué relé con neutro te conviene?",
       "tituloCorto": "Shelly 1 Gen4 vs Sonoff MINIR4: relés con neutro",
       "descripcion": "Shelly 1 Gen4 o Sonoff MINIR4: carga, voltaje, Matter, Zigbee, control local y tamaño. Cuál elegir si tu caja de interruptor tiene neutro.",
-      "actualizado": "2026-12-22",
+      "actualizado": "2026-12-25",
       "productos": [
         "shelly-1-gen4",
         "sonoff-minir4"
@@ -849,7 +849,8 @@
           "parrafos": [
             "El **MINIR4 es solo WiFi de 2,4 GHz**, según Sonoff. No necesita hub y se maneja desde la app eWeLink. Existe una versión aparte con Matter, el MINIR4M, pero es otro producto.",
             "El **Shelly 1 Gen4 combina WiFi (802.11 b/g/n/ax), Zigbee 3.0, Bluetooth 5 y Matter**. Según Shelly, Matter es el perfil de fábrica y se puede cambiar a Zigbee. Es decir, usas uno u otro modo, no los dos a la vez. Con Matter se integra con Alexa, Google Home y Apple Home sin pasar por la nube de un fabricante concreto.",
-            "En la práctica: si tu casa ya usa Apple Home o planeas un sistema Matter, el Shelly te da ese camino sin comprar otro modelo. Si solo quieres Alexa o Google con WiFi, el MINIR4 cumple."
+            "En la práctica: si tu casa ya usa Apple Home o planeas un sistema Matter, el Shelly te da ese camino sin comprar otro modelo. Si solo quieres Alexa o Google con WiFi, el MINIR4 cumple.",
+            "Una novedad en pruebas: el registro de cambios oficial de Shelly anota, dentro del firmware **2.3.0-beta2** (todavía sin publicar como versión estable), un firmware de **Thread** para el Shelly 1 Gen4 y otros siete modelos Gen4, con Matter sobre Thread. Es una versión beta y la ficha oficial del Shelly 1 Gen4 aún no menciona Thread, así que hoy no la tomes como una función disponible: compra pensando en WiFi o Zigbee."
           ]
         },
         {
