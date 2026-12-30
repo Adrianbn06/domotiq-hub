@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23",
+  "actualizado": "2026-12-30",
   "categorias": {
     "enchufe": {
       "nombre": "Enchufes inteligentes",
@@ -850,7 +850,7 @@
         "No sirve en redes de 110–120 V"
       ],
       "idealPara": "Perú, Chile, Argentina, Bolivia, Uruguay y Paraguay.",
-      "notaLatam": "Usa rosca E27 y 220–240 V. No la instales en redes de 110–120 V.",
+      "notaLatam": "Usa rosca E27 y 220–240 V. No la instales en redes de 110–120 V. En Argentina, TP-Link la presentó dentro de su línea Tapo y se vende en su tienda oficial de Mercado Libre y en revendedores autorizados.",
       "busqueda": "tapo l530e",
       "preguntas": [
         {
