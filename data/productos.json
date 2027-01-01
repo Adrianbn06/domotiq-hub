@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30",
+  "actualizado": "2027-01-01",
   "categorias": {
     "enchufe": {
       "nombre": "Enchufes inteligentes",
@@ -36,6 +36,12 @@
       "singular": "Control infrarrojo",
       "icono": "📺",
       "intro": "Un control infrarrojo WiFi copia las señales del control remoto de tu aire acondicionado, televisor o ventilador y las envía desde el celular o por voz. Se alimenta por USB (un cargador de celular sirve en cualquier país) y no toca la instalación eléctrica, pero necesita ver el equipo: no atraviesa paredes."
+    },
+    "parlante": {
+      "nombre": "Parlantes con asistente",
+      "singular": "Parlante con asistente",
+      "icono": "🔊",
+      "intro": "Un parlante con asistente (Alexa o Siri) te deja controlar la casa por voz y, según el modelo, también hace de central para Matter o Thread. Su adaptador de corriente viene con clavija según el país: revisa que sea la de tu tomacorriente."
     }
   },
   "productos": [
@@ -2813,6 +2819,153 @@
           "fuente": {
             "texto": "Aqara: Presence Sensor FP2",
             "url": "https://www.aqara.com/en/product/presence-sensor-fp2/"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "apple-homepod-mini-2",
+      "nombre": "Apple HomePod mini (2.ª gen., 2026)",
+      "marca": "Apple",
+      "categoria": "parlante",
+      "protocolos": [
+        "WiFi 6E",
+        "Thread",
+        "Bluetooth"
+      ],
+      "hub": "No necesita",
+      "app": "Apple Casa (iPhone o iPad)",
+      "alimentacion": "Adaptador de 20 W incluido (100–240 V, 50/60 Hz; entrega 9 V / 2,22 A)",
+      "asistente": "Siri",
+      "voltaje": "100–240 V, 50/60 Hz (adaptador de 20 W)",
+      "voltajes": [
+        "110",
+        "220"
+      ],
+      "compat": {
+        "alexa": "sin-confirmar",
+        "google": "sin-confirmar",
+        "homekit": "si",
+        "matter": "si",
+        "homeAssistant": "sin-confirmar"
+      },
+      "notaHA": "Sin confirmar en las fuentes del fabricante.",
+      "precio": 3,
+      "resumen": "Parlante pequeño de Apple que funciona como central del hogar para accesorios HomeKit y Matter, con Thread, sensor de temperatura y humedad y Siri por voz.",
+      "pros": [
+        "Adaptador de 100–240 V: sirve en redes de 110 V y de 220 V",
+        "Central para accesorios HomeKit y Matter",
+        "Incluye sensor de temperatura y humedad",
+        "Admite Thread (solo accesorios HomeKit o Matter)"
+      ],
+      "contras": [
+        "Necesita un iPhone o iPad para configurarlo",
+        "No confirmamos compatibilidad con Alexa ni con Google Home",
+        "Siri AI está en beta y puede no estar disponible en todos los países o idiomas"
+      ],
+      "idealPara": "Casas con iPhone que quieren una central de Apple Casa y control por voz en un solo aparato.",
+      "notaLatam": "El adaptador acepta 100–240 V, así que sirve en cualquier país de la región; confirma que la clavija del adaptador sea la de tu tomacorriente. Apple México lo muestra en su tienda, pero avisa que la disponibilidad depende de la zona: consulta con los distribuidores locales.",
+      "busqueda": "apple homepod mini 2",
+      "notaMatter": "Según Apple México, funciona como central para controlar de forma remota accesorios compatibles con HomeKit y Matter.",
+      "preguntas": [
+        {
+          "p": "¿Sirve en mi país (110 V o 220 V)?",
+          "r": "Sí: el adaptador de 20 W admite de **100 V a 240 V** y de 50 a 60 Hz, y entrega 9 V / 2,22 A al parlante. Solo revisa que la clavija del adaptador encaje en tu tomacorriente.",
+          "fuente": {
+            "texto": "Apple: HomePod mini, especificaciones técnicas",
+            "url": "https://www.apple.com/homepod-mini/specs"
+          }
+        },
+        {
+          "p": "¿Mide la temperatura y la humedad?",
+          "r": "Sí: tiene sensores integrados de temperatura y humedad. Apple los optimiza para interiores entre 15 ºC y 30 ºC y entre 30 % y 70 % de humedad relativa.",
+          "fuente": {
+            "texto": "Apple México: HomePod mini",
+            "url": "https://www.apple.com/mx/homepod-mini/"
+          }
+        },
+        {
+          "p": "¿Qué conexiones inalámbricas tiene?",
+          "r": "Wi-Fi 6E, Bluetooth 6 y la tecnología de red Thread. Con Thread solo funcionan accesorios compatibles con HomeKit o con Matter.",
+          "fuente": {
+            "texto": "Apple: HomePod mini, especificaciones técnicas",
+            "url": "https://www.apple.com/homepod-mini/specs"
+          }
+        },
+        {
+          "p": "¿Siri funciona en español?",
+          "r": "Apple indica que Siri AI en el HomePod mini 2 está disponible en inglés, francés, japonés, coreano, portugués y español, y que está en beta. Algunas funciones pueden no estar disponibles en todas las regiones; confirma en Apple de tu país.",
+          "fuente": {
+            "texto": "Apple: HomePod mini, especificaciones técnicas",
+            "url": "https://www.apple.com/homepod-mini/specs"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "amazon-echo-dot-5",
+      "nombre": "Amazon Echo Dot (5.ª generación, 2022)",
+      "marca": "Amazon",
+      "categoria": "parlante",
+      "protocolos": [
+        "WiFi 2.4/5 GHz",
+        "Bluetooth"
+      ],
+      "hub": "No necesita",
+      "app": "Alexa",
+      "alimentacion": "Adaptador de 15 W incluido (entrada 100–240 V, 50/60 Hz; salida 12 V / 1,25 A)",
+      "asistente": "Alexa",
+      "voltaje": "100–240 V, 50/60 Hz (adaptador de 15 W)",
+      "voltajes": [
+        "110",
+        "220"
+      ],
+      "compat": {
+        "alexa": "si",
+        "google": "sin-confirmar",
+        "homekit": "sin-confirmar",
+        "matter": "sin-confirmar",
+        "homeAssistant": "sin-confirmar"
+      },
+      "notaHA": "Sin confirmar en las fuentes del fabricante.",
+      "precio": 3,
+      "resumen": "Parlante con Alexa de la generación de 2022: Wi-Fi de doble banda y Bluetooth. Es la base para controlar por voz enchufes y focos compatibles con Alexa.",
+      "pros": [
+        "Adaptador de 100–240 V: sirve en redes de 110 V y de 220 V",
+        "Wi-Fi de doble banda (2,4 y 5 GHz)",
+        "No necesita hub para empezar con Alexa"
+      ],
+      "contras": [
+        "No confirmamos que tenga Zigbee ni que sea router de borde Thread",
+        "Amazon ya lanzó un Echo Dot nuevo (2026) con hub integrado",
+        "El soporte de Matter no está confirmado en las fuentes del fabricante que revisamos"
+      ],
+      "idealPara": "Quien ya usa enchufes y focos con Alexa y solo quiere control por voz económico.",
+      "notaLatam": "El adaptador acepta 100–240 V, así que sirve en cualquier país de la región; confirma que la clavija del adaptador sea la de tu tomacorriente. Compra la versión que vende Amazon o una tienda de tu país y revisa la garantía.",
+      "busqueda": "amazon echo dot 5 generacion",
+      "preguntas": [
+        {
+          "p": "¿Sirve en mi país (110 V o 220 V)?",
+          "r": "Sí: Amazon indica entrada de **100–240 V**, 50/60 Hz, y salida de 12 V, 1,25 A y 15 W. Revisa que la clavija del adaptador encaje en tu tomacorriente.",
+          "fuente": {
+            "texto": "Amazon: información de seguridad y cumplimiento del Echo Dot (5.ª generación)",
+            "url": "https://digprjsurvey.amazon.com/csad/help/node/TR7RlV0WehGNoLYxKM"
+          }
+        },
+        {
+          "p": "¿Con qué redes WiFi funciona?",
+          "r": "Con WiFi de doble banda (2,4 y 5 GHz), estándares 802.11a/b/g/n/ac.",
+          "fuente": {
+            "texto": "Amazon: información de seguridad y cumplimiento del Echo Dot (5.ª generación)",
+            "url": "https://digprjsurvey.amazon.com/csad/help/node/TR7RlV0WehGNoLYxKM"
+          }
+        },
+        {
+          "p": "¿Tiene Bluetooth?",
+          "r": "Sí: admite Bluetooth y Bluetooth de baja energía (BLE).",
+          "fuente": {
+            "texto": "Amazon: información de seguridad y cumplimiento del Echo Dot (5.ª generación)",
+            "url": "https://digprjsurvey.amazon.com/csad/help/node/TR7RlV0WehGNoLYxKM"
           }
         }
       ]

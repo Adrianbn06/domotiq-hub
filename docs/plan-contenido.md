@@ -26,7 +26,7 @@ Cómo leer la lista:
 
 ### Bloque 2 — Clima, agua, energía y asistentes
 
-- [ ] T041 Productos nuevos: 3 parlantes con asistente (categoría nueva). **Ojo, los modelos cambiaron en 2026** (revisado el 2026-12-23): Apple vende el HomePod mini 2 (adaptador de 100–240 V, Thread, sensor de temperatura y humedad, Siri en español y portugués); Amazon lanzó el Echo Dot (2026) con hub Zigbee, Matter y Thread (el Echo Dot de 5.ª gen. de 2022 no es router de borde Thread según Amazon Developer); Google cambió el Nest Mini por el Google Home Speaker, que Google Store México no vende. Antes de crear las fichas, confirmar qué modelo se vende oficialmente en la región y el voltaje del adaptador de cada uno.
+- [ ] T120 Fichas pendientes de parlantes: Amazon Echo Dot (2026) (falta confirmar el voltaje del adaptador y su venta oficial en cada país; Amazon lo anunció el 2026-10-28 con hub Zigbee, Matter y Thread) y un parlante de Google (confirmar cuál se vende oficialmente en la región)
 - [ ] T042 Comparativa: Apple HomePod mini vs Echo Dot 5.ª gen. (requiere T041)
 - [ ] T044 Productos nuevos: Amazon Echo Show 8 y Google Nest Hub (2.ª gen.) (requiere T041)
 - [ ] T045 Comparativa: Echo Show 8 vs Nest Hub 2.ª gen. (requiere T044)
@@ -89,6 +89,7 @@ Cómo leer la lista:
 
 ## Hechos
 
+- [x] (2027-01-01) T041 (parcial) Productos nuevos: categoría «Parlantes con asistente» con 2 fichas (Apple HomePod mini 2.ª gen. y Echo Dot 5.ª gen.). Faltan el Echo Dot (2026) y un parlante de Google: ver T120
 - [x] (2026-12-23) T105 Guía: iluminación circadiana (temperatura de color, ritmo circadiano de WiZ y escena «Luz natural» de Hue; los beneficios para la salud, solo citados como afirmaciones de las marcas)
 
 - [x] (2026-12-23) T112 Guía: automatizar el calentador o termotanque eléctrico (cálculo de corriente, enchufe solo con margen, relé con contactor y electricista, no tocar duchas eléctricas)
